@@ -1,0 +1,7 @@
+table,comparison,pairing,n,difference,ci_low,ci_high,p,holm_p,script
+S5c,GPT − Gemini,article,329,-0.021,-0.047,+0.004,0.14,0.27,analysis/stats/stats.R
+S5c,GPT − DeepSeek,article,329,+0.019,-0.006,+0.045,0.19,0.27,analysis/stats/stats.R
+S5c,GPT − Qwen,article,329,+0.215,+0.184,+0.248,2.4e-27,9.5e-27,analysis/stats/stats.R
+S5c,Gemini − DeepSeek,article,329,+0.040,+0.014,+0.066,0.018,0.053,analysis/stats/stats.R
+S5c,Gemini − Qwen,article,329,+0.236,+0.205,+0.268,3.1e-31,1.9e-30,analysis/stats/stats.R
+S5c,DeepSeek − Qwen,article,329,+0.196,+0.167,+0.225,1.7e-27,8.5e-27,analysis/stats/stats.R

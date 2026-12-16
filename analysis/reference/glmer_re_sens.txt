@@ -1,0 +1,205 @@
+combined rows 11628 questions 500 facts 969 articles 367 
+boundary (singular) fit: see help('isSingular')
+
+===== combined: article + question + fact (as reported) =====
+isSingular: TRUE | logLik -4045.24 | AIC 8124.5 
+random intercept SD: fact_id 2.2264 | qid 1.8069 | article 0.0001 
+convergence: boundary (singular) fit: see help('isSingular') 
+                                           term       OR       lo       hi
+                                  modeldeepseek   1.6171   1.3623   1.9196
+                                    modelgemini   1.5517   1.3073   1.8418
+                                      modelqwen   0.0989   0.0805   0.1214
+                                ktypeconclusion   1.1547   0.6343   2.1019
+                                ktypedefinition   2.8050   1.1677   6.7380
+                                   ktypenumeric   0.3568   0.1579   0.8060
+                                 numericnumeric   0.1221   0.0666   0.2237
+             consaffects_experimental_operation   0.5431   0.2782   1.0603
+ consdirectly_affects_identification_conclusion   1.1172   0.5592   2.2321
+                                 year2010–2014   0.5855   0.1865   1.8383
+                                 year2015–2019   0.8524   0.2877   2.5258
+                                 year2020–2025   0.4506   0.1506   1.3483
+                                       setGK100 340.7230 153.2818 757.3774
+         p
+  3.93e-08
+  5.04e-07
+ 1.91e-108
+  6.38e-01
+  2.11e-02
+  1.32e-02
+  1.02e-11
+  7.37e-02
+  7.54e-01
+  3.59e-01
+  7.73e-01
+  1.54e-01
+  1.97e-46
+
+===== combined: question + fact (article intercept dropped) =====
+isSingular: FALSE | logLik -4045.24 | AIC 8122.5 
+random intercept SD: fact_id 2.2264 | qid 1.8070 
+convergence:  
+                                           term       OR       lo       hi
+                                  modeldeepseek   1.6171   1.3623   1.9196
+                                    modelgemini   1.5517   1.3073   1.8418
+                                      modelqwen   0.0989   0.0805   0.1214
+                                ktypeconclusion   1.1548   0.6345   2.1016
+                                ktypedefinition   2.8056   1.1684   6.7369
+                                   ktypenumeric   0.3568   0.1580   0.8060
+                                 numericnumeric   0.1220   0.0666   0.2237
+             consaffects_experimental_operation   0.5431   0.2782   1.0600
+ consdirectly_affects_identification_conclusion   1.1172   0.5593   2.2316
+                                 year2010–2014   0.5858   0.1868   1.8368
+                                 year2015–2019   0.8528   0.2882   2.5229
+                                 year2020–2025   0.4508   0.1509   1.3466
+                                       setGK100 340.7948 153.3299 757.4589
+         p
+  3.93e-08
+  5.04e-07
+ 1.87e-108
+  6.38e-01
+  2.10e-02
+  1.32e-02
+  1.01e-11
+  7.36e-02
+  7.54e-01
+  3.59e-01
+  7.73e-01
+  1.54e-01
+  1.90e-46
+
+LRT for the article intercept (combined):
+Data: d
+Models:
+mB: correct ~ model + ktype + numeric + cons + year + set + (1 | qid) + (1 | fact_id)
+mA: correct ~ model + ktype + numeric + cons + year + set + (1 | article) + (1 | qid) + (1 | fact_id)
+   npar    AIC    BIC  logLik deviance Chisq Df Pr(>Chisq)
+mB   16 8122.5 8240.3 -4045.2   8090.5                    
+mA   17 8124.5 8249.6 -4045.2   8090.5     0  1          1
+
+===== combined: fact only =====
+isSingular: FALSE | logLik -4071.99 | AIC 8174 
+random intercept SD: fact_id 2.9080 
+convergence:  
+                                           term       OR       lo       hi
+                                  modeldeepseek   1.6183   1.3631   1.9212
+                                    modelgemini   1.5527   1.3080   1.8431
+                                      modelqwen   0.0991   0.0807   0.1216
+                                ktypeconclusion   1.0643   0.6340   1.7866
+                                ktypedefinition   2.5983   1.1665   5.7876
+                                   ktypenumeric   0.3699   0.1756   0.7792
+                                 numericnumeric   0.0973   0.0510   0.1855
+             consaffects_experimental_operation   0.5267   0.2944   0.9420
+ consdirectly_affects_identification_conclusion   1.1174   0.6089   2.0508
+                                 year2010–2014   0.6363   0.2248   1.8008
+                                 year2015–2019   0.7973   0.2954   2.1523
+                                 year2020–2025   0.4448   0.1638   1.2074
+                                       setGK100 358.4640 169.1756 759.5448
+         p
+  3.82e-08
+  4.92e-07
+ 2.34e-108
+  8.14e-01
+  1.94e-02
+  8.88e-03
+  1.53e-12
+  3.07e-02
+  7.20e-01
+  3.94e-01
+  6.55e-01
+  1.12e-01
+  3.40e-53
+
+===== G400: article + question + fact (as reported) =====
+isSingular: FALSE | logLik -3676.94 | AIC 7397.9 
+random intercept SD: fact_id 2.3069 | qid 1.5360 | article 0.1414 
+convergence:  
+                                           term      OR     lo        hi
+                                  modeldeepseek  1.6216 1.3596    1.9340
+                                    modelgemini  1.5713 1.3175    1.8740
+                                      modelqwen  0.0996 0.0801    0.1239
+                                ktypeconclusion  1.0028 0.5408    1.8592
+                                ktypedefinition  2.2543 0.8224    6.1795
+                                   ktypenumeric  0.4423 0.2014    0.9713
+                                 numericnumeric  0.1626 0.0883    0.2992
+                          specgeneral_knowledge  6.3096 2.1900   18.1789
+                               specmulti_source  5.2047 3.2770    8.2665
+                                   expoabstract  0.6408 0.1488    2.7602
+                                    expocaption 12.2557 0.9357  160.5202
+                                   expomultiple  0.6058 0.2654    1.3831
+                                      expotable 12.0357 0.1162 1246.5369
+             consaffects_experimental_operation  0.4788 0.2443    0.9384
+ consdirectly_affects_identification_conclusion  0.9923 0.4775    2.0620
+                                 year2010–2014  0.7610 0.1991    2.9090
+                                 year2015–2019  1.0336 0.2907    3.6750
+                                 year2020–2025  0.6017 0.1693    2.1380
+        p
+ 7.56e-08
+ 4.95e-07
+ 1.60e-95
+ 9.93e-01
+ 1.14e-01
+ 4.21e-02
+ 5.33e-09
+ 6.45e-04
+ 2.78e-12
+ 5.50e-01
+ 5.62e-02
+ 2.34e-01
+ 2.93e-01
+ 3.19e-02
+ 9.83e-01
+ 6.90e-01
+ 9.59e-01
+ 4.32e-01
+
+===== G400: question + fact (article intercept dropped) =====
+isSingular: FALSE | logLik -3676.94 | AIC 7395.9 
+random intercept SD: fact_id 2.3070 | qid 1.5427 
+convergence:  
+                                           term      OR     lo        hi
+                                  modeldeepseek  1.6216 1.3596    1.9340
+                                    modelgemini  1.5713 1.3175    1.8740
+                                      modelqwen  0.0996 0.0801    0.1239
+                                ktypeconclusion  1.0031 0.5413    1.8590
+                                ktypedefinition  2.2544 0.8222    6.1815
+                                   ktypenumeric  0.4423 0.2014    0.9710
+                                 numericnumeric  0.1626 0.0883    0.2992
+                          specgeneral_knowledge  6.3070 2.1898   18.1654
+                               specmulti_source  5.2031 3.2775    8.2602
+                                   expoabstract  0.6402 0.1490    2.7513
+                                    expocaption 12.2384 0.9359  160.0438
+                                   expomultiple  0.6052 0.2661    1.3761
+                                      expotable 12.0339 0.1163 1245.2856
+             consaffects_experimental_operation  0.4781 0.2461    0.9285
+ consdirectly_affects_identification_conclusion  0.9904 0.4820    2.0352
+                                 year2010–2014  0.7619 0.1999    2.9038
+                                 year2015–2019  1.0349 0.2920    3.6677
+                                 year2020–2025  0.6023 0.1699    2.1353
+        p
+ 7.57e-08
+ 4.95e-07
+ 1.63e-95
+ 9.92e-01
+ 1.14e-01
+ 4.20e-02
+ 5.33e-09
+ 6.44e-04
+ 2.67e-12
+ 5.49e-01
+ 5.62e-02
+ 2.31e-01
+ 2.93e-01
+ 2.93e-02
+ 9.79e-01
+ 6.90e-01
+ 9.58e-01
+ 4.32e-01
+
+LRT for the article intercept (G400):
+Data: d4
+Models:
+m4b: correct ~ model + ktype + numeric + spec + expo + cons + year + (1 | qid) + (1 | fact_id)
+m4: correct ~ model + ktype + numeric + spec + expo + cons + year + (1 | article) + (1 | qid) + (1 | fact_id)
+    npar    AIC    BIC  logLik deviance Chisq Df Pr(>Chisq)
+m4b   21 7395.9 7547.2 -3676.9   7353.9                    
+m4    22 7397.9 7556.4 -3676.9   7353.9 4e-04  1     0.9841

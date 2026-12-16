@@ -1,0 +1,2 @@
+# Preserve frozen input bytes and checksum verification on all platforms.
+* -text

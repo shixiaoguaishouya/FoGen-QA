@@ -1,0 +1,17 @@
+panel,gen,prompt,label,category,n,total,share,fcr
+a,gpt,original,GPT original,FULLY_CORRECT,4,318,1.26,5.56
+a,gpt,original,GPT original,PARTIALLY_CORRECT,16,318,5.03,5.56
+a,gpt,original,GPT original,INCORRECT,49,318,15.41,5.56
+a,gpt,original,GPT original,REFUSAL,249,318,78.3,5.56
+a,gpt,relaxed,GPT relaxed,FULLY_CORRECT,7,318,2.2,11.47
+a,gpt,relaxed,GPT relaxed,PARTIALLY_CORRECT,20,318,6.29,11.47
+a,gpt,relaxed,GPT relaxed,INCORRECT,202,318,63.52,11.47
+a,gpt,relaxed,GPT relaxed,REFUSAL,89,318,27.99,11.47
+a,qwen,original,Qwen original,FULLY_CORRECT,3,186,1.61,4.03
+a,qwen,original,Qwen original,PARTIALLY_CORRECT,7,186,3.76,4.03
+a,qwen,original,Qwen original,INCORRECT,94,186,50.54,4.03
+a,qwen,original,Qwen original,REFUSAL,82,186,44.09,4.03
+a,qwen,relaxed,Qwen relaxed,FULLY_CORRECT,5,186,2.69,6.99
+a,qwen,relaxed,Qwen relaxed,PARTIALLY_CORRECT,6,186,3.23,6.99
+a,qwen,relaxed,Qwen relaxed,INCORRECT,172,186,92.47,6.99
+a,qwen,relaxed,Qwen relaxed,REFUSAL,3,186,1.61,6.99

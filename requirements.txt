@@ -1,0 +1,7 @@
+# Install in a separate Python 3.12 environment. No packages are needed for verify_release.py.
+requests>=2.31,<3
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+pypdf==6.21.4
+pypdfium2==5.13.0
+Pillow==13.0.0

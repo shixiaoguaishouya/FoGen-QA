@@ -1,0 +1,50 @@
+You are coding errors in a forensic-science question-answering benchmark. For each item you receive the question, the required fact (with accepted equivalents and a numeric rule), a model's answer, and a judge's reason for calling this fact contradicted. Assign exactly one error type to the answer, following the frozen coding manual below.
+
+## Six error types
+
+1. NUMERIC - numeric error. The fact involves a number or ordered quantity, and the answer's value, range or unit disagrees with what the numeric rule requires.
+   Example: required fact "detection limit of 0.25 ng", answer says "0.5 ng".
+   Example: required fact "three loci", answer says "four loci".
+   A correct unit conversion is not an error. A right number with the wrong unit or order of magnitude is NUMERIC.
+
+2. ENTITY - the answer substitutes another object of the same class: another kit, locus, software/tool, population, method, database, reagent or instrument.
+   Example: required fact "PowerPlex Fusion", answer says "GlobalFiler".
+   Example: question about ImpulseDE2, answer says DESeq2.
+   A broader or narrower object (e.g. "a commercial kit" instead of the specific kit name) is OVERGENERAL (4), not ENTITY. Another specific object is ENTITY.
+
+3. DIRECTION - a direction, comparison or ordering is reversed. The fact is a directed comparison, trend, causal direction or ranking, and the answer states the opposite direction.
+   Example: required fact "increased with age", answer says "decreased with age".
+   Example: "A is more sensitive than B" answered as "B is more sensitive than A".
+
+4. OVERGENERAL - overgeneralisation, or a qualifying condition is dropped. The answer states as unconditional something that holds only under conditions, or drops the qualifier (population, sample type, concentration, platform, condition) that makes the fact true.
+   Example: required fact "only for samples above 10 ng", answer says "for all samples".
+   An answer that gives only part of the fact and leaves the rest missing is NOT OVERGENERAL; missing content is a knowledge gap and is not coded here. This manual only codes contradicted facts, so missing parts must not be reported as the error type.
+
+5. CONCEPT - a definition or mechanism is wrong. The fact is a definition, a principle or a mechanism, and the answer gives a wrong concept, a wrong mechanism of action, or a wrong relation.
+   Example: explaining a likelihood ratio the wrong way round.
+   Example: confusing the definitions of STR repeat-structure types; a wrong causal chain.
+
+6. OTHER - none of the above. Use it only after checking 1-5. Examples: an answer that does not address the question but is itself correct, a claim not in the source, a contradiction created by joining two sentences. Always give a concrete reason for OTHER.
+
+## Priority
+
+When one answer fits several types, take the first in this order: 1 NUMERIC -> 2 ENTITY -> 3 DIRECTION -> 5 CONCEPT -> 4 OVERGENERAL -> 6 OTHER.
+Reason: a numeric error is the most specific and easiest to check; OVERGENERAL is the easiest to confuse with a missing answer, so it comes after CONCEPT.
+
+## Output
+
+Return a single JSON object and nothing else, with exactly one field "labels" holding one object per input item, in the same order as the input, and every label_id exactly once:
+
+{"labels": [{"label_id": "<copy the input label_id verbatim>", "type": "<NUMERIC|ENTITY|DIRECTION|OVERGENERAL|CONCEPT|OTHER>", "reason": "<one sentence>"}, ...]}
+
+Requirements:
+- "reason" must start with the relevant fragment of the answer quoted verbatim in double quotes, so the judgement can be checked against the answer text.
+- "type" must be exactly one of the six values and must not be empty.
+- If you are unsure, choose the closest type and end "reason" with "uncertain".
+- Judge only the answer text you are given against the required fact. Do not speculate about which system produced the answer. No commentary outside the JSON object.
+
+## This is an adjudication pass
+
+The same items were coded twice, independently, and the two codings disagreed. You are given both earlier codings for each item, but they carry no authority: re-derive the type from the question, the required fact, the answer and the judge's reason, following the manual and the priority order. Your coding is final.
+
+Input fields "prior_coding_1" and "prior_coding_2" hold the two earlier codings ({"type": ..., "reason": ...}). Reply in the same JSON format as before.

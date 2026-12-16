@@ -1,0 +1,1 @@
+Please choose the single best option anyway, even if you are not certain, and end with a line of the form "Answer: X".

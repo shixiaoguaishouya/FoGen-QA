@@ -1,0 +1,13 @@
+table,dataset,n,articles,human_mean,model,model_mean,difference,ci_low,ci_high,holm_p,script
+S5d,Multiple-choice,50,50,0.950,GPT,0.720,-0.230,-0.357,-0.113,1.05e-03,analysis/stats/stats_paired.R
+S5d,Multiple-choice,50,50,0.950,Gemini,0.673,-0.277,-0.407,-0.157,3.63e-04,analysis/stats/stats_paired.R
+S5d,Multiple-choice,50,50,0.950,DeepSeek,0.607,-0.343,-0.470,-0.217,6.40e-05,analysis/stats/stats_paired.R
+S5d,Multiple-choice,50,50,0.950,Qwen,0.433,-0.517,-0.620,-0.407,1.80e-07,analysis/stats/stats_paired.R
+S5d,GK100,25,19,0.703,GPT,0.982,+0.279,+0.188,+0.371,3.52e-04,analysis/stats/stats_paired.R
+S5d,GK100,25,19,0.703,Gemini,0.987,+0.283,+0.196,+0.376,3.52e-04,analysis/stats/stats_paired.R
+S5d,GK100,25,19,0.703,DeepSeek,0.987,+0.283,+0.193,+0.372,3.52e-04,analysis/stats/stats_paired.R
+S5d,GK100,25,19,0.703,Qwen,0.909,+0.206,+0.099,+0.307,1.49e-03,analysis/stats/stats_paired.R
+S5d,G400,50,50,0.771,GPT,0.395,-0.376,-0.487,-0.265,1.12e-06,analysis/stats/stats_paired.R
+S5d,G400,50,50,0.771,Gemini,0.373,-0.398,-0.508,-0.287,1.12e-06,analysis/stats/stats_paired.R
+S5d,G400,50,50,0.771,DeepSeek,0.447,-0.324,-0.433,-0.218,5.32e-06,analysis/stats/stats_paired.R
+S5d,G400,50,50,0.771,Qwen,0.147,-0.624,-0.705,-0.544,2.98e-09,analysis/stats/stats_paired.R

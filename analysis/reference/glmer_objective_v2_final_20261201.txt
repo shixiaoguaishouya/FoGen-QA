@@ -1,0 +1,28 @@
+rows 88920 questions 7410 
+fit seconds 62 
+                                           term    OR    lo     hi         p
+                                    (Intercept) 8.159 6.839  9.733 2.99e-120
+                                  modeldeepseek 0.461 0.438  0.485 1.90e-197
+                                    modelgemini 0.666 0.633  0.700  1.13e-55
+                                      modelqwen 0.223 0.212  0.235  0.00e+00
+                                ktypeconclusion 1.014 0.875  1.174  8.54e-01
+                                   ktypenumeric 0.160 0.136  0.189 2.91e-106
+                          specgeneral_knowledge 7.283 3.567 14.870  4.97e-08
+                               specmulti_source 2.234 1.830  2.728  3.03e-15
+                                   expoabstract 1.361 1.185  1.564  1.37e-05
+                                    expocaption 0.713 0.455  1.118  1.40e-01
+                                      expotable 0.649 0.463  0.911  1.24e-02
+             consaffects_experimental_operation 0.746 0.648  0.858  3.93e-05
+ consdirectly_affects_identification_conclusion 1.240 1.062  1.446  6.35e-03
+                                 year2010–2014 0.880 0.748  1.034  1.21e-01
+                                 year2015–2019 0.796 0.685  0.925  2.92e-03
+                                 year2020–2025 0.714 0.608  0.839  4.25e-05
+
+random intercept SD (question): 2.138 
+convergence messages:  
+LRT drop ktype  chi2 684.5 df 2 p 2.3e-149
+LRT drop spec   chi2 87.2 df 2 p 1.2e-19
+LRT drop expo   chi2 29.8 df 3 p 1.5e-06
+LRT drop cons   chi2 31.9 df 2 p 1.2e-07
+LRT drop year   chi2 18.1 df 3 p 0.00041
+LRT drop model  chi2 3567.9 df 3 p 0

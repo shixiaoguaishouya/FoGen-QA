@@ -1,0 +1,11 @@
+table,journal,articles,mcq,script
+Table 1,FSI: Genetics,2667,2291,analysis/check_results.py
+Table 1,FSI: Genetics Supplement Series,1861,1765,analysis/check_results.py
+Table 1,Forensic Science International,722,624,analysis/check_results.py
+Table 1,International Journal of Legal Medicine,1000,924,analysis/check_results.py
+Table 1,Journal of Forensic Sciences,838,743,analysis/check_results.py
+Table 1,Legal Medicine,498,460,analysis/check_results.py
+Table 1,Electrophoresis,389,352,analysis/check_results.py
+Table 1,Genes,208,164,analysis/check_results.py
+Table 1,Frontiers in Genetics,125,87,analysis/check_results.py
+Table 1,Total,8308,7410,analysis/check_results.py

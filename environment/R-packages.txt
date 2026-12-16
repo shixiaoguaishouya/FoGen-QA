@@ -1,0 +1,4 @@
+Reported and tested: R 4.3.3 and lme4 1.1-35.1.
+Use Rscript --vanilla from the repository root.
+Base R and the standard recommended packages suffice for stats.R and stats_paired.R.
+Regression refits use lme4 with its dependencies. No original session lockfile was available.

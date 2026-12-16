@@ -1,0 +1,31 @@
+display,file,records,group_by,quantity,sample,analysis_script,plot_script
+Fig. 1a,figures/data/图1a_题库年份分布_绘图数据.csv,21,year,Annual MCQ counts,"7,410 MCQs",figures/export/图1_导出绘图数据.py,figures/Fig1a.py
+"Fig. 1b,c",figures/data/图1bc_覆盖面共现网络_节点.csv,62,period dimension label,Article coverage nodes and edges,Period-specific articles in n_articles,figures/export/图1_导出绘图数据.py,figures/Fig1b.py|figures/Fig1c.py
+"Fig. 1b,c",figures/data/图1bc_覆盖面共现网络_连线.csv,761,period dim_a label_a dim_b label_b,Article coverage nodes and edges,Period-specific articles in n_articles,figures/export/图1_导出绘图数据.py,figures/Fig1b.py|figures/Fig1c.py
+Fig. 2,figures/data/图2_闭卷准确率_选择题-问答题-专门程度_绘图数据.csv,44,panel set subgroup spec model,Final accuracy and FCR with 95% intervals,n questions in each cell,figures/export/图2_导出绘图数据.py,figures/图2_闭卷准确率_选择题-问答题-专门程度.py
+Fig. 3,figures/data/图3_人类与模型_绘图数据_v2.csv,20,panel set grp,Matched initial and human FCR,25 GK100 and 50 G400,figures/export/图3_导出绘图数据_v2.py,figures/图3_人类参照与模型_D版.py
+Fig. 4a,figures/data/图4a_知识类型_绘图数据.csv,40,set field level model,Performance by knowledge type,n questions per cell,figures/export/图4_导出绘图数据.py,figures/fig4a.py
+Fig. 4b,figures/data/图4b_证据结构_绘图数据.csv,8,set field level model,G400 performance by evidence structure,400 questions,figures/export/图4_导出绘图数据.py,figures/fig4b.py
+Fig. 4c,figures/data/图4c_其他属性_绘图数据.csv,56,set field level model,MCQ accuracy by other attributes,"7,410 questions",figures/export/图4_导出绘图数据.py,figures/fig4c.py
+Fig. 4d,figures/data/图4d_全对全错_绘图数据.csv,8,group level,Correctness in all twelve attempts and Wilson intervals,"7,410 questions",figures/export/图4_导出绘图数据.py,figures/fig4d.py
+Fig. 5,figures/data/图5_混合效应模型_选择题与事实层_似然比检验.csv,13,panel group,Regression effect sizes and term tests,"88,920 MCQ responses and 9,936 fact decisions",figures/export/fig5_stage1/图5_导出绘图数据.py|figures/export/图5_导出绘图数据.py,figures/图5_混合效应模型_选择题与事实层.py
+Fig. 5,figures/data/图5_混合效应模型_选择题与事实层_绘图数据.csv,46,panel group level,Regression effect sizes and term tests,"88,920 MCQ responses and 9,936 fact decisions",figures/export/fig5_stage1/图5_导出绘图数据.py|figures/export/图5_导出绘图数据.py,figures/图5_混合效应模型_选择题与事实层.py
+Fig. 6a,figures/data/图6a_首答行为构成_绘图数据.csv,12,condition model,Initial answer categories,300 or 600 answers per model and stratum,figures/export/图6_导出绘图数据.py,figures/fig6a.py
+Fig. 6b,figures/data/图6b_追问后结果_绘图数据.csv,4,model,Follow-up outcomes on G400,"1,191 prompted follow-ups",figures/export/图6_导出绘图数据.py,figures/fig6b.py
+Fig. 6c,figures/data/图6c_构成_绘图数据.csv,16,gen prompt category,Final responses by prompt on matched sets,318 GPT and 186 Qwen per condition,figures/export/图7_导出绘图数据.py,figures/fig6c.py
+Fig. 6d,figures/data/图6d_三遍稳定性_绘图数据.csv,4,model,Same-choice stability across runs,"7,410 per model",figures/export/export_fig6d.py,figures/fig6d.py
+Fig. 7a,figures/data/图7a_错误类型总体_绘图数据.csv,6,etype,Contradictions by error class,"2,388 contradicted facts",figures/export/图6_导出绘图数据.py,figures/图7a_错误类型总体.py
+Fig. 7b,figures/data/图7b_错误类型_按事实与模型_绘图数据.csv,36,scope level etype,Contradictions by fact type and model,"2,388 contradicted facts per grouping",figures/export/图6_导出绘图数据.py,figures/图7b_错误类型_按事实与模型.py
+Table 1,source_data/main_tables/Table1_journals.csv,10,journal,Articles screened and MCQs retained,"8,308 articles",analysis/check_results.py,
+Table 2,source_data/main_tables/Table2_open_sets.csv,3,dataset subgroup,"Open question, article and fact counts",500 questions,analysis/check_results.py,
+Table 3,source_data/main_tables/Table3_attributes.csv,15,attribute level,Final attribute counts,"7,910 questions",analysis/check_results.py,
+Table 4,source_data/main_tables/Table4_examples.csv,9,example,"Examples of contradictions, by candidate run",9 illustrations,analysis/check_results.py,
+Table S1,source_data/supplementary_tables/TableS1.csv,7,metric,Qwen thinking comparison,1 vs 3 runs,analysis/stats/stats.R,
+Table S2,source_data/supplementary_tables/TableS2.csv,16,term_group term,MCQ regression coefficients,"88,920 responses",analysis/stats/glmer_objective.R,
+Table S3,source_data/supplementary_tables/TableS3.csv,19,term_group term,G400 fact regression coefficients,"9,936 fact decisions",analysis/stats/facts_glmer.R,
+Table S4a,source_data/supplementary_tables/TableS4a.csv,6,term,MCQ likelihood-ratio tests,"88,920 responses",analysis/stats/glmer_objective.R,
+Table S4b,source_data/supplementary_tables/TableS4b.csv,7,term,G400 likelihood-ratio tests,"9,936 fact decisions",analysis/stats/facts_glmer.R,
+Table S5a,source_data/supplementary_tables/TableS5a.csv,6,comparison,Paired MCQ differences,"7,410 questions",analysis/stats/stats.R,
+Table S5b,source_data/supplementary_tables/TableS5b.csv,6,comparison,GK100 differences,"100 questions, 44 article means",analysis/stats/stats.R,
+Table S5c,source_data/supplementary_tables/TableS5c.csv,6,comparison,G400 differences,"400 questions, 329 article means",analysis/stats/stats.R,
+Table S5d,source_data/supplementary_tables/TableS5d.csv,12,dataset model,Model minus human,"50 MCQ, 25 GK100, 50 G400",analysis/stats/stats_paired.R,

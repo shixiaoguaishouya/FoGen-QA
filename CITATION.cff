@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: Cite the FoGen-QA dataset and accompanying manuscript. Ao Cheng and Shengqiu Qu share first authorship. Publication
+  identifiers are pending. See DATA_LICENSE.md for the scope of the data license.
+type: dataset
+title: 'FoGen-QA: a literature-grounded benchmark for evaluating large language models in forensic genetics'
+version: 1.0.0-rc.2
+authors:
+- family-names: Cheng
+  given-names: Ao
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Qu
+  given-names: Shengqiu
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Wu
+  given-names: Qiushuo
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Lv
+  given-names: Meili
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Wei
+  given-names: Shanshan
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Xu
+  given-names: Jingchun
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Zhang
+  given-names: Yuting
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Yang
+  given-names: Qiuyun
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Chen
+  given-names: Xiameng
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Xiao
+  given-names: Shiwei
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+- family-names: Song
+  given-names: Chao
+  affiliation: School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu
+    611731, China
+  email: chaosong@uestc.edu.cn
+- family-names: Liang
+  given-names: Weibo
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+  email: liangweibo@scu.edu.cn
+contact:
+- family-names: Song
+  given-names: Chao
+  affiliation: School of Computer Science and Engineering, University of Electronic Science and Technology of China, Chengdu
+    611731, China
+  email: chaosong@uestc.edu.cn
+- family-names: Liang
+  given-names: Weibo
+  affiliation: Department of Forensic Genetics, West China School of Basic Medical Sciences and Forensic Medicine, Sichuan
+    University, Chengdu, China
+  email: liangweibo@scu.edu.cn
+repository-code: https://github.com/shixiaoguaishouya/FoGen-QA
+license: CC-BY-4.0

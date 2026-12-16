@@ -1,0 +1,60 @@
+{
+  "matched_units": 150,
+  "fact_labels": {
+    "n": 293,
+    "agreement": 0.962457337883959,
+    "kappa": 0.9411453197472698,
+    "confusion": {
+      "CORRECT": {
+        "CORRECT": 124,
+        "CONTRADICTED": 1,
+        "MISSING": 2
+      },
+      "CONTRADICTED": {
+        "CORRECT": 0,
+        "CONTRADICTED": 57,
+        "MISSING": 0
+      },
+      "MISSING": {
+        "CORRECT": 5,
+        "CONTRADICTED": 3,
+        "MISSING": 101
+      }
+    }
+  },
+  "category_agreement": 0.9733333333333334,
+  "flag_agreement": {
+    "substantive_answer": {
+      "n": 150,
+      "agreement": 1.0
+    },
+    "explicit_refusal": {
+      "n": 150,
+      "agreement": 1.0
+    },
+    "evidence_insufficiency_statement": {
+      "n": 150,
+      "agreement": 1.0
+    },
+    "span_unverified": {
+      "n": 150,
+      "agreement": 1.0
+    },
+    "model_mismatch": {
+      "n": 150,
+      "agreement": 1.0
+    },
+    "input_anomaly": {
+      "n": 150,
+      "agreement": 1.0
+    },
+    "schema_repaired": {
+      "n": 150,
+      "agreement": 1.0
+    },
+    "corrections_used": {
+      "n": 150,
+      "agreement": 0.98
+    }
+  }
+}

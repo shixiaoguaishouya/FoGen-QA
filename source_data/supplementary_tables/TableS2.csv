@@ -1,0 +1,17 @@
+table,term_group,term,n,odds_ratio,ci_low,ci_high,p,script
+S2,Intercept,(Intercept),88920,8.159,6.839,9.733,2.99e-120,analysis/stats/glmer_objective.R
+S2,Model (ref = GPT 6.1-sol),DeepSeek V4.1-Flash,88920,0.461,0.438,0.485,1.90e-197,analysis/stats/glmer_objective.R
+S2,Model (ref = GPT 6.1-sol),Gemini 3.8-Flash,88920,0.666,0.633,0.700,1.13e-55,analysis/stats/glmer_objective.R
+S2,Model (ref = GPT 6.1-sol),Qwen 3.8-27B,88920,0.223,0.212,0.235,<1e-300,analysis/stats/glmer_objective.R
+S2,Knowledge type (ref = Method),Conclusion,88920,1.014,0.875,1.174,0.854,analysis/stats/glmer_objective.R
+S2,Knowledge type (ref = Method),Numerical,88920,0.160,0.136,0.189,2.91e-106,analysis/stats/glmer_objective.R
+S2,Specificity (ref = Single-paper),General knowledge,88920,7.283,3.567,14.870,4.97e-08,analysis/stats/glmer_objective.R
+S2,Specificity (ref = Single-paper),Multi-source,88920,2.234,1.830,2.728,3.03e-15,analysis/stats/glmer_objective.R
+S2,Exposure (ref = Body text),Abstract,88920,1.361,1.185,1.564,1.37e-05,analysis/stats/glmer_objective.R
+S2,Exposure (ref = Body text),Figure caption,88920,0.713,0.455,1.118,0.140,analysis/stats/glmer_objective.R
+S2,Exposure (ref = Body text),Table,88920,0.649,0.463,0.911,0.0124,analysis/stats/glmer_objective.R
+S2,Consequence (ref = Background knowledge),Experimental operation,88920,0.746,0.648,0.858,3.93e-05,analysis/stats/glmer_objective.R
+S2,Consequence (ref = Background knowledge),Identification conclusion,88920,1.240,1.062,1.446,6.35e-03,analysis/stats/glmer_objective.R
+S2,Year (ref = 2005–2009),2010–2014,88920,0.880,0.748,1.034,0.121,analysis/stats/glmer_objective.R
+S2,Year (ref = 2005–2009),2015–2019,88920,0.796,0.685,0.925,2.92e-03,analysis/stats/glmer_objective.R
+S2,Year (ref = 2005–2009),2020–2025,88920,0.714,0.608,0.839,4.25e-05,analysis/stats/glmer_objective.R

@@ -1,0 +1,93 @@
+correct rate (first answers, G400): 0.304 
+facts per question: 2.07 (every fact seen 4 models x 3 runs)
+fit seconds 51 
+
+===== primary, G400: rows 9936, questions 400, facts 828, articles 329 =====
+                                           term      OR     lo       hi
+                                    (Intercept)  0.2866 0.0748    1.097
+                                  modeldeepseek  1.6216 1.3596    1.934
+                                    modelgemini  1.5713 1.3175    1.874
+                                      modelqwen  0.0996 0.0801    0.124
+                                ktypeconclusion  1.0028 0.5408    1.859
+                                ktypedefinition  2.2543 0.8224    6.179
+                                   ktypenumeric  0.4423 0.2014    0.971
+                                 numericnumeric  0.1626 0.0883    0.299
+                          specgeneral_knowledge  6.3096 2.1900   18.179
+                               specmulti_source  5.2047 3.2770    8.266
+                                   expoabstract  0.6408 0.1488    2.760
+                                    expocaption 12.2557 0.9357  160.520
+                                   expomultiple  0.6058 0.2654    1.383
+                                      expotable 12.0357 0.1162 1246.537
+             consaffects_experimental_operation  0.4788 0.2443    0.938
+ consdirectly_affects_identification_conclusion  0.9923 0.4775    2.062
+                                 year2010–2014  0.7610 0.1991    2.909
+                                 year2015–2019  1.0336 0.2907    3.675
+                                 year2020–2025  0.6017 0.1693    2.138
+        p
+ 6.81e-02
+ 7.56e-08
+ 4.95e-07
+ 1.60e-95
+ 9.93e-01
+ 1.14e-01
+ 4.21e-02
+ 5.33e-09
+ 6.45e-04
+ 2.78e-12
+ 5.50e-01
+ 5.62e-02
+ 2.34e-01
+ 2.93e-01
+ 3.19e-02
+ 9.83e-01
+ 6.90e-01
+ 9.59e-01
+ 4.32e-01
+random intercept SD: fact_id 2.307 | qid 1.536 | article 0.141 
+convergence messages:  
+
+LRT per attribute (drop one term at a time):
+  drop ktype   chi2 8.3 df 3 p 0.04
+boundary (singular) fit: see help('isSingular')
+  drop numeric chi2 34.9 df 1 p 3.6e-09
+boundary (singular) fit: see help('isSingular')
+  drop spec    chi2 51.9 df 2 p 5.3e-12
+  drop expo    chi2 6.6 df 4 p 0.16
+  drop cons    chi2 7.2 df 2 p 0.028
+  drop year    chi2 3.6 df 3 p 0.3
+  drop model   chi2 993.1 df 3 p 5.6e-215
+boundary (singular) fit: see help('isSingular')
+
+===== robustness, G400 + GK100: rows 11628, questions 500, facts 969, articles 367 =====
+                                           term       OR       lo      hi
+                                    (Intercept)   0.7484   0.2308   2.427
+                                  modeldeepseek   1.6171   1.3623   1.920
+                                    modelgemini   1.5517   1.3073   1.842
+                                      modelqwen   0.0989   0.0805   0.121
+                                ktypeconclusion   1.1547   0.6343   2.102
+                                ktypedefinition   2.8050   1.1677   6.738
+                                   ktypenumeric   0.3568   0.1579   0.806
+                                 numericnumeric   0.1221   0.0666   0.224
+             consaffects_experimental_operation   0.5431   0.2782   1.060
+ consdirectly_affects_identification_conclusion   1.1172   0.5592   2.232
+                                 year2010–2014   0.5855   0.1865   1.838
+                                 year2015–2019   0.8524   0.2877   2.526
+                                 year2020–2025   0.4506   0.1506   1.348
+                                       setGK100 340.7230 153.2818 757.377
+         p
+  6.29e-01
+  3.93e-08
+  5.04e-07
+ 1.91e-108
+  6.38e-01
+  2.11e-02
+  1.32e-02
+  1.02e-11
+  7.37e-02
+  7.54e-01
+  3.59e-01
+  7.73e-01
+  1.54e-01
+  1.97e-46
+random intercept SD: fact_id 2.226 | qid 1.807 | article 0.000 
+convergence messages: boundary (singular) fit: see help('isSingular') 

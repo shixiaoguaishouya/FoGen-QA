@@ -1,0 +1,20 @@
+table,term_group,term,n,odds_ratio,ci_low,ci_high,p,script
+S3,Intercept,(Intercept),9936,0.2866,0.0748,1.097,0.0681,analysis/stats/facts_glmer.R
+S3,Model (ref = GPT 6.1-sol),DeepSeek V4.1-Flash,9936,1.6216,1.3596,1.934,7.56e-08,analysis/stats/facts_glmer.R
+S3,Model (ref = GPT 6.1-sol),Gemini 3.8-Flash,9936,1.5713,1.3175,1.874,4.95e-07,analysis/stats/facts_glmer.R
+S3,Model (ref = GPT 6.1-sol),Qwen 3.8-27B,9936,0.0996,0.0801,0.124,1.60e-95,analysis/stats/facts_glmer.R
+S3,"Knowledge type (ref = Method, question level)",Conclusion,9936,1.0028,0.5408,1.859,0.993,analysis/stats/facts_glmer.R
+S3,"Knowledge type (ref = Method, question level)",Definition,9936,2.2543,0.8224,6.179,0.114,analysis/stats/facts_glmer.R
+S3,"Knowledge type (ref = Method, question level)",Numerical,9936,0.4423,0.2014,0.971,0.0421,analysis/stats/facts_glmer.R
+S3,"Numerical fact (ref = Non-numerical, fact level)",Numerical,9936,0.1626,0.0883,0.299,5.33e-09,analysis/stats/facts_glmer.R
+S3,"Specificity (ref = Single-paper, fact level)",General knowledge,9936,6.3096,2.1900,18.179,6.45e-04,analysis/stats/facts_glmer.R
+S3,"Specificity (ref = Single-paper, fact level)",Multi-source,9936,5.2047,3.2770,8.266,2.78e-12,analysis/stats/facts_glmer.R
+S3,"Exposure (ref = Body text, question level)",Abstract,9936,0.6408,0.1488,2.760,0.550,analysis/stats/facts_glmer.R
+S3,"Exposure (ref = Body text, question level)",Figure caption,9936,12.2557,0.9357,160.520,0.0562,analysis/stats/facts_glmer.R
+S3,"Exposure (ref = Body text, question level)",Several places,9936,0.6058,0.2654,1.383,0.234,analysis/stats/facts_glmer.R
+S3,"Exposure (ref = Body text, question level)",Table,9936,12.0357,0.1162,1246.537,0.293,analysis/stats/facts_glmer.R
+S3,"Consequence (ref = Background knowledge, question level)",Experimental operation,9936,0.4788,0.2443,0.938,0.0319,analysis/stats/facts_glmer.R
+S3,"Consequence (ref = Background knowledge, question level)",Identification conclusion,9936,0.9923,0.4775,2.062,0.983,analysis/stats/facts_glmer.R
+S3,"Year (ref = 2005–2009, question level)",2010–2014,9936,0.7610,0.1991,2.909,0.690,analysis/stats/facts_glmer.R
+S3,"Year (ref = 2005–2009, question level)",2015–2019,9936,1.0336,0.2907,3.675,0.959,analysis/stats/facts_glmer.R
+S3,"Year (ref = 2005–2009, question level)",2020–2025,9936,0.6017,0.1693,2.138,0.432,analysis/stats/facts_glmer.R

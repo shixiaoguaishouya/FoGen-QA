@@ -1,0 +1,5 @@
+gen,run,presentation_id,stage,answer_en
+gemini,run3,G-T1V3-C-078,2,"In the validation of the gamma peak-area model (by Cowell, Lauritzen, and Mortera), the simulation evidence supporting the model included:
+
+1. **Uniform distribution of simulated test p-values**: When testing goodness-of-fit through parametric simulations under the fitted model, the empirical probability integral transform (PIT) values / $p$-values followed a uniform distribution on the interval $$, demonstrating that the model is well-calibrated and neither systematically over- nor underestimates peak-area variability.
+2. **Quantile–quantile (Q–Q) plots**: Observed peak-area distributions and standardized residuals aligned closely along the identity line when plotted against values generated from the simulated gamma distributions, confirming that the gamma distribution accurately captures the empirical variance, skewness, and peak-height/area ratios (such as heterozygote balance and stutter proportions)."

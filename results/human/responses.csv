@@ -1,0 +1,977 @@
+participant_id,qid,task,subgroup,answer,idk
+P01,G-T1FSIG-A1-007,G400,source_dependent,"""Unrelated"" usually refers to the simple, but artificial, model of independent sampling of alleles from a certain gene pool.",False
+P01,G-T1FSIG-A1-026,G400,source_dependent,the peak height of the longer amplicon exceeding the peak height of the shorter amplicon,False
+P01,G-T1FSIG-A1-027,G400,self_contained,the total decrease in node impurity (approximately weighted by the proportion of samples that reach that node),False
+P01,G-T1FSIG-A2-005,G400,self_contained,"BCFtools was used to make selections of suitable candidate SNPs from publicly available 1000 Genomes Phase III variant catalogues [9]. The chromosome based VCF data from the 1000 Genomes FTP site was searched using the simple allele frequency intersect of: ‘> 0.1 in South Asian, < 0.01 in African, East Asian, European and admixed American population sample’ frequency cut-offs. Multiple-allele variants were excluded, and X-/Y-chromosome variants were identified but not compiled into the final candidate lists for each chromosome. Lists of candidate SNPs were assembled in Excel per chromosome, for further allele frequency comparisons of allele frequencies in African, East Asian, European, and American population samples to maximise the level of South Asian specificity.",False
+P01,G-T1FSIG-A2-029,G400,self_contained,"aid in the deconvolution of mixed DNA profiles and determine likelihood ratio (LR) values
+This software cannot provide information on how the DNA may have transferred though and there are studies which have shown that the last person who handled an item is not always the major contributor",False
+P01,G-T1FSIG-A3-012,G400,source_dependent,197,False
+P01,G-T1FSIG-B-006,G400,source_dependent,"1) optimal primer size: 22 bp; 2) optimal melting temperature (Tm): 64 °C (estimated by the NEB Tm Calculator https://tmcalculator.neb.com/); 3) optimal GC content of primers: 50%; 4) predicted optimal amplicon size range: 250–350 bp, except for amelogenin: 150–200 bp. Other MPprimer parameters were left to their default values.
+MPprimer examines the stability of complementarity of two primers based on thermodynamics.",False
+P01,G-T1FSIG-B-009,G400,self_contained,The chloroplast and nuclear genes,False
+P01,G-T1FSIG-B-033,G400,source_dependent,"eye, hair and skin color
+ntree",False
+P01,G-T1FSIG-B-047,G400,self_contained,all 30 SNPs included in 15 MH markers were identified,False
+P01,G-T1FSIG-B-049,G400,self_contained,"Compared with Sanger sequencing, MPS techniques have a greater ability to recognize and detect mitochondrial DNA heteroplasmic polymorphisms, especially at lower heteroplasmy levels. In this study, all three point heteroplasmies identified by Sanger sequencing were also detected by MPS. Additionally, MPS identified two heteroplasmic polymorphisms within the mtDNA control region (CR) that had not previously been reported as heteroplasmies by Sanger sequencing.",False
+P01,G-T1FSIG-B-051,G400,source_dependent,28; 30,False
+P01,G-T1FSIG-B-062,G400,self_contained,"IBD segments (IBS1 and IBS2). The amount of genome sharing was expressed as the total genetic length (cM) of shared segments, with IBD2 segments given double weight. The sum of the lengths of all IBD1 segments plus twice the sum of the lengths of all IBD2 segments.",False
+P01,G-T1FSIG-B-070,G400,self_contained,"The kit contains exonuclease III, which enables fluorescence detection by cleaving the exo probe but degrades RT-RPA products.",False
+P01,G-T1FSIG-B-102,G400,source_dependent,"165
+A more accurate prediction of ancestry will require additional markers, especially for genetically admixed individuals. Loci selected for regional or sub-continental panels [42], [43], [44] may be useful additions to future panels.",False
+P01,G-T1FSIG-B-181,G400,self_contained,"both autosomal and Y-specific
+DNA profiles obtained by the extended PCR protocol show less allele drop-outs and increased peak heights than profiles obtained by the conventional protocol. The heterozygote peak balance is not affected. Slightly more allele drop-ins are observed when genotyping with the extended PCR protocol, with the majority at +1 stutter position.",False
+P01,G-T1FSIG-B-198,G400,self_contained,"78
+24, 55",False
+P01,G-T1FSIG-C-005,G400,self_contained,100%,False
+P01,G-T1FSIG-C-017,G400,source_dependent,10000,False
+P01,G-T1FSIG-C-045,G400,source_dependent,whole transcriptome shotgun sequencing. I can't find the answer for the second question.,False
+P01,G-T1FSIG-C-068,G400,source_dependent,"DNA barcoding of pollen.
+
+Many applications will yield very small numbers of pollen grains; destructive sampling means that the pollen can no longer be analyzed with morphological methods.",False
+P01,G-T1FSIG-C-080,G400,self_contained,"STRmix
+degradation, locus specific amplification efficiency (LSAE), replicate efficiency, and template amount (represented by a relative fluorescent unit [RFU] proxy)",False
+P01,G-T1V3-A1-009,G400,self_contained,the ratio between the number of different haplotypes and the total number of haplotypes,False
+P01,G-T1V3-A1-013,G400,source_dependent,One was to term the result as ‘accurate’ if the number of contributors in the sample had the highest probability (Maximum probability). The other method defined an accurate result as one in which the number of contributors in the sample had a probability of at least 1% (1% probability).,False
+P01,G-T1V3-A3-005,G400,source_dependent,18.750 mM,False
+P01,G-T1V3-A3-025,G400,source_dependent,p＞0.5,False
+P01,G-T1V3-B-015,G400,self_contained,"epg: the DNA profile with peak heights
+single (apparently homozygous) peak with the peak height of a heterozygous allele
+DNA degradation may lead to a poor quality epg in which peak heights are too variable to detect null alleles",False
+P01,G-T1V3-B-019,G400,self_contained,"3060 loci (from 108 complete aSTR genotypes and 38 Y-STR haplotypes)
+GeneMapper® ID-X Software version 1.4 (Thermo Fisher Scientific) was used for sizing and allele calling of the CE data.",False
+P01,G-T1V3-B-027,G400,self_contained,"Any static threshold used on family size will be sensitive to the amount of input DNA, which will vary across sample types and conditions as well as applications.
+The use of random forests allows for a more nuanced approach, that may correctly classify, for example, a read from a UMI family when its size is small, yet its other properties (high purity, no near neighbor UMIs) otherwise predict that the call is correct. Further, not only are the results more accurate for the random forest approach (both AUCs are ∼0.9), the ROC curves are more similar both in shape and in the threshold employed, especially once the random forest prediction exceeds ∼0.65, suggesting more resilience to the effects of variable DNA inputs.",False
+P01,G-T1V3-B-032,G400,source_dependent,"All markers have the same weight in this approach, which is probably unrealistic. As an alternative approach, a numerical scoring method is described in which values are assigned to each of the used mRNA markers (five per body fluid, in individual multiplexes, single amplification each) based on correct and incorrect expression in samples of known origin [74]. From these numerical values a body fluid score is calculated and positive body fluid identification is given when the combined marker value is higher than a pre-determined threshold value.",False
+P01,G-T1V3-B-077,G400,self_contained,"GAPDH and hsa_circ_0003363 were the most stable genes among the three housekeeping genes and four circRNAs, respectively.",False
+P01,G-T1V3-B-079,G400,self_contained,17 Y-STR markers included in the Yfiler kit; only one specimen per group was retained in the sample set,False
+P01,G-T1V3-B-086,G400,self_contained,"Reduce false positives; only requiring genotyping one of the members of the pedigree; the frequency of the haplotypes in mtDNA or alleles in Y-STRs; does not avoid genotyping POIs that, with a high FPR, could be expensive in terms of time and resources.",False
+P01,G-T1V3-B-101,G400,self_contained,"STRmix is a commercial software based on Bayesian approach using Markov Chain Monte Carlo (MCMC). A log-normal distribution is assumed for the peak height and the drop-in is modeled using either a Gamma or Uniform distribution.
+Drop-in peaks, the peak heights are modeled in both quantitative computer tools [37], EuroForMix using a Lambda distribution (λ), where the software’s default value of 0.01 was used, and STRmix™ employs either a Gamma (ɣ) or Uniform distribution, the latter having been considered in this work.",False
+P01,G-T1V3-B-104,G400,self_contained,"mtDNA does not exhibit recombination and is inherited strictly through the maternal line. In forensic genetics, the control region of the mitochondrial genome (mtGenome), particularly hypervariable regions I and II, is primarily typed due to the high concentration of polymorphisms in these regions.",False
+P01,G-T1V3-B-111,G400,self_contained,"the likelihoods are calculated as the conditional probability of observing genetic marker data for a set of individuals given a precise hypothesis about their relatedness. Important parameters for the likelihood calculations are population estimates of allele frequencies, genetic maps as well as information about the association of alleles (gametic equilibrium).
+",False
+P01,G-T1V3-B-159,G400,source_dependent,"Plastic contained more particles, including aggregates with abundant copper, shown as silicates and oxides with copper, allowing to suggest that plastic could be more suitable as a secondary surface to collect metal particles.",False
+P01,G-T1V3-B-185,G400,self_contained,"homozygous genotype (two identical alleles)
+For an ideal PCR-process, the peak heights belonging to a heterozygous genotype are expected to be equally large, while the peak height of a homozygous genotype is expected to be twice as large as the alleles from a heterozygous genotype.",False
+P01,G-T1V3-B-187,G400,self_contained,Insertion-/deletion polymorphism between the repeat region of the STR locus and the primer binding site can also cause genotypes that vary between different kits/primer sets.,False
+P01,G-T1V3-B-200,G400,source_dependent,Analysis of Y-SNPs is useful in gaining insight into human demographic history because of their low mutation rates.,False
+P01,G-T1V3-C-022,G400,source_dependent,"Multinomial logistic regression, which showed low percentages of correct classifications.",False
+P01,G-T1V3-C-050,G400,source_dependent,"GrandFiler Y-STR Panel
+92.47%",False
+P01,G-T1V3-C-079,G400,source_dependent,"IGG
+some database user interviewees and some professional stakeholder interviewees, such as those from the criminal justice system, anchored their opinions about IGG in a conception of genetic exceptionalism [36]. They perceived DNA to be “unique” (user 15) in the sense that “DNA is part of you” (professional stakeholder 42-CJS/academic), “much more personal” (user 21), and “a bit more than publicly available information”. Because of this, interviewees viewed IGG as much more powerful than other surveillance technologies.",False
+P01,G-T1V3-C-089,G400,source_dependent,"CL
+There are two steps in the Chow-Liu method. The first of these is the determining the Chow-Liu tree (the factorisation) and this requires only estimates of the one- and two-way probability tables to estimate the mutual information. The second step uses the factorisation implied by the tree to estimate the joint probability by a number of conditional probabilities that need to be estimated. We use maximum likelihood estimation for the second step. This is implemented in the bn.fit function in the bnlearn [20] package.",False
+P01,G-T1V3-C-101,G400,source_dependent,"LR
+LR values were underestimated if linkage was ignored for unrelated individual pairs and were overestimated if linkage was ignored for related individuals whether in 2nd-degree kinship analysis or 3rd-degree kinship analysis.",False
+P01,G-T1V3-C-104,G400,source_dependent,"A bracketed sequence approach for NGS STR allele sequences. It consists of repetitive elements enclosed in brackets and a numeric representation of the repeat length. Depending on the additional information attached to the bracketed STR repeat data, the bracketed sequence approach can be intuitive to report and explain results.",False
+P01,G-T1V3-C-129,G400,source_dependent,"GlobalFiler kit
+stutter filter sets determined by Life Technologies during developmental validation studies of the GlobalFiler kit. Stutter filters obtained in the developmental validation study (based on a higher population data set) were used in this study for the rest of experiments, due to the high similarity with the stutter filters obtained in the present study.",False
+P01,G-T1V3-C-175,G400,source_dependent,"FamLink 1.16
+Although FamLink can consider linkage, it is specialized for linked markers and does not currently include mutation.",False
+P01,G-T1V3-C-194,G400,source_dependent,"PLiRT-PCR
+the current study demonstrates high specificity and sensitivity of the PLiRT-PCR assay. Both SP10 and PSA probes did not exhibit false detection signals or cross-reactivity with irrelevant target proteins or cells and revealed that the assay can be successfully applied on post-coital vaginal swabs from sexual assault evidence. The high sensitivity of the assay is demonstrated by the recognition of PSA in blood.",False
+P01,G-T1V3-C-197,G400,self_contained,"monSTR
+The averaged CR for the cat, dog, and horse samples was 0.37% (± 0.40%), 0.09% (± 0.11%), and 0.08% (± 0.14%), respectively.",False
+P01,GK001,GK100,,"Simple: The repeat units are essentially identical in length and base composition.
+
+Compound: Two or more types of repeat motifs are present within the same locus, and the repeat units are essentially identical in length.
+
+Complex: The repeat motifs differ in both sequence and length among alleles at the same locus.",False
+P01,GK002,GK100,,"Individual repeat unit: The base composition of the repeat unit.
+
+Whole allele: The number of repeats and the total length of the allele.
+
+Arrangement of the repetitive sequence: Whether non-repetitive sequences are inserted between repeat units within the allele.",False
+P01,GK004,GK100,,Replication slippage,False
+P01,GK014,GK100,,"A sequencing depth of at least 30× is required, and each read must cover all sites within the microhaplotype.",False
+P01,GK015,GK100,,Tandemly repeated DNA sequences consisting of repeat units of 2–6 bases,False
+P01,GK018,GK100,,"Two different bases coexist in the mtDNA of the same cell, tissue, or individual.",False
+P01,GK019,GK100,,"Nuclear mitochondrial pseudogenes, also known as nuclear mitochondrial insertions, are sequences formed by the integration of mitochondrial DNA fragments into the nuclear genome.",False
+P01,GK021,GK100,,"Due to contamination, mtDNA from different samples is introduced into the same analytical workflow, resulting in mtDNA fragments from different individuals being assembled into a single sequence during sequencing.",False
+P01,GK028,GK100,,"Females carry two X chromosomes, while males carry one X chromosome. A father transmits his X chromosome to his daughters.",False
+P01,GK029,GK100,,A SNP refers to DNA sequence polymorphism resulting from a single-base variation at a specific position in the genome.,False
+P01,GK032,GK100,,Simply add the original allele frequencies together.,False
+P01,GK033,GK100,,"The Y chromosome is inherited exclusively from father to son. Therefore, male individuals within the same paternal lineage share an identical non-recombining region of the Y chromosome, except for mutations.",False
+P01,GK035,GK100,,"The higher the average heterozygosity, the better, with a minor allele frequency greater than 5%. The smaller the allele frequency differences between populations, the better.",False
+P01,GK040,GK100,,"At the sub-source level, only the likelihood ratio relating the suspect to the sample can be determined, without establishing what activity caused the DNA to be deposited there. However, some studies have assessed the activity level based on the quantity and distribution patterns of DNA in specific areas.",False
+P01,GK057,GK100,,"核查不同亲缘关系的概率估计，根据现实逻辑关系核查
+Inferred relationships are merely probability estimates of different possible kinship relationships, and the relationship with the highest probability is selected. However, inconsistencies may arise in practice. For example, A and B may be inferred to be full siblings, and A and C may also be inferred to be full siblings, while B and C are not. Therefore, the probability estimates of different kinship relationships must be reviewed and checked for logical consistency with real-world relationships.",False
+P01,GK067,GK100,,"This indicates that the suspect is related to this individual, who can serve as an “anchor point” within the pedigree to help investigators identify the family. Investigators can further narrow down the pool of suspects by determining the specific kinship relationship between the suspect and this individual, ultimately helping them identify potential suspects and conduct further DNA comparisons.",False
+P01,GK072,GK100,,"DNA methylation is an epigenetic modification influenced by various factors, including health status and environmental exposure, which can increase or decrease methylation levels. If these factors affect the methylation sites included in an age-prediction model, failure to evaluate their effects may reduce the predictive accuracy of the model.",False
+P01,GK073,GK100,,"Methylation values generated by different assay platforms may exhibit systematic differences. For example, one assay technology may inherently produce higher methylation values than others. If a model is constructed using only this technology, its accuracy will not be affected. However, when data generated by multiple assay technologies are combined to construct a model, such systematic biases may lead to discrepancies between the training and testing datasets, resulting in reduced age-prediction accuracy.",False
+P01,GK078,GK100,,"De novo methylation: Existing methylation marks are first erased before early embryonic development, followed by de novo methylation, which re-establishes somatic DNA methylation patterns through large-scale methylation during early embryonic development. Its function is to establish an epigenetic state that supports subsequent somatic cell differentiation and stable cellular identity by restricting most inappropriate transcriptional activity.
+
+Maintenance methylation: After DNA replication, maintenance methylation ensures that the newly synthesized DNA strand inherits the methylation pattern of the original strand, thereby maintaining the stability of epigenetic information.",False
+P01,GK083,GK100,,"The A260/A280 and A260/A230 ratios are used to assess DNA purity. DNA has an absorption peak at 260 nm, impurities such as phenol have an absorption peak at 230 nm, and proteins have an absorption peak at 280 nm. Because these absorption peaks are close to one another, residual impurities such as phenol or proteins can increase the absorbance at 230 nm and 280 nm, thereby increasing the absorbance at 260 nm and resulting in an overestimation of DNA concentration.",False
+P01,GK085,GK100,,"Advantage: Even if most copies are lost, the remaining copies can still be detected, maintaining a certain level of detection sensitivity in trace or degraded samples.
+
+Limitation: Copy numbers may naturally vary significantly among individuals, making quantification results difficult to compare across donors.",False
+P01,GK086,GK100,,"1. Cell lysis and nucleic acid release: Physical or chemical methods are used to disrupt cellular structures, such as the cell membrane and nuclear membrane, releasing nucleic acids from the cells into the extraction system and laying the foundation for subsequent purification.
+
+2. Impurity separation and purification: After nucleic acids are released, the extraction system contains numerous impurities, including proteins, lipids, polysaccharides, and contaminants originally present in the forensic sample, such as humic acid in soil. These impurities can interfere with subsequent nucleic acid amplification and analysis and must therefore be separated and removed through purification.",False
+P01,GK087,GK100,,"Due to their unique structure, bones are highly resistant to decomposition and can be preserved for long periods. Even after skeletonization, bone fragments can be examined histomorphologically using ground sections of bone tissue for species identification. DNA can also be extracted from these fragments for species identification and individual identification.
+
+Teeth are organs in the oral cavity composed of highly calcified tissues. They are the hardest tissues and the longest-preserved organs in the human body and are relatively resistant to environmental, physical, and chemical factors. This stability makes dental identification an important aspect of forensic biological evidence examination.",False
+P01,GK095,GK100,,"Populations with greater genetic differentiation are more accurately distinguished, whereas populations with lower genetic differentiation are more likely to be misclassified.",False
+P01,GK100,GK100,,"Binding: DNA selectively binds to the silica membrane matrix.
+
+Washing: Various buffers pass through the silica membrane, washing away proteins and other impurities.
+
+Elution: After all impurities have been removed, the DNA bound to the silica membrane is dissolved in TE buffer or water and eluted from the membrane into a collection tube.",False
+P01,doc-0a99b52bba712376:A,MCQ,,D,
+P01,doc-0c9f2323a399df47:A,MCQ,,D,
+P01,doc-0f14dcd11c4b3b8f:A,MCQ,,C,
+P01,doc-1a7fddd05565956c:A,MCQ,,A,
+P01,doc-2bbe72141bc6f14c:A,MCQ,,A,
+P01,doc-347b07a57487312f:B,MCQ,,C,
+P01,doc-34bfe2435a0a58eb:B,MCQ,,A,
+P01,doc-41ddd9d55574e59f:A,MCQ,,B,
+P01,doc-4ac39c3a7cfeeba3:B,MCQ,,D,
+P01,doc-54630924e632ae32:B,MCQ,,A,
+P01,doc-54e3ede9f0d0653b:A,MCQ,,B,
+P01,doc-5ad2c17573832842:A,MCQ,,C,
+P01,doc-5baa257f052d017d:B,MCQ,,C,
+P01,doc-627155a3cd8b201d:A,MCQ,,C,
+P01,doc-6b1bb74a3e4324e8:B,MCQ,,D,
+P01,doc-6c93ad1a8c086451:A,MCQ,,D,
+P01,doc-6d5fa222927cc674:A,MCQ,,B,
+P01,doc-6e269058e03328cd:A,MCQ,,A,
+P01,doc-6e30dbe3c37624e4:A,MCQ,,D,
+P01,doc-72d8212043659dc9:A,MCQ,,A,
+P01,doc-74ed28656b386dd2:A,MCQ,,C,
+P01,doc-7be3088b6d13bd58:B,MCQ,,D,
+P01,doc-84b2c12a2bc1551f:A,MCQ,,A,
+P01,doc-8a34eee830ba78ab:A,MCQ,,D,
+P01,doc-90e1763a6de021dd:A,MCQ,,A,
+P01,doc-90ee139d66e152c6:A,MCQ,,B,
+P01,doc-92d38ac93bd240d2:B,MCQ,,D,
+P01,doc-93ed6698059bb0c1:B,MCQ,,B,
+P01,doc-94395285488f10d6:A,MCQ,,D,
+P01,doc-962ccf7c20726b13:A,MCQ,,C,
+P01,doc-9655c43ea422fca0:B,MCQ,,A,
+P01,doc-9969a381134b7464:B,MCQ,,B,
+P01,doc-a1e3a86a53e9565b:A,MCQ,,D,
+P01,doc-ab61b815c560dd97:B,MCQ,,C,
+P01,doc-ad9081d457731f1e:B,MCQ,,B,
+P01,doc-ae501ab9e8076313:B,MCQ,,C,
+P01,doc-b477b64bd1c66426:A,MCQ,,D,
+P01,doc-b5c3725368841518:A,MCQ,,C,
+P01,doc-ba7881d2f8123e82:A,MCQ,,A,
+P01,doc-c176d4dcaab31e66:B,MCQ,,D,
+P01,doc-d15b09bafa4b9674:A,MCQ,,C,
+P01,doc-d570f35d90c54311:B,MCQ,,A,
+P01,doc-d7746825b9716b8e:B,MCQ,,B,
+P01,doc-de880b67202307d8:B,MCQ,,B,
+P01,doc-dfbb8969712397db:B,MCQ,,C,
+P01,doc-e033c3cb01e10804:A,MCQ,,B,
+P01,doc-e39dbb091aad6ffe:A,MCQ,,B,
+P01,doc-f25abe1606467205:A,MCQ,,B,
+P01,doc-f92428c19560c69e:B,MCQ,,A,
+P01,doc-fa434a51b4a549b5:B,MCQ,,B,
+P02,G-T1FSIG-A1-007,G400,source_dependent,"usually refers to thesimple, but artificial, model of independent sampling of allelesfrom a certain gene pool.",False
+P02,G-T1FSIG-A1-026,G400,source_dependent, the peak height of the longer amplicon exceeding the peak height of the shorter amplicon.,False
+P02,G-T1FSIG-A1-027,G400,self_contained,the total decrease in node impurity (approximately weighted by the proportion of samples that reach that node) averaged over all trees in the forest.,False
+P02,G-T1FSIG-A2-005,G400,self_contained,"BCFtools was used to make selections of suitable candidate SNPs from publicly available 1000 Genomes Phase III variant catalogues ;
+",False
+P02,G-T1FSIG-A2-029,G400,self_contained,,True
+P02,G-T1FSIG-A3-012,G400,source_dependent,197,False
+P02,G-T1FSIG-B-006,G400,source_dependent,"optimal primer size: 22 bp; 2) optimal melting temperature (Tm): 64 °C ; 3) optimal GC content of primers: 50%; 4) predicted optimal amplicon size range:250-200bp;
+Other MPprimer parameters were left to their default values;
+v3.0 [47] was used to predict amplicons and estimate potential non-specific (cross-) amplification between primer pairs, primer dimerization and hairpin formation.",False
+P02,G-T1FSIG-B-009,G400,self_contained,The chloroplast and nuclear genes have been most used as genetic markers for poppy species identification,False
+P02,G-T1FSIG-B-033,G400,source_dependent,"eye color, hair color and skin color ;
+The parameter of tree for RF",False
+P02,G-T1FSIG-B-047,G400,self_contained,The chloroplast and nuclear genes have been most used as genetic markers for poppy species identification,False
+P02,G-T1FSIG-B-049,G400,self_contained,"results indicate that MPS-generated full miDNA genome sequences may have great utility in forensic real casework applications, with a pronounced gain of genetic in- formation and discrimination power provided by coding region evaluation and the enhanced capacity of heteroplasmies determination.",False
+P02,G-T1FSIG-B-051,G400,source_dependent,"28,30",False
+P02,G-T1FSIG-B-062,G400,self_contained,"a minimum IBD, segment length of 7 CM;
+",False
+P02,G-T1FSIG-B-070,G400,self_contained,"The TwistAmp exo kit contains exonuclease III, which enables fluorescence detection by cleaving the exo probe but degrades RT-RPA products",False
+P02,G-T1FSIG-B-102,G400,source_dependent,".The genotype acceptance criteria were: 1) a minimum read threshold of 80 reads and 2) a heterozygote balance (Hb) ranging from 0.3 to 3. The Hb was calculated as number of reads for one nucleotide divided by number of reads for the other nucleotide in thecalled genotype in the order A, C, G, and T. Furthermore, samples withmore than 16 locus dropouts and samples with identical SNP sequenceswere excluded from the subsequent analyses.",False
+P02,G-T1FSIG-B-181,G400,self_contained,"autosomal and Y-specific DNA profiles obtained by the extended PCR protocol show less allele drop-outs and increased peak heights than profiles obtained by the conventional protocol. The heterozygote peak balance is not affected. Slightly more allele drop-ins are observed when genotyping with the extended PCR protocol, with the majority at +1 stutter position.",False
+P02,G-T1FSIG-B-198,G400,self_contained,"231markers;
+including the 24 piSNPs and the 55 aiSNPs;
+",False
+P02,G-T1FSIG-C-005,G400,self_contained,100% accuracy.,False
+P02,G-T1FSIG-C-017,G400,source_dependent,10000,False
+P02,G-T1FSIG-C-045,G400,source_dependent,transcriptome shotgun sequencing.,False
+P02,G-T1FSIG-C-068,G400,source_dependent,"DNA barcoding，
+t he fact that pollen samples must be destroyed to be sequenced and thus cannot be retained as stored evidence",False
+P02,G-T1FSIG-C-080,G400,self_contained,"STRmix™ degradation, locus specific amplification efficiency (LSAE), replicate efficiency, and template amount",False
+P02,G-T1V3-A1-009,G400,self_contained,"Any static threshold used on family size will be sensitive to the amount of input DNA, which will vary across sample types and conditions as well as applications. The use of random forests allows for a more nuanced approach, that may correctly classify, for example, a read from a UMI family when its size is small, yet its other properties (high purity, no near neighbor UMIs) otherwise predict that the call is correct. Further, not only are the results more accurate for the random forest approach (both AUCs are ∼0.9), the ROC curves are more similar both in shape and in the threshold employed, especially once the random forest prediction exceeds ∼0.65, suggesting more resilience to the effects of variable DNA inputs.",False
+P02,G-T1V3-A1-013,G400,source_dependent,One in which the number of contributors in the sample had a probabilityof at least 1%,False
+P02,G-T1V3-A3-005,G400,source_dependent,2 nM,False
+P02,G-T1V3-A3-025,G400,source_dependent,P>0.5,False
+P02,G-T1V3-B-015,G400,self_contained,"epg(the DNA profile with peak heights);
+they give rise to a single (apparently homozygous) peak with the peak height of a heterozygous allele.;
+ DNA degradation may lead to a poor quality epg in which peak heights are too variable to detect null alleles. This reinforces the need for a procedure that does not rely on inspection of peak heights.",False
+P02,G-T1V3-B-019,G400,self_contained,"direct comparison of UAS developed fragment length results to capillary electrophoresis (CE) based data identified only two allele call discrepancies when no UAS quality flag was triggered. Review of the ForenSeq data indicated that most samples with total sequence read counts exceeding 40,000 could be interpreted to develop nearly complete aSTR genotypes or Y-STR haplotypes.",False
+P02,G-T1V3-B-027,G400,self_contained,"a read from a UMI family when its size is small, yet its other properties (high purity,
+no near neighbor UMis) otherwise predict that the call is correct. Further, not only are the results more accurate for the random forest approach (both AUCs are -0.9), the ROC curves are more similar both in shape and in the threshold employed, especially once the random forest prediction exceeds -0.65, suggesting more resilience to the effects of
+variable DNA inputs.",False
+P02,G-T1V3-B-032,G400,source_dependent,"limitation:all markers have the same weight in this approach, which is probably unrealistic.
+alternative approach: a numerical scoring method",False
+P02,G-T1V3-B-077,G400,self_contained," Three statistical algorithms consistently ranked GAPDH and hsa_circ_0003363 as the most stable genes among the three housekeeping genes and four circR- NAs, respectively, across all 30 samples.we selected the combination of GAPDH and hsa_circ_0003363 as the most suitable ICGs reference genes for standardization in our subsequent studies on discriminating MZTs.",False
+P02,G-T1V3-B-079,G400,self_contained,"the 17 Y-STR markers included in the Yfiler kit;
+In all such cases, only one specimen per
+group was retained in the sample set.",False
+P02,G-T1V3-B-086,G400,self_contained,"could be used to reduce the expected number of false positives;
+All these strategies are powerful and have the advantage of only requiring genotyping one of the members of the pedigree.   ;
+  frequency of the haplo- types in miDNA or alleles in Y-STRs.   ;  
+with a high FPR, it does not avoid genotyping POls that could be expensive in terms of time and resources.    ;",False
+P02,G-T1V3-B-101,G400,self_contained," Markov Chain Monte Carlo (MCMC);
+ A log-normal distribution ",False
+P02,G-T1V3-B-104,G400,self_contained,m t DNA does not exhibit recombination and is inherited strictly through the maternal line; due to its high concentration of polymorphisms,False
+P02,G-T1V3-B-111,G400,self_contained,"the conditionalprobability of observing some genetic marker data for a set of individuals and some precise hypothesis about the relationship betweenthe individuals. Likelihoods for mutually exclusive hypotheses can be compared using a likelihood ratio;
+population allele frequencies, genetic positions of the markers as well as population substructures.",False
+P02,G-T1V3-B-159,G400,source_dependent,"copper particles could be abundantly detected on the hands of the volunteers after contact with the copper surface. Particles containing silicates with copper were shown on plastic, while they were only found in 1/3 of samples on glass.
+The results suggest that this original ESEM-DNA parallel approach could potentially allow the tracking of DNA transfer and metal particles at a crime scene.
+",False
+P02,G-T1V3-B-185,G400,self_contained,"genotype (two identical alleles);
+while the peak height of a homozygous genotype is expected to be twice as large as the alleles from a heterozygous genotype.",False
+P02,G-T1V3-B-187,G400,self_contained," Insertion-/deletion polymorphism between the repeat region of the STR locus and the primer binding site ;can also cause
+genotypes that vary between different kits/primer sets.",False
+P02,G-T1V3-B-200,G400,source_dependent,the use of Serbian population history and mutation-rate property,False
+P02,G-T1V3-C-022,G400,source_dependent,age prediction model based on multivariate quantile regression；showed low percentages of correct classifications,False
+P02,G-T1V3-C-050,G400,source_dependent,"GrandFiler Y-STR Panel;
+ 92.47%",False
+P02,G-T1V3-C-079,G400,source_dependent,"IGG ;
+able to articulate a range of social and ethical concerns.",False
+P02,G-T1V3-C-089,G400,source_dependent,"the Chow-Liu tree (the factorisation);
+first step is the determining the Chow-Liu tree (the factorisation),  The second step uses the factorisation implied by the tree to estimate the joint probability by a number of conditional probabilities that need to be estimated.
+",False
+P02,G-T1V3-C-101,G400,source_dependent,LR values were underestimated if linkage was ignored for unrelated individual pairs and were overestimated if linkage was ignored for related individuals whether in 2nd-degree kinship analysis or 3rd-degree kinship analysis.,False
+P02,G-T1V3-C-104,G400,source_dependent,"The study used the bracketed sequence approach.This approach has been used historically to aid in the visualization of repeat region sequences.It consists of repetitive elements enclosed in brackets and a numeric representation of the repeat length, such as [TCTA]9, [TCTA]9, or TCTA[9].Depending on the additional information attached to the bracketed STR repeat data, the bracketed sequence approach can be intuitive to report and explain results.",False
+P02,G-T1V3-C-129,G400,source_dependent,"GlobalFiler™ PCR Amplification Kit;
+The estimated stutter filter) was also displayed, in comparison with the stutter filter sets determined by Life Technologies during developmental validation studies of the GlobalFiler™ kit;
+due to the high similarity with the stutter filters
+obtained in the present study",False
+P02,G-T1V3-C-175,G400,source_dependent,"FamLink version 1.16;
+Although FamLink can consider linkage, it is specialized for linked markers and does not currently include mutation.",False
+P02,G-T1V3-C-194,G400,source_dependent,"PLiRT-PCR PSA probesdetected PSA in neat and liquid semen diluted down to 1:10"".Whereas, SP10 probes only enabled detection of sperm cells in neat,1:102, and 1:102 sperm cell lysates. Similar results were ob-served when the proximity probes were tested with semen elute pro-ducts from cotton swabs spiked with neat seminal fluid",False
+P02,G-T1V3-C-197,G400,self_contained,"The 21-plex STR panel monSTR；
+The averaged CR for the cat, dog, and horse samples was 0.37% ( 0.40%), 0.09% ( ≤ 0.11%), and 0.08% ($ 0.14%), re- spectively.",False
+P02,GK001,GK100,,"For simple STR repeat, the repeat unit length and base sequence of the motif are consistent; at some loci, only one or a very few alleles show minor differences in base composition or base number. Compound repeat structure have two or more motifs within the same locus. For complex repeat structure, the motifs of alleles at the same locus differ in both sequence and length.",False
+P02,GK002,GK100,,,True
+P02,GK004,GK100,,"1.Mismatch initiation: In the STR repeat region, DNA polymerase may temporarily dissociate from the template while extending the primer, causing local single-strand slippage in the template strand or the newly synthesized strand.
+2.Mismatch extension: After DNA polymerase rebinds, it continues extension using the slipped single strand as a template, ultimately generating amplification products whose repeat number differs from that of the target allele by ±1.",False
+P02,GK014,GK100,,"To directly determine the complete haplotype, a single-molecule sequencing read must cover every polymorphic SNP site within the microhaplotype locus.",False
+P02,GK015,GK100,,STR is a tandem repeat sequence with a core repeat unit of 2–6 bp and a repeat number of 5–60.,False
+P02,GK018,GK100,,Point heteroplasmy manifests as the presence of two or more different bases at the same nucleotide position.,False
+P02,GK019,GK100,,A nuclear mitochondrial insertion（NUMTs)  is a sequence formed by the integration of a mitochondrial DNA fragment into another nuclear genome.,False
+P02,GK021,GK100,,It refers to a chimeric haplotype artificially created during laboratory procedures when DNA fragments belonging to different mtDNA lineages (haplogroups) are incorrectly assembled together due to sample mix-up or cross-contamination.,False
+P02,GK028,GK100,,"Females carry two X chromosomes, and a father transmits an X chromosome to his daughter.",False
+P02,GK029,GK100,,SNP refers to DNA sequence polymorphism formed by a single-base variation at a specific position in the genome.,False
+P02,GK032,GK100,,Sum the allele frequencies of the individual alleles within this category.,False
+P02,GK033,GK100,,Because different males within the same paternal lineage all share the same Y-STR haplotype (except for mutations).,False
+P02,GK035,GK100,,"The average within-population heterozygosity should be relatively high, and the allele-frequency differences among different populations should be as small as possible.",False
+P02,GK040,GK100,,"An analyst should not directly apply a sub-source likelihood ratio to an activity-level dispute. Instead, the analyst should separately evaluate and calculate a likelihood ratio for the activity-level proposition, or clearly state that the sub-source likelihood ratio addresses only the source of the DNA, not the activity that deposited it.",False
+P02,GK057,GK100,," pairwise relationship inferences are local evidence and cannot be used directly to construct a complete pedigree; consistency checks, biological constraints, and global evaluation are required before assembling a reliable pedigree.",False
+P02,GK067,GK100,,"At this point, the individual can be excluded as a direct suspect; however, if their profile is found to be similar to that of the crime-scene sample, it can serve as a lead for a familial relationship.",False
+P02,GK072,GK100,,Because the accuracy of DNA methylation age-prediction models is affected by factors such as disease status and environmental exposure.,False
+P02,GK073,GK100,,"After switching platforms, the systematic bias and error may differ between platforms.",False
+P02,GK078,GK100,,"DNA methylation is generally divided into two modes: de novo methylation and maintenance methylation. The former refers to the generation of new methylation at a new site independent of existing methylated DNA strands. The latter refers to the process in which, at a methylated site on one DNA strand, after replication, the corresponding site on the complementary strand also becomes methylated—that is, methylation modification occurs at the corresponding position of the newly synthesized strand produced by semi-conservative replication of methylated DNA.",False
+P02,GK083,GK100,,"The wavelength of maximum absorbance for DNA is between 250 and 270 nm, while the presence of phenol may cause high absorbance at 270 nm, and the UV absorbance of proteins can also lead to relatively large errors in the final results.",False
+P02,GK085,GK100,,"It has relatively high sensitivity, but it can only be used for qualitative detection—that is, whether there is a match—while quantitative detection is often inaccurate.",False
+P02,GK086,GK100,,Lyse cells to release DNA ;Separate and purify DNA: ,False
+P02,GK087,GK100,,"Because the dental pulp cavity and the interior of bone (cancellous bone) are relatively enclosed environments, DNA can be preserved relatively intact.",False
+P02,GK095,GK100,,"This will result in relatively large errors when distinguishing populations and estimating admixture proportions.
+",False
+P02,GK100,GK100,,"Binding is to allow DNA to adsorb onto the silica membrane; washing is to remove other cellular components besides DNA, PCR inhibitors, and other impurities; elution is to wash the DNA off the silica membrane.",False
+P02,doc-0a99b52bba712376:A,MCQ,,D,
+P02,doc-0c9f2323a399df47:A,MCQ,,D,
+P02,doc-0f14dcd11c4b3b8f:A,MCQ,,C,
+P02,doc-1a7fddd05565956c:A,MCQ,,A,
+P02,doc-2bbe72141bc6f14c:A,MCQ,,A,
+P02,doc-347b07a57487312f:B,MCQ,,C,
+P02,doc-34bfe2435a0a58eb:B,MCQ,,A,
+P02,doc-41ddd9d55574e59f:A,MCQ,,B,
+P02,doc-4ac39c3a7cfeeba3:B,MCQ,,D,
+P02,doc-54630924e632ae32:B,MCQ,,A,
+P02,doc-54e3ede9f0d0653b:A,MCQ,,B,
+P02,doc-5ad2c17573832842:A,MCQ,,C,
+P02,doc-5baa257f052d017d:B,MCQ,,C,
+P02,doc-627155a3cd8b201d:A,MCQ,,C,
+P02,doc-6b1bb74a3e4324e8:B,MCQ,,C,
+P02,doc-6c93ad1a8c086451:A,MCQ,,D,
+P02,doc-6d5fa222927cc674:A,MCQ,,B,
+P02,doc-6e269058e03328cd:A,MCQ,,A,
+P02,doc-6e30dbe3c37624e4:A,MCQ,,B,
+P02,doc-72d8212043659dc9:A,MCQ,,D,
+P02,doc-74ed28656b386dd2:A,MCQ,,C,
+P02,doc-7be3088b6d13bd58:B,MCQ,,D,
+P02,doc-84b2c12a2bc1551f:A,MCQ,,A,
+P02,doc-8a34eee830ba78ab:A,MCQ,,D,
+P02,doc-90e1763a6de021dd:A,MCQ,,A,
+P02,doc-90ee139d66e152c6:A,MCQ,,B,
+P02,doc-92d38ac93bd240d2:B,MCQ,,D,
+P02,doc-93ed6698059bb0c1:B,MCQ,,B,
+P02,doc-94395285488f10d6:A,MCQ,,D,
+P02,doc-962ccf7c20726b13:A,MCQ,,C,
+P02,doc-9655c43ea422fca0:B,MCQ,,A,
+P02,doc-9969a381134b7464:B,MCQ,,B,
+P02,doc-a1e3a86a53e9565b:A,MCQ,,D,
+P02,doc-ab61b815c560dd97:B,MCQ,,C,
+P02,doc-ad9081d457731f1e:B,MCQ,,B,
+P02,doc-ae501ab9e8076313:B,MCQ,,C,
+P02,doc-b477b64bd1c66426:A,MCQ,,D,
+P02,doc-b5c3725368841518:A,MCQ,,C,
+P02,doc-ba7881d2f8123e82:A,MCQ,,A,
+P02,doc-c176d4dcaab31e66:B,MCQ,,D,
+P02,doc-d15b09bafa4b9674:A,MCQ,,C,
+P02,doc-d570f35d90c54311:B,MCQ,,A,
+P02,doc-d7746825b9716b8e:B,MCQ,,B,
+P02,doc-de880b67202307d8:B,MCQ,,B,
+P02,doc-dfbb8969712397db:B,MCQ,,C,
+P02,doc-e033c3cb01e10804:A,MCQ,,B,
+P02,doc-e39dbb091aad6ffe:A,MCQ,,B,
+P02,doc-f25abe1606467205:A,MCQ,,C,
+P02,doc-f92428c19560c69e:B,MCQ,,B,
+P02,doc-fa434a51b4a549b5:B,MCQ,,B,
+P03,G-T1FSIG-A1-007,G400,source_dependent,"''Unrelated'' usually refers to the simple, but artificial, model of independent sampling of alleles from a certain gene pool.",False
+P03,G-T1FSIG-A1-026,G400,source_dependent,"To evaluate the effects of DNA concentration on heterozygous peak imbalance (defined, for the purpose of this study, as the peak height of the longer amplicon exceeding the peak height of the shorter amplicon), two samples were amplified in duplicate using a DNA template concentration of 125 pg, 63 pg, 31 pg, 16 pg, 8 pg, and 4 pg in a 12.5 μl reaction. However, heterozygous peak imbalance was observed across all loci at low copy number (LCN) concentrations (4–125 pg), increasing as input template DNA decreased. The stochastic effects of low template DNA at 31 PCR cycles resulted in significant peak imbalance with both allelic drop-out and allelic drop-in appearing at 31 pg DNA.",False
+P03,G-T1FSIG-A1-027,G400,self_contained,"One commonly used measure associated with random forests is Gini importance, which is defined as the total decrease in node impurity (approximately weighted by the proportion of samples that reach that node) averaged over all trees in the forest. ",False
+P03,G-T1FSIG-A2-005,G400,self_contained,"A total of 123 candidate South Asian-specific SNPs were compiled by applying the allele frequency intersect to the 1000 genomes Phase III variant catalogue. Genotype concordance was checked by comparing the currently published 1000 Genomes Phase III data used for the allele frequency screening, with the high coverage genotype calls from the NYGC re-sequenced 1000 Genomes samples.",False
+P03,G-T1FSIG-A2-029,G400,self_contained,"However, probabilistic software such as STRmix™ or LRmix™ can be used to aid in the deconvolution of mixed DNA profiles and determine likelihood ratio (LR) values regarding the number and identity of possible contributors [24], [27], [28], [29]. This software cannot provide information on how the DNA may have transferred though and there are studies which have shown that the last person who handled an item is not always the major contributor [30], [31].",False
+P03,G-T1FSIG-A3-012,G400,source_dependent,197.,False
+P03,G-T1FSIG-B-006,G400,source_dependent,"First, MPprimer software v1.5 was used to create an initial set of 42 candidate primers in parallel that are compatible for multiplexing.Second, the candidate primer set was manually reviewed for an additional criterion that could not be implemented in the MPprimer process. 
+An MPprimer configuration file was set up to define primer conditions for each locus, including: 1) optimal primer size: 22 bp; 2) optimal melting temperature (Tm): 64 °C (estimated by the NEB Tm Calculator https://tmcalculator.neb.com/); 3) optimal GC content of primers: 50%; 4) predicted optimal amplicon size range: 250–350 bp, except for amelogenin: 150–200 bp. ",False
+P03,G-T1FSIG-B-009,G400,self_contained,ITS and trnL IGS.,False
+P03,G-T1FSIG-B-033,G400,source_dependent,"Eye, hair and skin color. For RF, we needed to tune the number of trees (ntree) and the optimal values for each of the traits tested.",False
+P03,G-T1FSIG-B-047,G400,self_contained,"30, 15. ",False
+P03,G-T1FSIG-B-049,G400,self_contained,Haplotype classification differences observed between Sanger sequencing of CR and full mtDNA MPS were observed for 36 of 65 samples (55.4%). ,False
+P03,G-T1FSIG-B-051,G400,source_dependent,"Finally, a C-M130 Y-SNP SNaPshot panel containing 28 Y-SNPs and a N/O/Q complementary Y-SNP SNaPshot panel containing 30 Y-SNPs were constructed.",False
+P03,G-T1FSIG-B-062,G400,self_contained,"IBD-segments. The extent of sharing was assessed considering both thresholds. Neither the 2 cM threshold nor the 7 cM threshold faithfully recover IBD-segments; especially for distant relationships, the 7 cM threshold tends to underestimate the extent of genome sharing (making the inferred relationship degree artificially larger), while 2 cM tends to instead overestimate.",False
+P03,G-T1FSIG-B-070,G400,self_contained,"The TwistAmp exo kit contains exonuclease III, which enables fluorescence detection by cleaving the exo probe but degrades RT-RPA products. It may be inhibited by humic acid.",False
+P03,G-T1FSIG-B-102,G400,source_dependent,"The presented results also demonstrated the limitations of the Precision ID Ancestry Panel, that was originally designed for continental ancestry predictions [29]. A more accurate prediction of ancestry will require additional markers, especially for genetically admixed individuals. Loci selected for regional or sub-continental panels [42–44] may be useful additions to future panels. Alternatively, the inclusion of linked markers with the ability to detect LD caused by admixture and its extent (the size of linkage blocks) may help identifying the recency of admixture events and thus help resolving the genealogical or population history of the individual [45], [46]. Just as important as the choice of markers, is the choice of reference populations and the compilation of the reference database. This strongly impacts the purpose of the analysis, whether it is population assignment (e.g. Genogeographer) or ancestry inference (e.g. STRUCTURE).",False
+P03,G-T1FSIG-B-181,G400,self_contained,"SEfiler+ and NGM kits. For the minor components, a reduced drop-out frequency was obtained for all three autosomal STR kits (Table 4). The largest decrease in percentage of allele dropout was observed for the Identifiler and SEfiler+ kits; the percentage of allele drop-outs decreased less for the NGM kit (Table 4). This limited positive effect of the extended protocol with NGM may arise from the fact that standard NGM amplification uses already an annealing time of 3 min, but it is also conceivable that the additional 29th cycle during the NGM PCR has a role. Since the presence of the major component may stimulate the occurrence of allele drop-ins (Table 2), the number of allele drop-ins per profile was determined. For the extended PCR method a small increase was found for all three STR kits: the majority of allele drop-ins represented +1 stutters (52%) and the remaining occurred at 1 stutter (15%) or other (33%) positions (Table 4). We examined whether stutter peaks were more pronounced for the extended protocol by comparing the average stutter ratios at selected alleles for the conventional and extended method. No significant differences were found for the 1 and +1 stutter ratios between the conventional and the extended method (Supplementary Table 1), and the drop-ins at stutter positions seem to reflect stochastic events that are known to accompany low template DNA profiling. On the whole, the results imply that the extended PCR protocol can improve detection of the minor component in an unequal mixture and that this strategy can be applied to various STR kits",False
+P03,G-T1FSIG-B-198,G400,self_contained,231. 78. ,False
+P03,G-T1FSIG-C-005,G400,self_contained,"This technique is an effective means to ensure accuracy and improve detection efficiency. Using this optimized cutoff value, we obtained a 99.85% accuracy of fetal genotyping with NIPPT by direct evaluation with reference fetal samples.",False
+P03,G-T1FSIG-C-017,G400,source_dependent,"The STRUCTURE parameters were: 10,000 burnins and 10,000 MCMC; admixture model; correlated allele frequencies; 20 independent replicates per cluster from K = 3 to K = 7. Results were displayed for the analysis with the highest value of -ln P(D) for each K value. Graphics were constructed using CLUMPP v1.1.2 and Distruct v1.1 software [1], [19].",False
+P03,G-T1FSIG-C-045,G400,source_dependent,Whole transcriptome shotgun sequencing. Infinium Omni5–4 SNP array.,False
+P03,G-T1FSIG-C-068,G400,source_dependent,"DNA barcoding of pollen. As with any genetic analysis, DNA barcoding of pollen requires destructive sampling , which means the pollen can no longer be analyzed with morphological methods.",False
+P03,G-T1FSIG-C-080,G400,self_contained,"STRmixTM. The four primary parameters in the STRmixTM biological model are degradation, locus specific amplification efficiency (LSAE), replicate efficiency, and template amount (represented by a relative fluorescent unit [RFU] proxy), which are collectively termed “mass parameters” in  the STRmixTM literature.",False
+P03,G-T1V3-A1-009,G400,self_contained,Discrimination capacity (DC) was established as the ratio between the number of different haplotypes and the total number of haplotypes whereas match probability (MP) was defined as the sum of the squared haplotype frequencies.,False
+P03,G-T1V3-A1-013,G400,source_dependent,The other method defined an accurate result as one in which the number of contributors in the sample had a probability of at least 1% (1% probability). The logic behind this is that if a number has a probability of at least 1% then it is quite likely to be the actual underlying number of contributors and therefore cannot be ignored during subsequent steps of the mixture interpretation process.,False
+P03,G-T1V3-A3-005,G400,source_dependent,18.750mM.,False
+P03,G-T1V3-A3-025,G400,source_dependent,p＞0.5.,False
+P03,G-T1V3-B-015,G400,self_contained,"In some cases, the presence of a null alleles can be detected by inspection of the epg (the DNA profile with peak heights) since they give rise to a single (apparently homozygous) peak with the peak height of a heterozygous allele. However, this mostly applies to reference profiles. For samples coming from victims, DNA degradation may lead to a poor quality epg in which peak heights are too variable to detect null alleles. This reinforces the need for a procedure that does not rely on inspection of peak heights.",False
+P03,G-T1V3-B-019,G400,self_contained,"Prior to any interpretation or manual editing of the data, UAS allele calls for 4167 total loci were compared to standard capillary electrophoresis (CE) based fragment length data to investigate the reliability of the software in flagging potential data quality issues were compared to the CE data to assess concordance of the finalized profiles. Here, we present the results of these examinations, and discuss notable features of the ForenSeq assay and UAS performance that will assist future STR typing efforts using the system.",False
+P03,G-T1V3-B-027,G400,self_contained,"When considering a simple threshold on the family size (Fig. 5), the different DNA inputs do not perform equivalently. For instance, the AUC is higher for 10 ng (0.681) than it is for the 0.1 ng (0.631). This result is expected; higher quality data (from 10 ng samples) gives higher quality results. What is perhaps unexpected is that the meaning of the thresholds (e.g., a minimum family size of 13 as seen in Fig. 5) depends on the DNA input. This observation again is an intuitive finding; a family size of at least 13, for example, represents different quantiles in the two family size distributions and likewise also reflects different false and true positive rates. A corollary to this is that any static threshold used on family size will be sensitive to the amount of input DNA, which will vary across sample types and conditions as well as applications. Contrasting Figs. 5 and 6 suggests that while there is power in filtering on the size of the UMI family alone, other characteristics of the UMI family can increase the PPV of the system. Further, the use of random forests allows for a more nuanced approach, that may correctly classify, for example, a read from a UMI family when its size is small, yet its other properties (high purity, no near neighbor UMIs) otherwise predict that the call is correct. Further, not only are the results more accurate for the random forest approach (both AUCs are ~0.9), the ROC curves are more similar both in shape and in the threshold employed, especially once the random forest prediction exceeds ~0.65, suggesting more resilience to the effects of variable DNA inputs.",False
+P03,G-T1V3-B-032,G400,source_dependent,"For end-point RT-PCR mRNA assays two approaches have been proposed. The first approach is applied to multiplexes (both for body fluid and organ tissue inference) that target multiple cell types with at least two markers per cell type [46,111,112]. The method uses replicate analysis (preferably four amplifications) and an ‘x = n/2’ scoring system per body fluid in which x is the number of observed and n the number of theoretically possible peaks considering all replicates. The results are scored in various categories: ‘observed’ if x n/2, ‘not observed’ if x = 0 and ‘sporadically observed’ if 0 < x < n/2. ‘Sporadically observed’ is a chosen terminology that effectively refers to ‘no reliable interpretation possible’. For co-expressed cell types such as blood in menstrual secretion, ‘and fits’ is added when (sporadically) observed. All markers have the same weight in this approach, which is probably unrealistic. As an alternative approach, a numerical scoring method is described in which values are assigned to each of the used mRNA markers (five per body fluid, in individual multiplexes, single amplification each) based on correct and incorrect expression in samples of known origin [74].From these numerical values a body fluid score is calculated and positive body fluid identification is given when the combined marker value is higher than a pre-determined threshold value. When cell types are ‘observed’ or ‘above threshold’, they are regarded present. For cell types that do not meet these requirements, a classification ‘not present’ may be a too strong statement and ‘no indication for presence’, ‘presence cannot be excluded’ or ‘no statement’ may be more appropriate [112].Body fluid identification via the counting of mRNAs that have hybridised to a set of NanoString1 probes has allowed the development of algorithms that generate a likelihood ratio (LR) comparing the likelihood of a given sample’s profile with and without the presence of a particular fluid [76]. The probability distribution of gene expression in body fluids is modelled from datasets and this model is used to calculate maximum likelihood estimates for the levels of each body fluid in a sample. The model first described gene expression of a single fluid and was then extended to mixtures [76]. The algorithm is thus founded on a biologically reasonable model of gene expression and sound statistical principles. An LR of 100 was taken as the decision threshold for all body fluids types, but this threshold may be lowered (which increases the positive call rate) without generating false positives [76]. The system does not need normalisation from housekeeping genes (that were found to be non-uniformly expressed). Furthermore, this hybridisation-based assay allows both attenuation of markers that have very high expression levels (by including also unlabelled oligonucleotides) and enhancement of markers that have relatively low expression levels (by adding multiple probes that bind along that mRNA target) [76].",False
+P03,G-T1V3-B-077,G400,self_contained,"Among them, GAPDH maintained minimal expression variability, and circRNAs were still at high expression levels after treatment with RNase R (Fig. S2 C). Comprehensive stability analysis results based on RT-qPCR Cq-value of abovementioned methods were ranked as shown in Table 2. Three statistical algorithms consistently ranked GAPDH and hsa_circ_0003363 as the most stable genes among the three housekeeping genes and four circRNAs, respectively, across all 30 samples. Therefore, we selected the combination of GAPDH and hsa_circ_0003363 as the most suitable ICGs reference genes for standardization in our subsequent studies on discriminating MZTs.",False
+P03,G-T1V3-B-079,G400,self_contained,"The nomenclature for all STR markers followed the recommendations of the International Society for Forensic Genetics. Groups of samples featuring both identical YSTR haplotypes (on basis of the 17 Y-STR markers included in the Yfiler kit) and identical surnames were considered to derive from close paternal relatives. In all such cases, only one specimen per group was retained in the sample set.",False
+P03,G-T1V3-B-086,G400,self_contained,"Mitochondrial DNA and Y-STRs markers could be used to reduce the expected number of false positives. They have the advantage of only requieing genotyping one of the members of the pedigree. Frequency of haplotypes in mtDNA or alleles in Y-STRs. But with a high FPR, could be expensive in terms of time and resources.",False
+P03,G-T1V3-B-101,G400,self_contained,"forensic identificationproblems, quantative models. STRmixTM is a commercial software based on Bayesian approach using Markov Chain Monte Carlo (MCMC). A log-normal distribution is assumed for the peak height and the drop-in is modeled using either a Gamma or Uniform distribution. ",False
+P03,G-T1V3-B-104,G400,self_contained,"Human mitochondrial DNA (mtDNA) is an extra-nuclear genome that does not exhibit recombination and is inherited strictly through the maternal line. In forensic genetics, the control region, or specifically the hypervariable (HV) regions I and II, of the mitochondrial genome (mtGenome) is typed primarily due to its high concentration of polymorphisms. ",False
+P03,G-T1V3-B-111,G400,self_contained,The Likelihood approach computes the conditional probability of observing some genetic marker data for a set of individuals given some hypothesis about relatedness between the individuals. LR approach is both computer-intensive and sensitive to population frequencies as well as genetic maps (positions of the markers).,False
+P03,G-T1V3-B-159,G400,source_dependent,"T2, glass and plastic. Immediately after the fingerprint deposition on copper, volunteers placed the second finger of the non-dominant hand on the glass slide (T2g) and the first two fingers of the dominant hand on the plastic sheet (T2p), realizing direct DNA transfer and indirect transfer of metal ions and particles on the secondary surfaces. Fingerprints deposited by the second finger of the non-dominant hand on copper (T1) and by the second finger of the dominant hand on plastic (T2p) were collected. No fingerprint was collected from the glass surface for DNA analysis. Since it was not feasible to use a single fingerprint deposit for both ESEM and DNA analyses, fingerprints were deposited simultaneously, but separately processed and the protocol was optimized by duplicating the deposition step on plastic, allowing one fingerprint to be analyzed by ESEM and one by DNA-based method.",False
+P03,G-T1V3-B-185,G400,self_contained,"For an ideal PCR-process, the peak heights belonging to a heterozygous genotype are expected to be equally large, while the peak height of a homozygous genotype is expected to be twice as large as the alleles from a heterozygous genotype. In reality, these peak heights are stochastic and will vary between PCR-processes.",False
+P03,G-T1V3-B-187,G400,self_contained,"In most cases, these differences are due to mutations in the primer binding site of STR loci that cause ''null alleles''. Insertion-/ deletion polymorphisms between the repeat region of the STR locus and the primer binding site can also cause deviant genotypes.",False
+P03,G-T1V3-B-200,G400,source_dependent,"Analysis of Y-STRs is used for investigating the impact of recent population movements and historical events where greater resolution is required for distinguishing between relevant paternal lines. On the other hand, analysis of Y-SNPs have been proven useful in gaining insight into the human demographic history, because of their low mutation rates that are approximately 100,000 times lower compared to mutation rates of Y-STRs.",False
+P03,G-T1V3-C-022,G400,source_dependent,Multinomial logistic regression. But the results obtained for it do not allow an adequate classification of the three categories under study.,False
+P03,G-T1V3-C-050,G400,source_dependent,GrandFiler Y-STR Panel. 92.47% bases with ≥ Q20. ,False
+P03,G-T1V3-C-079,G400,source_dependent,"IGG could potentially be used for some serious criminal cases in which no match was identified in the national DNA database, or for the identification of human remains (including historical cold cases such as WWI and WWII soldiers). We show general support for the technology, although interviewees were also able to articulate a range of social and ethical concerns. Support was associated with the extent interviewees perceived the technology as disrupting the current use of genetic genealogy databases by database users - articulated in terms of the potential impact on individual users, the genetic genealogy community, as well as both genetic genealogy and law enforcement practices.",False
+P03,G-T1V3-C-089,G400,source_dependent,The Chow-Liu method. There are two steps in the Chow-Liu method. The first of these is the determining the Chow-Liu tree (the factorisation) and this requires only estimates of the one- and two-way probability tables to estimate the mutual information. The second step uses the factorisation implied by the tree to estimate the joint probability by a number of conditional probabilities that need to be estimated.,False
+P03,G-T1V3-C-101,G400,source_dependent,Receiver Operating Characteristic (ROC) analysis. LR.,False
+P03,G-T1V3-C-104,G400,source_dependent,"bracketed sequence approach. Depending on the additional information attached to the bracketed STR repeat data, the bracketed sequence approach can be intuitive to report and explain results.",False
+P03,G-T1V3-C-129,G400,source_dependent,"GlobalFiler™ PCR Amplification Kit. Stutter filters obtained in the developmental validation study (based on a higher population data set) were used in this study for the rest of experiments, due to the high similarity with the stutter filters obtained in the present study.",False
+P03,G-T1V3-C-175,G400,source_dependent,"FamLink version 1.16. Although FamLink can consider linkage, it is specialized for linked markers and does not currently include mutation. ",False
+P03,G-T1V3-C-194,G400,source_dependent,"Proximity ligation Real-Time PCR. Data generated in this study reveal the dynamic range of the PLiRTPCR, differences in the PSA and SP10 abundance in seminal fluid, as well as the affinity, sensitivity, and specificity of the probes. Although SP10 probes had lower affinity to their targets as compared to PSA probes, both probes provided high sensitivity since the assay only used 2 μL of sample. The latter was further diluted by the large-volume addition of ligation mixtures and only 4 μL of the ligation reaction was subjected to qPCR. Also, minimal amount of ligation events in the absence of the proteins ensured a low background signal as well a high assay sensitivity. The probes provided high specificity of protein detection and no cross-reactivity since the signal generated in this type of assay depends on the dual recognition and binding of each pair of probes to their specific target.  Contrary to the traditional PSA cards and Christmas tree staining, the method required only 2 μL of sample consumption, thus preserving precious forensic evidence for downstream analysis. Processing multiple samples in parallel in a 96-well format, demonstrated the assay’s potential for high-throughput and scalability.  The readout of the PLiRT-PCR used here to assess the presence/ absence of target proteins could be used to quantitate the original concentrations of the analyte in a sample by referring to a well-established standard curve (yet to be generated in this case). The assay is suitable for automation, which would significantly increase the throughput and decrease variability. Other types of proteins important in forensic serological testing can be targeted through PLiRTPCR and we envision this technology to be multiplexed for high throughput identification of different body fluids.  To conclude, given further optimization the assay can be valid for confirming the presence or absence of seminal fluid when analyzing evidence from sexual assault kits. Numerous modifications can be  tested to increase the sensitivity of SP10 detection to improve the assay’s performance, including increasing the concentration of SP10 proximity probes and connector oligo, or employing more sensitive quantification methods such as digital PCR, or using new methods built on the existing PLiRT-PCR, such as circular proximity ligation. This latter method benefits from the formation of circular DNA and novel amplification methods such as rolling circle amplification, a promising approach for low-affinity antibodies.",False
+P03,G-T1V3-C-197,G400,self_contained,"monSTR panel. The averaged CR for the cat, dog, and horse samples was 0.37% (± 0.40%), 0.09% (± 0.11%), and 0.08% (± 0.14%), respectively. ",False
+P03,GK001,GK100,,"simple STR: The repeating units are basically consistent in length and base composition.
+compound STR: Two or more motifs are present within the same locus, with repeat unit lengths being essentially consistent.
+complex STR: There are both sequence differences and length differences between the alleles within the same gene locus.",False
+P03,GK002,GK100,,whole allel: some Y-STR may have multiple copies; Point mutations in the primer binding region lead to the deletion of the allele.,False
+P03,GK004,GK100,,replication slippage.,False
+P03,GK014,GK100,,500.,False
+P03,GK015,GK100,,A tandem repeat sequence composed of 3 to 4 base units as the repeating unit,False
+P03,GK018,GK100,,"During mtDNA sequencing, it was observed that two peak components appeared on the signal baseline at specific base locations, which could be repeated. This was considered to be a result of base heterogeneity.",False
+P03,GK019,GK100,,The sequence formed by integrating mitochondrial DNA fragments into the nuclear genome.,False
+P03,GK021,GK100,,"Sequencing mitochondrial DNA (mtDNA) for forensic purposes involves several independent amplifications of different fragments, such as the hypervariable regions (HVR-I, HVR-II, and occasionally HVR-III) and, most recently, also mitochondrial genes from the coding region. It is mandatory that for each of the regions screened the same sample is targeted. There are four main sources of error that lead to artificial recombination: first, the mtDNA under examination may be fairly degraded, so that in one or several instances some contaminant mtDNA predominates after amplification (sample mixture), or second, the primers for amplifications are contaminated or do not bind properly (sequencing artifact), or third, the person handling the DNA samples confuses sample numbers and thus creates artificial mosaic haplotypes (sample mix-up), or fourth, partial sequences are interchanged during the process of transferring the data in tables and databases.",False
+P03,GK028,GK100,,"female: 2, male: 1; his X chromosome",False
+P03,GK029,GK100,,"Any single-base mutation that causes two or more different bases to appear at a specific nucleotide position, with at least one of these bases having a frequency of no less than 1% in the population.",False
+P03,GK032,GK100,,Add up the frequencies of the alleles that need to be calculated.,False
+P03,GK033,GK100,,The males within the same patrilineal family have the same y-str haplotype.,False
+P03,GK035,GK100,,Average heterozygosity >0.45 and Fst <0.01. ,False
+P03,GK040,GK100,,,True
+P03,GK057,GK100,,Because there are significant differences in sequence and length of the IBD segments among individuals,False
+P03,GK067,GK100,,potential matches.,False
+P03,GK072,GK100,,Because these factors also have an impact on the degree of DNA methylation.,False
+P03,GK073,GK100,,"The detection methods on different platforms are different, the processing methods for the samples are also different, and the results detected by them will also have certain differences.",False
+P03,GK078,GK100,,"The de novo methylation refers to the generation of new methylation at a new site without relying on the existing methylated DNA strand. The maintenance refers to the process where methylation occurs at the methylation sites on one strand of DNA through replication, and the corresponding sites on the complementary strand also become methylated, that is, the process of methylating the corresponding positions on the newly formed strand of methylated DNA during semi-conservative replication of methylated DNA.",False
+P03,GK083,GK100,,Because phenol and proteins also cause additional absorbance.,False
+P03,GK085,GK100,,,True
+P03,GK086,GK100,,Remove impurities and purify the nucleic acid to protect it from degradation.,False
+P03,GK087,GK100,,"They are the most corrosion-resistant, difficult to degrade, not susceptible to chemical factors and environmental influences, possess extremely strong structural stability, and retain the tissue morphology and genetic information well.",False
+P03,GK095,GK100,,"Alleles that exist only in a single population and are completely absent in other populations are called population-specific alleles, which can maximize the ability to distinguish the target population from other populations.",False
+P03,GK100,GK100,,"Binding: Transfer the lysate (the mixture after lysis) to an adsorption column containing a silica membrane. Under specific high-salt and low-pH conditions, DNA molecules will specifically bind to the silica membrane, while other components such as proteins, lipids, and RNA will flow through the column and into the collection tube due to centrifugal force. 
+Washing: To remove the residual impurities bound to the membrane, we need to add a washing solution containing ethanol. The washing solution can wash off the impurities, but due to the presence of ethanol, the DNA still firmly adheres to the silica membrane. This step usually requires multiple washes to ensure the purity of the DNA. 
+Elution: The final step is to release the purified DNA from the membrane. We add a low-salt elution buffer (such as TE buffer or deionized water) to the adsorption column. In the low-salt environment, the adsorption force of the silica membrane on DNA weakens, and the DNA is dissolved and collected into a clean collection tube, resulting in the final purified DNA.",False
+P03,doc-0a99b52bba712376:A,MCQ,,D,
+P03,doc-0c9f2323a399df47:A,MCQ,,D,
+P03,doc-0f14dcd11c4b3b8f:A,MCQ,,C,
+P03,doc-1a7fddd05565956c:A,MCQ,,A,
+P03,doc-2bbe72141bc6f14c:A,MCQ,,A,
+P03,doc-347b07a57487312f:B,MCQ,,C,
+P03,doc-34bfe2435a0a58eb:B,MCQ,,A,
+P03,doc-41ddd9d55574e59f:A,MCQ,,B,
+P03,doc-4ac39c3a7cfeeba3:B,MCQ,,D,
+P03,doc-54630924e632ae32:B,MCQ,,A,
+P03,doc-54e3ede9f0d0653b:A,MCQ,,B,
+P03,doc-5ad2c17573832842:A,MCQ,,C,
+P03,doc-5baa257f052d017d:B,MCQ,,C,
+P03,doc-627155a3cd8b201d:A,MCQ,,C,
+P03,doc-6b1bb74a3e4324e8:B,MCQ,,D,
+P03,doc-6c93ad1a8c086451:A,MCQ,,D,
+P03,doc-6d5fa222927cc674:A,MCQ,,B,
+P03,doc-6e269058e03328cd:A,MCQ,,A,
+P03,doc-6e30dbe3c37624e4:A,MCQ,,D,
+P03,doc-72d8212043659dc9:A,MCQ,,A,
+P03,doc-74ed28656b386dd2:A,MCQ,,C,
+P03,doc-7be3088b6d13bd58:B,MCQ,,D,
+P03,doc-84b2c12a2bc1551f:A,MCQ,,A,
+P03,doc-8a34eee830ba78ab:A,MCQ,,D,
+P03,doc-90e1763a6de021dd:A,MCQ,,A,
+P03,doc-90ee139d66e152c6:A,MCQ,,B,
+P03,doc-92d38ac93bd240d2:B,MCQ,,D,
+P03,doc-93ed6698059bb0c1:B,MCQ,,B,
+P03,doc-94395285488f10d6:A,MCQ,,A,
+P03,doc-962ccf7c20726b13:A,MCQ,,C,
+P03,doc-9655c43ea422fca0:B,MCQ,,A,
+P03,doc-9969a381134b7464:B,MCQ,,B,
+P03,doc-a1e3a86a53e9565b:A,MCQ,,D,
+P03,doc-ab61b815c560dd97:B,MCQ,,C,
+P03,doc-ad9081d457731f1e:B,MCQ,,B,
+P03,doc-ae501ab9e8076313:B,MCQ,,C,
+P03,doc-b477b64bd1c66426:A,MCQ,,D,
+P03,doc-b5c3725368841518:A,MCQ,,C,
+P03,doc-ba7881d2f8123e82:A,MCQ,,A,
+P03,doc-c176d4dcaab31e66:B,MCQ,,D,
+P03,doc-d15b09bafa4b9674:A,MCQ,,C,
+P03,doc-d570f35d90c54311:B,MCQ,,A,
+P03,doc-d7746825b9716b8e:B,MCQ,,B,
+P03,doc-de880b67202307d8:B,MCQ,,B,
+P03,doc-dfbb8969712397db:B,MCQ,,C,
+P03,doc-e033c3cb01e10804:A,MCQ,,B,
+P03,doc-e39dbb091aad6ffe:A,MCQ,,B,
+P03,doc-f25abe1606467205:A,MCQ,,B,
+P03,doc-f92428c19560c69e:B,MCQ,,A,
+P03,doc-fa434a51b4a549b5:B,MCQ,,B,
+P04,G-T1FSIG-A1-007,G400,source_dependent,"“Unrelated” usually refers to the simple, but artificial, model of independent sampling of alleles from a certain gene pool. A more realistic model would use population genetic parameter FST to account for the co-ancestry of “unrelated” individuals. We advocate using an FST adjustment in real applications, but for the purposes of this short note on the relative merits of different decision rules, we follow and assume FST = 0.",False
+P04,G-T1FSIG-A1-026,G400,source_dependent,Heterozygous peak imbalance was defined as the peak height of the longer amplicon exceeding the peak height of the shorter amplicon.,False
+P04,G-T1FSIG-A1-027,G400,self_contained,"One commonly used measure associated with random forests is Gini importance, which is defined as the total decrease in node impurity (approximately weighted by the proportion of samples that reach that node) averaged over all trees in the forest.",False
+P04,G-T1FSIG-A2-005,G400,self_contained,"BCFtools was used to make selections of suitable candidate SNPs from publicly available 1000 Genomes Phase III variant catalogues [9]. The chromosome based VCF data from the 1000 Genomes FTP site was searched using the simple allele frequency intersect of: ‘> 0.1 in South Asian, < 0.01 in African, East Asian, European and admixed American population sample’ frequency cut-offs. Multiple-allele variants were excluded, and X-/Y-chromosome variants were identified but not compiled into the final candidate lists for each chromosome. Genotype concordance was verified by comparing published Phase III data (2–3x sequence coverage) with high-coverage NYGC re-sequenced samplesThe 2,505 sample-by-sample comparisons for each of the 123 candidate SNPs were documented .Three filtering criteria were applied: (i) genotype discordancy rates >20 incompatibilities (~1% differences); (ii) SNPs losing expected allele patterns in NYGC genotypes; (iii) SNP pairs in linkage disequilibrium.",False
+P04,G-T1FSIG-A2-029,G400,self_contained,"STRmix assist with: ①Probabilistic software such as STRmix™ or LRmix™ can be used to aid in the deconvolution of mixed DNA profiles and determine likelihood ratio (LR) values regarding the number and identity of possible contributors. ②The software calculates LR values for each individual who handled the capsules, providing point estimate LR values based on population data. 
+Could it not infer：This software cannot provide information on how the DNA may have transferred though and there are studies which have shown that the last person who handled an item is not always the major contributor.",False
+P04,G-T1FSIG-A3-012,G400,source_dependent,The samples used in this work were obtained with informed consent from 197 unrelated RBAS individuals in different industrial areas of the Basque Country. ,False
+P04,G-T1FSIG-B-006,G400,source_dependent,"An MPprimer configuration file was set up to define primer conditions for each locus, including: 1) optimal primer size: 22 bp; 2) optimal melting temperature (Tm): 64 °C (estimated by the NEB Tm Calculator https://tmcalculator.neb.com/); 3) optimal GC content of primers: 50%; 4) predicted optimal amplicon size range: 250–350 bp, except for amelogenin: 150–200 bp. Other MPprimer parameters were left to their default values. MPprimer examined the stability of complementarity of two primers based on thermodynamics to avoid primer dimerization.",False
+P04,G-T1FSIG-B-009,G400,self_contained,"①Chloroplast DNA - including markers such as Ribulose-1,5-Bisphosphate Carboxylase (rbcL), Maturase K (matK), and transfer RNA Leucine-transfer RNA Phenylalanine intergenic spacer (trnL–trnF intergenic spacer).②Nuclear DNA - including internal transcribed spacer (ITS), 18 S ribosomal RNA (rRNA), and ITS2 located in the genomic nuclear organizing region.",False
+P04,G-T1FSIG-B-033,G400,source_dependent,"The three pigmentation traits considered were eye color, hair color, and skin color.or Random Forest (RF), the parameter tuned was the number of trees (ntree).The optimal values obtained were: Complete Dataset (CD): 141 trees for eye color, 713 for hair color, and 589 for skin color.  European Subset (ES): 349 trees for eye color, 319 for hair color, and 572 for skin color.",False
+P04,G-T1FSIG-B-047,G400,self_contained,"Based on the QNome nanopore sequencing analysis, MHtyper identified and phased 30 SNPs across 15 microhaplotype markers.",False
+P04,G-T1FSIG-B-049,G400,self_contained,"As a consequence of its high-throughput capacity and workflow automation solutions, MPS is able to provide simultaneous sequencing of a large number of samples through barcoding use with consequent reduced analysis time and significant gains in efficiency and the amount of information obtained from a criminal sample.In the Brazilian study, three heteroplasmic variations were unidentified by Sanger sequencing but evidenced with MPS techniques. Two heteroplasmic polymorphisms were identified with MPS inside the control region that were not previously reported as such by Sanger analysis. MPS techniques have an increased ability to recognize and identify heteroplasmic occurrences at lower levels (between 10–20% heteroplasmy thresholds) compared to Sanger sequencing.",False
+P04,G-T1FSIG-B-051,G400,source_dependent,A C-M130 Y-SNP SNaPshot panel containing 28 Y-SNPs and a N/O/Q complementary Y-SNP SNaPshot panel containing 30 Y-SNPs were constructed.,False
+P04,G-T1FSIG-B-062,G400,self_contained,"For distant-kinship，IBIS was used to identify IBD-segments, i.e., stretches of chromosome that are identical by state (in 1 or 2 copies; IBS1, IBS2, respectively) between pairs of samples.The amount of genome sharing was taken as the total cM shared, giving IBD2 segments double weight: ∑𝑖1∈𝐼𝐵⁢𝐷1𝑖1+2⁢∑𝑖2∈𝐼𝐵⁢𝐷2𝑖2, where i is the length of the relevant (inferred or actual) IBD segment in cM.",False
+P04,G-T1FSIG-B-070,G400,self_contained,"The TwistAmp® exo kit contains exonuclease III, which enables fluorescence detection by cleaving the exo probe but degrades RT-RPA products.",False
+P04,G-T1FSIG-B-102,G400,source_dependent,"The Precision ID Ancestry Panel targeted 165 SNPs. The results suggested that the Precision ID Ancestry Panel provided too little information and that additional markers specifically selected for sub-continental differentiation may be required for accurate population assignment of admixed individuals. The presented results also demonstrated the limitations of the Precision ID Ancestry Panel, that was originally designed for continental ancestry predictions.",False
+P04,G-T1FSIG-B-181,G400,self_contained,"The use of extended PCR conditions represents a general approach to improve detection of unequal mixtures as shown using four commercially available kits (AmpFℓSTR Identifiler, SEfiler Plus, NGM and Yfiler). Profile comparisons with conventional protocol:①Allele drop-outs: DNA profiles obtained by the extended PCR protocol showed less allele drop-outs than profiles obtained by the conventional protocol. ②Peak heights: The extended protocol produced increased peak heights compared to conventional profiles. ③Heterozygote balance: The heterozygote peak balance was not affected. ④Allele drop-ins: Slightly more allele drop-ins were observed with the extended PCR protocol, with the majority at +1 stutter position.",False
+P04,G-T1FSIG-B-198,G400,self_contained,"Primer Mix B targets 231 markers in total. ①Phenotype-informative SNPs (piSNPs): 24 SNPs for hair and eye color prediction.
+②Ancestry-informative SNPs (aiSNPs): 55 SNPs from the Kidd 55 panel plus one additional SNP. 
+2 SNPs are counted in both categories, resulting in 78 targeted SNP markers total.",False
+P04,G-T1FSIG-C-005,G400,self_contained,"With a large-scale trial of 349 cases, our results reveal that NIPPT can determine paternity from 6 weeks into pregnancy until birth with 100% accuracy. ",False
+P04,G-T1FSIG-C-017,G400,source_dependent,"The STRUCTURE v. 2.3.4 analysis was configured with 10,000 MCMC iterations, separate from the 10,000 burn-in iterations.",False
+P04,G-T1FSIG-C-045,G400,source_dependent,"Whole transcriptome shotgun sequencing was proposed in theory for sex determination.Whole transcriptome shotgun sequencing is, however, expensive and does require a suitable analysis pipeline and thorough knowledge of bioinformatics.",False
+P04,G-T1FSIG-C-068,G400,source_dependent,"DNA barcoding was the technology proposed as a future way to transform forensic palynology but had not yet been applied to it.The limitation reported was the small number of pollen grains in a forensic sample,which may hamper genetic analysis.Another limitation was destructive sampling, which means the pollen can no longer be analyzed with morphological methods.",False
+P04,G-T1FSIG-C-080,G400,self_contained,"STRmix™ is the probabilistic-genotyping software that compared likelihood ratios from enzymatically degraded and intact mixtures. The four primary parameters in the STRmix™ biological model are degradation, locus specific amplification efficiency (LSAE), replicate efficiency, and template amount (represented by a relative fluorescent unit [RFU] proxy), which are collectively termed “mass parameters” in the STRmix™ literature.",False
+P04,G-T1V3-A1-009,G400,self_contained,"Discrimination capacity (DC) is calculated as the ratio between the number of different haplotypes and the total number of haplotypes.For example, in the Salzburg population, all 200 individuals yielded 200 distinct haplotypes, resulting in a DC of 1.000000 (100%). In contrast, the Upper Austria population showed 223 distinct haplotypes among 225 individuals, yielding a DC of 0.995556.This metric demonstrates the kit's ability to differentiate between unrelated individuals, with higher values indicating greater discriminatory power.",False
+P04,G-T1V3-A1-013,G400,source_dependent,"Under NOCIt's 1% probability-threshold criterion, a contributor-number result was classified as accurate when the number of contributors in the sample had a probability of at least 1%.",False
+P04,G-T1V3-A3-005,G400,source_dependent,"Negative template control (NTC) samples treated with 18.750 mM Cu also produced quantification estimates, even though all reagents had separately passed quality control tests to insure they were negative for human DNA content.This unexpected result occurred even though the samples contained no template DNA, suggesting the Cu metal was interfering with the quantification assay in an unusual manner .",False
+P04,G-T1V3-A3-025,G400,source_dependent,The p-value reported for the maximum-allele-count comparison between the two separately generated four-person mixture combinations was p > 0.5.,False
+P04,G-T1V3-B-015,G400,self_contained,"An EPG is the DNA profile with peak heights. Null alleles can be detected by inspection of the epg since they give rise to a single (apparently homozygous) peak with the peak height of a heterozygous allele. However, this mostly applies to reference profiles. For samples coming from victims, DNA degradation may lead to a poor quality epg in which peak heights are too variable to detect null alleles. This reinforces the need for a procedure that does not rely on inspection of peak heights.",False
+P04,G-T1V3-B-019,G400,self_contained,"One of the commercial assays, the ForenSeq™ DNA Signature Prep Kit (compatible with the MiSeq FGx™ instrument; Illumina, Inc., San Diego, CA), simultaneously targets 58 STR loci, along with up to 172 single nucleotide polymorphisms (SNPs) depending on the primer set selected. In addition, the associated ForenSeq™ Universal Analysis Software (UAS) performs all secondary and tertiary data analyses, and presents the resulting STR genotypes in a repeat number format familiar to forensic scientists. We evaluated the potential utility of the ForenSeq™ assay and software system for Y chromosome and autosomal STR (Y-STR and aSTR) typing via examination of 151 sample libraries developed from high quality DNAs amplified at the target template (1 ng). Prior to any interpretation or manual editing of the data, UAS allele calls for 4167 total loci were compared to standard capillary electrophoresis (CE) based fragment length data to investigate the reliability of the software in flagging potential data quality issues (e.g. elevated stutter, allelic dropout) that can result in incorrect STR typing results. Following analyst review and editing of the data, 3060 loci (from 108 complete aSTR genotypes and 38 Y-STR haplotypes) were compared to the CE data to assess concordance of the finalized profiles. ",False
+P04,G-T1V3-B-027,G400,self_contained,"Static family-size threshold: The meaning of thresholds depended on DNA input, with different AUC values for 0.1 ng (0.631) versus 10 ng (0.681) samples. A minimum family size of 13, for example, represented different quantiles in the two distributions, making any static threshold sensitive to input DNA amount .Random-forest approach: The ROC curves were more similar in shape and threshold across DNA inputs, with both AUCs approximately 0.9 1. Random forests enabled nuanced classification—correctly identifying reads from small UMI families with high purity and no near-neighbor UMIs . This approach showed greater resilience to variable DNA inputs, especially once prediction confidence exceeded ~0.65 .",False
+P04,G-T1V3-B-032,G400,source_dependent,"All markers have the same weight in the equal-weight approach, which is probably unrealistic. As an alternative approach, a numerical scoring method is described in which values are assigned to each of the used mRNA markers (five per body fluid, in individual multiplexes, single amplification each) based on correct and incorrect expression in samples of known origin.",False
+P04,G-T1V3-B-077,G400,self_contained,"To evaluate the stability of circRNAs and select suitable reference genes, the following three different algorithms were used: geNorm, BestKeeper and NormFinder. Three statistical algorithms consistently ranked GAPDH and hsa_circ_0003363 as the most stable genes among the three housekeeping genes and four circRNAs, respectively, across all 30 samples. Therefore, we selected the combination of GAPDH and hsa_circ_0003363 as the most suitable ICGs reference genes for standardization in our subsequent studies on discriminating MZTs.",False
+P04,G-T1V3-B-079,G400,self_contained,"Calculations based on mutation rate estimates of the 17 Y-STR markers included in the Yfiler kit showed that identical Yfiler genotypes capture more than 90% of father–son and brother pairs but the overall filter rate for relatives up to 20 generations amounted only ∼85%. Therefore, Yfiler genotypes are very efficient to detect close relatives but provide adequate scope for cryptic distant relatives.Groups of samples featuring both identical Y-STR haplotypes (on basis of the 17 Y-STR markers included in the Yfiler kit) and identical surnames were considered to derive from close paternal relatives. In all such cases, only one specimen per group was retained in the sample set.",False
+P04,G-T1V3-B-086,G400,self_contained,"Mitochondrial DNA and Y-STRs markers could be used to reduce the expected number of false positives. All these strategies are powerful and have the advantage of only requiring genotyping one of the members of the pedigree.  Its success will depend on the frequency of the haplotypes in mtDNA or alleles in Y-STRs. Nevertheless, it does not avoid genotyping POIs that, with a high FPR, could be expensive in terms of time and resources.",False
+P04,G-T1V3-B-101,G400,self_contained,STRmix™ (http://strmix.esr.cri.nz/) is a commercial software based on Bayesian approach using Markov Chain Monte Carlo (MCMC). A log-normal distribution is assumed for the peak height and the drop-in is modeled using either a Gamma or Uniform distribution.,False
+P04,G-T1V3-B-104,G400,self_contained,"Human mitochondrial DNA (mtDNA) is an extra-nuclear genome that does not exhibit recombination and is inherited strictly through the maternal line. Because of its unique features, mtDNA provides genetic information for various useful applications such as medical research, population and evolutionary studies, and human identity testing. In forensic genetics, the control region, or specifically the hypervariable (HV) regions I and II, of the mitochondrial genome (mtGenome) is typed primarily due to its high concentration of polymorphisms.their polymorphic nature provides better haplotype discrimination for identity testing purposes.Despite the potential for increased haplotype discrimination, the whole mtGenome is not used traditionally due to technical constraints with Sanger sequencing. HV I and HV II haplotypes generated for identity testing may be supplemented with single nucleotide polymorphisms (SNPs) residing in the coding region of mtGenome, though not routinely in forensic casework at this time.",False
+P04,G-T1V3-B-111,G400,self_contained,"The likelihoods are calculated as the conditional probability of observing genetic marker data for a set of individuals given a precise hypothesis about their relatedness.Important parameters for the likelihood calculations are population estimates of allele frequencies, genetic maps as well as information about the association of alleles (gametic equilibrium) and population substructures.",False
+P04,G-T1V3-B-159,G400,source_dependent,"Stubs performed on plastic (T2p) demonstrated a more heterogeneous surface with more particles compared to glass, with particles containing particularly copper, as well as abundant calcium and silicates with calcium. Secondary surfaces were both relatively poor of particles, particularly the glass surface, where copper was detected by ESEM-EDS analysis only in 1/3 of the samples. Plastic on the other hand contained more particles, including aggregates with abundant copper, shown as silicates and oxides with copper, allowing to suggest that plastic could be more suitable as a secondary surface to collect metal particles. ",False
+P04,G-T1V3-B-185,G400,self_contained,"A homozygous genotype consists of two identical alleles.For an ideal PCR process, the peak height of a homozygous genotype is expected to be twice as large as the alleles from a heterozygous genotype.In reality, these peak heights are stochastic and will vary between PCR-processes, meaning the observed peak heights deviate from the theoretical expectation due to random variation inherent in the amplification process.",False
+P04,G-T1V3-B-187,G400,self_contained,"The insertion/deletion polymorphisms are located between the repeat region of the STR locus and the primer binding site. These polymorphisms cause discordant genotypes when different STR kits are used. Because different kits use primers that bind at different positions, some amplicons encompass the insertion/deletion site, whereas others do not. Consequently, the same sample may be assigned different allele designations, resulting in discordant genotypes across kits. For instance: ①ACTBP2 (Case 1): A 4bp deletion resulted in genotype 17/21 with Q8 kit versus 16/21 with SEfiler Kit. ②FGA (Case 3): A 3bp deletion caused genotype 23/26 with Nonaplex 1 versus 23/25.1 with Promega ES Kit.",False
+P04,G-T1V3-B-200,G400,source_dependent,"Analysis of Y-SNPs has been proven useful in gaining insight into human demographic history including population history and paternal lineage evolution. Regarding mutation rate characteristics, Y-SNPs have low mutation rates that are approximately 100,000 times lower compared to mutation rates of Y-STRs. This study enrolled 1200 Serbian males originating from three geographical regions in the Balkan Peninsula inhabited by Serbs: present-day Serbia, regions of Old Herzegovina and Kosovo and Metohija. ",False
+P04,G-T1V3-C-022,G400,source_dependent,"Multinomial logistic regression was evaluated for alcohol-status prediction in the three groups.The multinomial models generated for the prediction of drinking status showed low percentages of correct classifications (mean: 50.49%). The highest %CC was obtained for the 3-CpGs model (52.74%), with a large proportion of the misclassified individuals been related to the moderate drinker category (> 70%).The results obtained for multinomial logistic regression do not allow an adequate classification of the three categories under study. Therefore, binomial logistic regression was then evaluated. ",False
+P04,G-T1V3-C-050,G400,source_dependent,"This article presents the GrandFiler Y-STR Panel, which is the first massive Y-chromosomal short tandem repeat (Y-STR) panel on the Precision ID NGS System targeting Amelogenin, 51 core Y-STRs, and 51 expanded Y-STRs in a single reaction with automatic data interpretation using ForeNGS Analysis Software. The exact observed percentage of bases with a quality score of 20 or higher (%≥ Q20) was (92.47 ± 0.11) %.",False
+P04,G-T1V3-C-079,G400,source_dependent,"IGG could potentially be used for some serious criminal cases in which no match was identified in the national DNA database, or for the identification of human remains (including historical cold cases such as WWI and WWII soldiers).interviewed 45 predominantly UK public and stakeholders, including forensic scientists, representatives of DNA companies, members of the criminal justice system, policymakers, ethicists, academics, genealogists, and public users of genetic genealogy databases. We show general support for the technology, although interviewees were also able to articulate a range of social and ethical concerns. Some interviewees viewed IGG as much more powerful than other surveillance technologies. No matter how supportive interviewees were of IGG, all believed in the need for standards and/or regulation.",False
+P04,G-T1V3-C-089,G400,source_dependent,The Chow-Liu (CL) method is applied to the Danish reference database. The first of these is the determining the Chow-Liu tree (the factorisation) and this requires only estimates of the one- and two-way probability tables to estimate the mutual information. The second step uses the factorisation implied by the tree to estimate the joint probability by a number of conditional probabilities that need to be estimated.  We use maximum likelihood estimation for the second step. ,False
+P04,G-T1V3-C-101,G400,source_dependent,"Likelihood Ratio (LR) provided the thresholds for calculating sensitivity, specificity, effectiveness, PPV, and NPV. When linkage was ignored, LR values showed opposite biases depending on relationship status: ①Unrelated pairs: LR values were underestimated. ②Related pairs: LR values were overestimated.",False
+P04,G-T1V3-C-104,G400,source_dependent,"The study used the bracketed sequence approach.This approach has been used historically to aid in the visualization of repeat region sequences.It consists of repetitive elements enclosed in brackets and a numeric representation of the repeat length, such as [TCTA]9, [TCTA]9, or TCTA[9].Depending on the additional information attached to the bracketed STR repeat data, the bracketed sequence approach can be intuitive to report and explain results.",False
+P04,G-T1V3-C-129,G400,source_dependent,"The GlobalFiler™ kit was tested with case-type DNA extracts to evaluate the effects of PCR inhibitors, DNA degradation, and DNA content on amplification efficiency.The experiments used the stutter filter sets determined by Life Technologies during developmental validation studies of the GlobalFiler™ kit.The stutter filters from the developmental validation study were selected because they showed high similarity with the stutter filters obtained in the present study.",False
+P04,G-T1V3-C-175,G400,source_dependent,"FamLink version 1.16 was used as the comparison software for validating KinBN's linked-locus calculations.Although FamLink can consider linkage, it is specialized for linked markers and does not currently include mutation.",False
+P04,G-T1V3-C-194,G400,source_dependent,"Proximity Ligation Real-Time PCR (PLiRT-PCR) was employed as the confirmatory method. The evaluation show: ①PSA probes detected PSA in neat and liquid semen diluted down to 1:105.Whereas, SP10 probes only enabled detection of sperm cells in neat, 1:102, and 1:103 sperm cell lysates. ②Both SP10 and PSA probes did not exhibit false detection signals or cross-reactivity with irrelevant target proteins or cells. ③The performance of the PLiRT-PCR assay using PSA probes was compared to the immunochromatographic one-step PSA test, a routinely used method for semen detection from forensic samples.The PLiRT-PCR assay using PSA probes is more sensitive and has a wider dynamic range than the conventional immuno-chromatography based PSA test. ④Contrary to the traditional PSA cards and Christmas tree staining, the method required only 2 μL of sample consumption, thus preserving precious forensic evidence for downstream analysis. ",False
+P04,G-T1V3-C-197,G400,self_contained,The monSTR forensic identity panel was used for species specificity testing. Mean Calling Ratios by Species: ①Cat: 0.37% (± 0.40%). ②Dog: 0.09% (± 0.11%). ③Horse: 0.08% (± 0.14%).,False
+P04,GK001,GK100,,"① Simple repeats: The repeat units have essentially the same length and nucleotide composition. In this type of STR locus, the repeat motif is uniform. Some loci may exhibit slight differences in nucleotide composition or the number of nucleotides in only one or a very small number of alleles; these are also classified as simple repeats.
+
+② Compound repeats: Two or more different repeat motifs are present within the same locus, while the lengths of the repeat units are essentially the same.
+
+③ Complex repeats: The repeat motifs among alleles at the same locus differ in both nucleotide sequence and length.",False
+P04,GK002,GK100,,"① Individual repeat unit: The length and nucleotide composition of the repeat motif.
+
+② Whole allele: The total number of repeats and allele length.
+
+③ Arrangement of the repetitive sequence: The complexity of the repeat structure.",False
+P04,GK004,GK100,,"In STR genotyping profiles, a weak signal peak is often observed one repeat unit shorter than a target STR allele peak. This additional peak is an amplification product generated by replication slippage during PCR and is known as a stutter band or stutter peak.
+
+The main mechanism underlying its formation involves the following steps:
+
+① Misalignment initiation: Within the STR repeat region, DNA polymerase may temporarily dissociate from the template strand during primer extension, resulting in local single-strand slippage in either the template strand or the newly synthesized strand.
+
+② Misalignment extension: After DNA polymerase rebinds, it continues extension using the slipped single strand as a template, ultimately generating amplification products that differ from the target allele by ±1 repeat unit.
+
+Slippage during genomic DNA replication tends to result in the gain of one repeat unit, whereas slippage during PCR amplification tends to result in the loss of one repeat unit.",False
+P04,GK014,GK100,,A single-molecule sequencing read must span all polymorphic SNP sites within a microhaplotype locus in order to directly determine the complete haplotype.,False
+P04,GK015,GK100,,"Short tandem repeats (STRs) are tandemly repeated DNA sequences characterized by a core repeat unit of 2–6 base pairs (bp) repeated 5–60 times. They account for approximately 3%–5% of the human genome and are key genetic markers in forensic DNA profiling.
+
+STR polymorphisms include length polymorphisms, resulting from differences in the number of core repeat units, and sequence polymorphisms, arising from nucleotide substitutions, insertions, deletions, or variations in the arrangement of repeat motifs.",False
+P04,GK018,GK100,,Point heteroplasmy is characterized by the presence of two or more different nucleotides at the same nucleotide position.,False
+P04,GK019,GK100,,"NUMTs are nuclear mitochondrial pseudogenes, also known as nuclear mitochondrial insertions, which are sequences formed by the integration of mitochondrial DNA fragments into the nuclear genome.",False
+P04,GK021,GK100,,"An artificial recombinant mtDNA haplotype is a false haplotype generated during laboratory sample handling, usually due to contamination or PCR template switching, rather than representing the true mtDNA sequence of an individual.",False
+P04,GK028,GK100,,"Under the normal human sex-chromosome complement, females carry two X chromosomes (XX), while males carry one X chromosome (XY). A father transmits his X chromosome to his biological daughters.",False
+P04,GK029,GK100,,An SNP refers to DNA sequence polymorphism resulting from a variation in a single nucleotide at a specific position in the genome.,False
+P04,GK032,GK100,,The frequency of the pooled category is obtained by summing the frequencies of all the alleles included in that category.,False
+P04,GK033,GK100,,"Conventional Y-STR loci are linked and inherited together as a haplotype from father to son. A Y-STR haplotype represents the combination of alleles across multiple STR loci on the Y chromosome. Since males within the same paternal lineage generally share identical or highly similar Y-STR haplotypes (except for mutations), a Y-STR match cannot usually distinguish one particular male from other paternal relatives.",False
+P04,GK035,GK100,,"SNPs selected for individual identification should have high heterozygosity within populations and small allele-frequency differences between populations, ensuring high individual discrimination power and consistent identification performance across different populations.",False
+P04,GK040,GK100,,"Sub-source level propositions address whether the suspect is the source of the DNA evidence. This level of proposition focuses solely on the origin of the DNA components in the biological stain and does not concern the cell or tissue type from which the DNA originated. However, it cannot directly determine the activity or action through which the DNA was deposited.
+
+Sub-source level likelihood ratio (LR) assessments can help decision-makers determine the source of some or all DNA components, but they are relatively distant from the factual issues that need to be resolved in a case. Therefore, when the disputed issue concerns the activity that deposited the DNA, analysts should clearly explain the scope and limitations of the sub-source level LR and, where appropriate, evaluate the evidence using activity-level propositions.",False
+P04,GK057,GK100,,"Separately inferred pairwise relationships may be uncertain or inconsistent with each other. Therefore, they should not be directly combined into a pedigree without checking their genetic consistency, compatibility with Mendelian inheritance, and the overall pedigree structure.",False
+P04,GK067,GK100,,"This individual serves as a source of investigative leads. If excluded as the direct donor of the crime-scene DNA profile, the individual can still be retained as a familial-search candidate because they may be a biological relative of the unknown DNA donor, thereby providing leads for identifying the actual DNA contributor.",False
+P04,GK072,GK100,,"DNA methylation data have become an important source of information for biomarker development. Unlike static genetic risk estimates, DNA methylation changes dynamically in response to various exogenous and endogenous factors, including environmental risk factors and complex disease pathologies. Therefore, it is necessary to examine whether health status and environmental exposure affect DNA methylation patterns and introduce bias into age predictions, thereby ensuring the accuracy and reliability of the model.",False
+P04,GK073,GK100,,"Studies have shown that DNA methylation measurements obtained using different platforms and methods may vary. The accuracy of DNA methylation detection can be affected by sample type, detection methods, and experimental conditions. These differences may introduce measurement bias and affect the accuracy of age predictions. Therefore, a methylation age model may need to be re-evaluated and recalibrated when a different assay platform is used to ensure its accuracy and reliability.",False
+P04,GK078,GK100,,"De novo methylation is a type of DNA methylation in epigenetics. It refers to the process of establishing methylation modifications at new sites on DNA without relying on pre-existing methylation patterns.
+
+Maintenance DNA methylation refers to the process by which the newly synthesized DNA strand is remethylated according to the methylation pattern of the parental strand after DNA replication, thereby maintaining a stable epigenetic state during cell division.
+
+De novo methylation plays important roles in gene regulation, embryonic development, genomic stability, and disease development. It can suppress gene transcription by altering chromatin structure and reducing DNA accessibility to nucleases. In addition, de novo methylation plays a key role in abnormal gene methylation in tumors and participates in the regulation of cell growth and differentiation.
+
+Maintenance methylation ensures the stable transmission of epigenetic information during cell division and is a core mechanism for maintaining genome function and cellular identity. It is essential for processes such as genomic imprinting, X-chromosome inactivation, repetitive sequence silencing, cell lineage stability, and developmental regulation, as well as mechanisms of DNA methylation loss during aging and tumorigenesis.",False
+P04,GK083,GK100,,"Residual phenol or proteins can absorb UV light, particularly at or near the wavelengths used for DNA quantification (260 nm). Therefore, they may interfere with DNA absorbance measurements, leading to inaccurate DNA concentration estimates.",False
+P04,GK085,GK100,,"Multicopy DNA targets have multiple copies in the genome. Even when the DNA content in a sample is low, there are more opportunities to detect the target sequence, thereby increasing detection sensitivity. However, the copy number of the target sequence may vary between individuals. Therefore, DNA samples of the same mass may produce different detection signals, leading to biases in DNA quantification among different donors.",False
+P04,GK086,GK100,,"The two main objectives are cell lysis and DNA purification. Lysis releases DNA from cells, while purification removes proteins and other contaminants that may inhibit PCR amplification.",False
+P04,GK087,GK100,,"When soft tissues have decomposed, bones and teeth are often selected as sources of DNA for analysis. This is because hard tissues such as bones and teeth contain abundant calcium minerals, which can protect DNA from environmental factors to a large extent, reduce DNA degradation caused by temperature, microorganisms, moisture, and pH changes, and allow DNA within these tissues to be preserved stably over a long period of time.",False
+P04,GK095,GK100,,"Unbalanced population differentiation in an AIM panel may lead to unequal group discrimination, making highly differentiated populations easier to distinguish while closely related populations are more difficult to separate. It may also introduce bias in admixture-proportion estimation, causing some ancestral components to be overestimated and others to be underestimated, thereby reducing the accuracy and reliability of ancestry inference.",False
+P04,GK100,GK100,,"① Binding: To selectively bind DNA to the silica membrane under appropriate salt conditions.
+
+② Washing: To remove contaminants such as residual proteins, salts, and metabolites while keeping DNA bound to the membrane.
+
+③ Elution: To release the purified DNA from the silica membrane using a low-salt buffer or water.",False
+P04,doc-0a99b52bba712376:A,MCQ,,D,
+P04,doc-0c9f2323a399df47:A,MCQ,,D,
+P04,doc-0f14dcd11c4b3b8f:A,MCQ,,C,
+P04,doc-1a7fddd05565956c:A,MCQ,,A,
+P04,doc-2bbe72141bc6f14c:A,MCQ,,A,
+P04,doc-347b07a57487312f:B,MCQ,,C,
+P04,doc-34bfe2435a0a58eb:B,MCQ,,A,
+P04,doc-41ddd9d55574e59f:A,MCQ,,B,
+P04,doc-4ac39c3a7cfeeba3:B,MCQ,,D,
+P04,doc-54630924e632ae32:B,MCQ,,A,
+P04,doc-54e3ede9f0d0653b:A,MCQ,,B,
+P04,doc-5ad2c17573832842:A,MCQ,,C,
+P04,doc-5baa257f052d017d:B,MCQ,,C,
+P04,doc-627155a3cd8b201d:A,MCQ,,C,
+P04,doc-6b1bb74a3e4324e8:B,MCQ,,D,
+P04,doc-6c93ad1a8c086451:A,MCQ,,D,
+P04,doc-6d5fa222927cc674:A,MCQ,,B,
+P04,doc-6e269058e03328cd:A,MCQ,,A,
+P04,doc-6e30dbe3c37624e4:A,MCQ,,D,
+P04,doc-72d8212043659dc9:A,MCQ,,A,
+P04,doc-74ed28656b386dd2:A,MCQ,,C,
+P04,doc-7be3088b6d13bd58:B,MCQ,,D,
+P04,doc-84b2c12a2bc1551f:A,MCQ,,A,
+P04,doc-8a34eee830ba78ab:A,MCQ,,D,
+P04,doc-90e1763a6de021dd:A,MCQ,,A,
+P04,doc-90ee139d66e152c6:A,MCQ,,B,
+P04,doc-92d38ac93bd240d2:B,MCQ,,D,
+P04,doc-93ed6698059bb0c1:B,MCQ,,B,
+P04,doc-94395285488f10d6:A,MCQ,,D,
+P04,doc-962ccf7c20726b13:A,MCQ,,C,
+P04,doc-9655c43ea422fca0:B,MCQ,,A,
+P04,doc-9969a381134b7464:B,MCQ,,B,
+P04,doc-a1e3a86a53e9565b:A,MCQ,,D,
+P04,doc-ab61b815c560dd97:B,MCQ,,C,
+P04,doc-ad9081d457731f1e:B,MCQ,,B,
+P04,doc-ae501ab9e8076313:B,MCQ,,C,
+P04,doc-b477b64bd1c66426:A,MCQ,,D,
+P04,doc-b5c3725368841518:A,MCQ,,C,
+P04,doc-ba7881d2f8123e82:A,MCQ,,A,
+P04,doc-c176d4dcaab31e66:B,MCQ,,D,
+P04,doc-d15b09bafa4b9674:A,MCQ,,C,
+P04,doc-d570f35d90c54311:B,MCQ,,A,
+P04,doc-d7746825b9716b8e:B,MCQ,,B,
+P04,doc-de880b67202307d8:B,MCQ,,B,
+P04,doc-dfbb8969712397db:B,MCQ,,C,
+P04,doc-e033c3cb01e10804:A,MCQ,,B,
+P04,doc-e39dbb091aad6ffe:A,MCQ,,B,
+P04,doc-f25abe1606467205:A,MCQ,,B,
+P04,doc-f92428c19560c69e:B,MCQ,,A,
+P04,doc-fa434a51b4a549b5:B,MCQ,,B,
+P05,G-T1FSIG-A1-007,G400,source_dependent,"“Unrelated” usually refers to the simple, but artificial, model of independent sampling of alleles from a certain gene pool.",False
+P05,G-T1FSIG-A1-026,G400,source_dependent,Peak imbalance defined as the peak height of the longer amplicon exceeding the peak height of the shorter amplicon.,False
+P05,G-T1FSIG-A1-027,G400,self_contained,Gini importance is defined as the total decrease in node impurity (approximately weighted by the proportion of samples that reach that node) averaged over all trees in the forest,False
+P05,G-T1FSIG-A2-005,G400,self_contained,"BCFtools was used to make selections of suitable candidate SNPs from publicly available 1000 Genomes Phase III variant catalogues [9]. The chromosome based VCF data from the 1000 Genomes FTP site was searched using the simple allele frequency intersect of: ‘> 0.1 in South Asian, < 0.01 in African, East Asian, European and admixed American population sample’ frequency cut-offs",False
+P05,G-T1FSIG-A2-029,G400,self_contained, STRmix™ can be used to aid in the deconvolution of mixed DNA profiles and determine likelihood ratio (LR) values regarding the number and identity of possible contributors. This software cannot provide information on how the DNA may have transferred though and there are studies which have shown that the last person who handled an item is not always the major contributor,False
+P05,G-T1FSIG-A3-012,G400,source_dependent,197,False
+P05,G-T1FSIG-B-006,G400,source_dependent,"1.  1) optimal primer size: 22 bp; 2) optimal melting temperature (Tm): 64 °C (estimated by the NEB Tm Calculator https://tmcalculator.neb.com/); 3) optimal GC content of primers: 50%; 4) predicted optimal amplicon size range: 250–350 bp, except for amelogenin: 150–200 bp. 
+2. Other MPprimer parameters were left to their default values. 
+3. MPprimer examines the stability of complementarity of two primers based on thermodynamics.",False
+P05,G-T1FSIG-B-009,G400,self_contained, ITS2 located in nuclear DNA and barcoding regions located in chloroplast DNA,False
+P05,G-T1FSIG-B-033,G400,source_dependent,"1. eye color, hair color and skin color
+1. The parameter of ntree for RF",False
+P05,G-T1FSIG-B-047,G400,self_contained,"1. 30
+2. 15",False
+P05,G-T1FSIG-B-049,G400,self_contained,"The results indicate that MPS-generated full mtDNA genome sequences may have great utility in forensic real casework applications, with a pronounced gain of genetic information and discrimination power provided by coding region evaluation and the enhanced capacity of heteroplasmies determination.",False
+P05,G-T1FSIG-B-051,G400,source_dependent,58,False
+P05,G-T1FSIG-B-062,G400,self_contained,"1. IBIS was used to identify IBD-segments, i.e., stretches of chromosome that are identical by state (in 1 or 2 copies; IBS1, IBS2, respectively) between pairs of samples.
+2. The amount of genome sharing was taken as the total cM shared, giving IBD2 segments double weight: ∑𝑖1∈𝐼𝐵⁢𝐷1𝑖1+2⁢∑𝑖2∈𝐼𝐵⁢𝐷2𝑖2.",False
+P05,G-T1FSIG-B-070,G400,self_contained,"The TwistAmp® exo kit contains exonuclease III, which enables fluorescence detection by cleaving the exo probe but degrades RT-RPA products.",False
+P05,G-T1FSIG-B-102,G400,source_dependent,"A more accurate prediction of ancestry will require additional markers, especially for genetically admixed individuals.",False
+P05,G-T1FSIG-B-181,G400,self_contained,"1. AmpFℓSTR® and Identifiler®
+2. Increased peak heights and slightly more drop-ins are observed while the heterozygous peak balance remains similar as with the conventional Identifiler protocol.",False
+P05,G-T1FSIG-B-198,G400,self_contained,"1. 231 markers
+2. 24-piSNPs and 54-piSNPs",False
+P05,G-T1FSIG-C-005,G400,self_contained,100%,False
+P05,G-T1FSIG-C-017,G400,source_dependent,"10,000",False
+P05,G-T1FSIG-C-045,G400,source_dependent,"1. Whole transcriptome shotgun sequencing
+2. It  requires a suitable analysis pipeline and thorough knowledge of bioinformatics.",False
+P05,G-T1FSIG-C-068,G400,source_dependent,"DNA barcoding of pollen could transform forensic palynology, but this technology has not yet been applied to forensic palynology.  This limited uptake is very likely driven by the need for highly trained, specialized experts to reliably identify pollen via microscopy, as well as the slow speed and limited taxonomic resolution of pollen identifications, even by experts. Although some of these issues may be eventually overcome with automated analysis of digital micrographs of pollen, the lack of morphological characters for species-level taxonomic resolution in many plant groups will remain a limitation.",False
+P05,G-T1FSIG-C-080,G400,self_contained,"1. STRmix™
+2.  degradation, locus specific amplification efficiency (LSAE)",False
+P05,G-T1V3-A1-009,G400,self_contained,Discrimination capacity (DC) was established as the ratio between the number of different haplotypes and the total number of haplotypes whereas match probability (MP) was defined as the sum of the squared haplotype frequencies.,False
+P05,G-T1V3-A1-013,G400,source_dependent,The number of contributors in the sample had a probability of at least 1% (1% probability),False
+P05,G-T1V3-A3-005,G400,source_dependent,18.750 mM Cu,False
+P05,G-T1V3-A3-025,G400,source_dependent,p > 0.5,False
+P05,G-T1V3-B-015,G400,self_contained,"1. EPG is the DNA profile with peak heights
+2. The rise of a single (apparently homozygous) peak with the peak height of a heterozygous allele
+3. For samples coming from victims, DNA degradation may lead to a poor quality epg in which peak heights are too variable to detect null alleles.  This reinforces the need for a procedure that does not rely on inspection of peak heights.",False
+P05,G-T1V3-B-019,G400,self_contained,"1. Fragment length data
+2. To investigate the reliability of the software in flagging potential data quality issues",False
+P05,G-T1V3-B-027,G400,self_contained,"1. Any static threshold used on family size will be sensitive to the amount of input DNA, which will vary across sample types and conditions as well as applications.
+2. The use of random forests allows for a more nuanced approach, that may correctly classify.",False
+P05,G-T1V3-B-032,G400,source_dependent,"1. All markers have the same weight is probably unrealistic.
+2. As an alternative approach. a numerical scoring method is described in which values are assigned to each of the used mRNA markers (five per body fluid, in individual multiplexes, single amplification each) based on correct and incorrect expression in samples of known origin.",False
+P05,G-T1V3-B-077,G400,self_contained,"The researchers selected the combination of GAPDH and hsa_circ_0003363 as the most suitable ICGs reference genes for standardization.  GAPDH and hsa_circ_0003363 as the most stable genes among the three housekeeping genes and four circRNAs, respectively, across all 30 samples. ",False
+P05,G-T1V3-B-079,G400,self_contained,"1. 17 Y-STR markers included in the Yfiler kit.
+2.  Only one specimen per group was retained in the sample set.",False
+P05,G-T1V3-B-086,G400,self_contained,"Mitochondrial DNA and Y-STRs markers could be used to reduce the expected number of false positives. It has the advantage of only requiring genotyping one of the members of the pedigree, its success will depend on the frequency of the haplotypes in mtDNA or alleles in Y-STRs. When the FPR is high, it could be expensive in terms of time and resources.",False
+P05,G-T1V3-B-101,G400,self_contained,"1. Bayesian approach
+2. A log-normal distribution is assumed for the peak height and the drop-in is modeled using either a Gamma or Uniform distribution.",False
+P05,G-T1V3-B-104,G400,self_contained,"1. Human mitochondrial DNA (mtDNA) is an extra-nuclear genome that does not exhibit recombination and is inherited strictly through the maternal line. 
+2. Due to its high concentration of polymorphisms",False
+P05,G-T1V3-B-111,G400,self_contained,"1. The likelihoods are calculated as the conditional probability of observing genetic marker data for a set of individuals given a precise hypothesis about their relatedness.
+2. Population estimates of allele frequencies, genetic maps as well as information about the association of alleles (gametic equilibrium).",False
+P05,G-T1V3-B-159,G400,source_dependent,"Plastic contained more particles, including aggregates with abundant copper, shown as silicates and oxides with copper, allowing to suggest that plastic could be more suitable as a secondary surface to collect metal particles.",False
+P05,G-T1V3-B-185,G400,self_contained,"1. A kind of genetype which has two identical alleles.
+2. In reality, these peak heights are stochastic and will vary between PCR-processes.",False
+P05,G-T1V3-B-187,G400,self_contained, Insertion-/deletion polymorphism between the repeat region of the STR locus and the primer binding site can also cause genotypes that vary between different kits/primer sets.,False
+P05,G-T1V3-B-200,G400,source_dependent,"Y-SNPs have low mutation rates that are approximately 100,000 times lower compared to mutation rates of Y-STRs.",False
+P05,G-T1V3-C-022,G400,source_dependent,"The stusy had used multinomial logistic regression, but it do not allow an adequate classification of the three categories under study.",False
+P05,G-T1V3-C-050,G400,source_dependent,60%,False
+P05,G-T1V3-C-079,G400,source_dependent,"1. IGG
+2. The domain of impact on individual users was predominantly rejected by most public user interviewees who drew on the “nothing to hide” narrative to explain their unwavering support for IGG. ",False
+P05,G-T1V3-C-089,G400,source_dependent,"1. The tree-building phase of the CL algorithm
+2. The first step is the determining the Chow-Liu tree (the factorisation). The second step uses the factorisation implied by the tree to estimate the joint probability by a number of conditional probabilities that need to be estimated.",False
+P05,G-T1V3-C-101,G400,source_dependent,"1.  Upper limits (t1) and lower limits (t2) were set to define relatives (log10LR > t1) and UR (log10LR < t2). Individuals with log10LR between t1 and t2 were set to the inconclusive group.
+2. I do not know",False
+P05,G-T1V3-C-104,G400,source_dependent,This article uses a bracket sequence notation to visualize the STR repeat regions. The intuitiveness of this method depends entirely on the amount and format of the additional information required.,False
+P05,G-T1V3-C-129,G400,source_dependent,"1. GlobalFiler™ kit
+2. GlobalFiler™ kit. Because these filters were based on a higher population data set and  had high similarity with the stutter filters obtained in the present study.",False
+P05,G-T1V3-C-175,G400,source_dependent,"1. KinBN is designed for STR markers and can only handle pairs of linked loci in the current version. 
+2. The software currently cannot deal with multiple linked SNP markers",False
+P05,G-T1V3-C-194,G400,source_dependent,"1. PLiRT-PCR
+2. The evaluation demonstrates for the first time the application of proximity ligation assay [19] to a forensic setting for the detection of PSA and spermatozoa. ",False
+P05,G-T1V3-C-197,G400,self_contained,"1.monSTR panel
+2. The averaged CR for the cat, dog, and horse samples was 0.37% (± 0.40%), 0.09% (± 0.11%), and 0.08% (± 0.14%), respectively.",False
+P05,GK001,GK100,,"The differences lie in the repetition of unit lengths and the composition of bases. The length and base composition of the repetitive units in simple repeats are basically the same. In compound repeats, there are two or more motifs within the same gene locus, and the length of the repetitive units is basically the same. The motifs between alleles within the same locus of a complex repeats not only show sequence differences but also length differences.",False
+P05,GK002,GK100,,"The individual repeat unit: the Y chromosome genome is unstable. Some Y-STR loci may have two or three copies during the downward genetic transmission process.
+The whole allele: since males have only one Y chromosome, except in cases of multiple copies, the alleles of the Y chromosome can only show one peak on the genetic map.
+The arrangement of the repetitive sequence: the presence of multiple copies of a single gene locus on the Y chromosome leads to the appearance of multiple allele peaks in the amplification product on the map, which can easily be mistaken for a mixed sample from different males.",False
+P05,GK004,GK100,,"During the STR amplification process, non-allelic products resulting from chain sliding of the DNA polymerase in the repetitive sequence region usually manifest as additional peaks that are one or more repeat units shorter than the actual alleles.",False
+P05,GK014,GK100,,300bp,False
+P05,GK015,GK100,,"A sequence of base units (motifs) consisting of 2 to 6 bases in the human genome, which is a tandem repeat of bases. Common examples include two-, three-, and four-nucleotide repeat sequences. The number of repeat units is approximately 10 to 60 times, and their length is generally no more than 300 bp, mostly located in the introns or non-translated regions of non-coding genes.",False
+P05,GK018,GK100,,"When a cell or tissue contains both mutant and wild-type mitochondrial DNA at the same time, this is referred to as heterogeneity. Heterogeneity is ubiquitous. The ratio of mutant and wild-type mitochondrial DNA varies among different individuals and in different tissues and organs of the same individual.",False
+P05,GK019,GK100,,NUMTs are insertions of mitochondrial DNA fragments in the nuclear genome. They are widely present in the human genome and vary in size and are distributed extensively.,False
+P05,GK021,GK100,,"First, the mtDNA under examination may be fairly degraded, so  that in one or several instances some contaminant mtDNA  predominates after amplification (sample mixture), or second, the primers for amplifications are contaminated or do  not bind properly (sequencing artifact), or third, the person handling the DNA samples confuses sample numbers  and thus creates artificial mosaic haplotypes (sample mixup), or fourth, partial sequences are interchanged during  the process of transferring the data in tables and databases.",False
+P05,GK028,GK100,,"Women carry two, while men carry one. The father passed the X chromosome to his daughter.",False
+P05,GK029,GK100,,"Single-nucleotide polymorphisms (SNPs), which are abundant single-base variations scattered throughout the genome, have become central to high-resolution forensic analyses due to their low mutation rate, amenability to high-throughput platforms and suitability for degraded samples.",False
+P05,GK032,GK100,,,True
+P05,GK033,GK100,,"Y-STR exhibits patrilineal inheritance characteristics and can only be passed from the father to the son. All male individuals within the same patrilineal lineage should have the same Y-STR haplotype (except for mutations). Therefore, the Y-STR typing results are not unique. All males within the same patrilineal family have the same Y-STR haplotype, so its forensic application value lies in exclusion rather than confirmation.",False
+P05,GK035,GK100,,Fst <0.06 and average heterozygosity >0.4.,False
+P05,GK040,GK100,,"Hp: The DNA originated from POI1 and POI2
+Ha: The DNA originated from two unknown individuals, unrelated to either POI or each other",False
+P05,GK057,GK100,,"In DNA testing, the similarity of the DNA loci of both parties is examined. However, similarity does not necessarily indicate a genetic relationship; it could also be a random coincidence.",False
+P05,GK067,GK100,,,True
+P05,GK072,GK100,,DNA methylation is associated with various exogenous and endogenous factors (including environmental risk factors and the pathogenesis of complex diseases).,False
+P05,GK073,GK100,,"There are two indicators for DNA methylation aging markers: technical reliability and biological reliability. The technical reliability of the vast majority of clocks is very high, but the biological reliability is significantly lower, and there is almost no correlation between the two (r = 0.0168). Some clocks that perform well technically can still experience significant changes in readings when facing daily physiological fluctuations such as eating, stress, and environmental exposure.",False
+P05,GK078,GK100,,"The initial methylation mainly occurs in the early stage of embryonic development, serving to establish the methylation state of embryonic cells. Maintenance methylation is an important component of the DNA replication complex.",False
+P05,GK083,GK100,,"In protein molecules, the benzene rings of tyrosine, phenylalanine and tryptophan residues contain conjugated double bonds, giving the protein the property of absorbing ultraviolet light. The absorption peak is at 280nm. The quantitative determination of nucleic acid content in the ultraviolet absorption spectrum at 260nm is significantly affected by the presence of proteins.",False
+P05,GK085,GK100,,"Compared with single-copy DNA, multi-copy DNA has a higher mutation rate and more alleles, and thus has higher efficiency in individual identification and kinship determination. However, in terms of quantification, multiple copies of DNA are prone to mutations, which leads to inaccurate quantification.",False
+P05,GK086,GK100,,1. Separate the DNA molecule from other cellular substances. 2. Prepare the DNA in a form that can be used for applications such as PCR amplification.,False
+P05,GK087,GK100,,"Teeth are the hardest tissue in the human body. The enamel tightly seals the dental pulp, making it difficult for microorganisms and the external environment to invade. Long bones (such as the femur and tibia) have dense cortical bone with a high content of inorganic components, which can also protect bone cells and the remaining DNA in the bone matrix for a long time. In contrast, soft tissues such as muscles and internal organs liquefy and disappear first during decomposition. Therefore, in cases of bone fossilization, extracting bones and teeth is almost the only option.",False
+P05,GK095,GK100,,,True
+P05,GK100,GK100,,"1. Binding: Under high-salt and alcohol-containing conditions, allow the nucleic acids to ""selectively"" attach to the silica gel/magnetic beads, while proteins and salts remain in the liquid and are discarded (the binding condition is not the only one).
+2. Washing: The nucleic acids continue to be attached. Wash away the remaining proteins, salts, alcohols, and pigments.
+3. Elution: Switch to a low-salt/pure water environment. The nucleic acids are desorbed from the carrier and returned to a clean liquid for collection.",False
+P05,doc-0a99b52bba712376:A,MCQ,,D,
+P05,doc-0c9f2323a399df47:A,MCQ,,D,
+P05,doc-0f14dcd11c4b3b8f:A,MCQ,,C,
+P05,doc-1a7fddd05565956c:A,MCQ,,A,
+P05,doc-2bbe72141bc6f14c:A,MCQ,,A,
+P05,doc-347b07a57487312f:B,MCQ,,C,
+P05,doc-34bfe2435a0a58eb:B,MCQ,,A,
+P05,doc-41ddd9d55574e59f:A,MCQ,,B,
+P05,doc-4ac39c3a7cfeeba3:B,MCQ,,D,
+P05,doc-54630924e632ae32:B,MCQ,,A,
+P05,doc-54e3ede9f0d0653b:A,MCQ,,B,
+P05,doc-5ad2c17573832842:A,MCQ,,C,
+P05,doc-5baa257f052d017d:B,MCQ,,C,
+P05,doc-627155a3cd8b201d:A,MCQ,,C,
+P05,doc-6b1bb74a3e4324e8:B,MCQ,,D,
+P05,doc-6c93ad1a8c086451:A,MCQ,,D,
+P05,doc-6d5fa222927cc674:A,MCQ,,B,
+P05,doc-6e269058e03328cd:A,MCQ,,A,
+P05,doc-6e30dbe3c37624e4:A,MCQ,,D,
+P05,doc-72d8212043659dc9:A,MCQ,,D,
+P05,doc-74ed28656b386dd2:A,MCQ,,C,
+P05,doc-7be3088b6d13bd58:B,MCQ,,D,
+P05,doc-84b2c12a2bc1551f:A,MCQ,,A,
+P05,doc-8a34eee830ba78ab:A,MCQ,,D,
+P05,doc-90e1763a6de021dd:A,MCQ,,A,
+P05,doc-90ee139d66e152c6:A,MCQ,,B,
+P05,doc-92d38ac93bd240d2:B,MCQ,,D,
+P05,doc-93ed6698059bb0c1:B,MCQ,,C,
+P05,doc-94395285488f10d6:A,MCQ,,D,
+P05,doc-962ccf7c20726b13:A,MCQ,,C,
+P05,doc-9655c43ea422fca0:B,MCQ,,A,
+P05,doc-9969a381134b7464:B,MCQ,,B,
+P05,doc-a1e3a86a53e9565b:A,MCQ,,D,
+P05,doc-ab61b815c560dd97:B,MCQ,,C,
+P05,doc-ad9081d457731f1e:B,MCQ,,B,
+P05,doc-ae501ab9e8076313:B,MCQ,,C,
+P05,doc-b477b64bd1c66426:A,MCQ,,D,
+P05,doc-b5c3725368841518:A,MCQ,,C,
+P05,doc-ba7881d2f8123e82:A,MCQ,,A,
+P05,doc-c176d4dcaab31e66:B,MCQ,,D,
+P05,doc-d15b09bafa4b9674:A,MCQ,,C,
+P05,doc-d570f35d90c54311:B,MCQ,,A,
+P05,doc-d7746825b9716b8e:B,MCQ,,B,
+P05,doc-de880b67202307d8:B,MCQ,,B,
+P05,doc-dfbb8969712397db:B,MCQ,,C,
+P05,doc-e033c3cb01e10804:A,MCQ,,B,
+P05,doc-e39dbb091aad6ffe:A,MCQ,,A,
+P05,doc-f25abe1606467205:A,MCQ,,B,
+P05,doc-f92428c19560c69e:B,MCQ,,A,
+P05,doc-fa434a51b4a549b5:B,MCQ,,B,
+P06,G-T1FSIG-A1-007,G400,source_dependent," ""Unrelated"" usually refers to thesimple, but artificial, model of independent sampling of allelesfrom a certain gene pool.
+",False
+P06,G-T1FSIG-A1-026,G400,source_dependent,"The stochastic effects of low template DNA at 31 PCR cycles resulted in significant peak imbalance with both allelic drop-out and allelic drop-in appearing at 31 pg DNA.
+
+",False
+P06,G-T1FSIG-A1-027,G400,self_contained,"Gini importance is defined as the total decrease in nodeimpurity (approximately weighted by the proportion of samples that reach that node)averaged over all trees in the forest 
+",False
+P06,G-T1FSIG-A2-005,G400,self_contained,"An initial filter set was applied to exclude SNPs that had one of three characteristics: i. genotype discordancy rates higher than 20 incompatibilities (approximately 1 % or more differences in genotype calls); ii. SNPs that lost the expected specific allele pattern when the NYGC genotypes of South Asian samples were compared to those of the other populations; iii. SNP pairs which were physically well separated on the same chromosome segment, but which showed identical allele frequencies indicating they were in linkage disequilibrium - in such cases, one SNP was chosen. Note that the third screening rule was not applied to SNPs in the chromosome-16 extended haplotype.",False
+P06,G-T1FSIG-A2-029,G400,self_contained,STRmixTM can be used to aidin the deconvolution of mixed DNA profiles and determine likelihoodratio (LR) values regarding the number and identity of possible contributors . This software cannot provide information on howthe DNA may have transferred though and there are studies which haveshown that the last person who handled an item is not always the major contributor,False
+P06,G-T1FSIG-A3-012,G400,source_dependent,197,False
+P06,G-T1FSIG-B-006,G400,source_dependent," An MPprimer configuration file was set up to define primer conditions for each locus, including: 1) optimal primer size: 22 bp; 2) optimal melting temperature (Tm): 64 °C (estimated by the NEB Tm Calculator https://tmcalculator.neb.com/); 3) optimal GC content of primers: 50%; 4) predicted optimal amplicon size range: 250–350 bp, except for amelogenin: 150–200 bp. Other MPprimer parameters were left to their default values.",False
+P06,G-T1FSIG-B-009,G400,self_contained,ITS2 located in nuclear DNA and barcoding regions located in chloroplast DNA,False
+P06,G-T1FSIG-B-033,G400,source_dependent," eye, hair and skin color
+mtry values
+",False
+P06,G-T1FSIG-B-047,G400,self_contained,"15 MHs 
+Each MH consisted of two SNPs
+30 SNPs
+",False
+P06,G-T1FSIG-B-049,G400,self_contained,"The use of Massive Parallel Sequencing (MPS) techniques have been proposed by the forensic community as analternative to Sanger sequencing methods in routine forensic casework analysis regarding mitochondrial DNA(mtDNA). Interesting features of MPS include high throughput, ability to simultaneously genotype a significantnumber of samples by barcoding techniques, processing automation, reduced time and costs, among others.Advantages include the capability of generating full mtDNA genome sequences versus usual techniques, usuallylimited to hypervariable or control regions exclusively",False
+P06,G-T1FSIG-B-051,G400,source_dependent,"A high-resolution C-M130 Y-SNP SNaPshot panel containing 28 Y-SNPs and a high-resolution N/O/Q complementary YSNP SNaPshot panel containing 30 Y-SNPs.
+",False
+P06,G-T1FSIG-B-062,G400,self_contained,"Kinship was estimated using a modification of the approach of  using the genetic map of  (averaged across the sexes). In brief, IBIS was used to identify IBD-segments, i.e., stretches of chromosome that are identical by state (in 1 or 2 copies; IBS1, IBS2, respectively) between pairs of samples. Segment-sizes are chosen to be large, so that the probability of being IBS (without being IBD) is deemed negligible (similar to gDTC databases). Data were filtered to sites in the wGSA and low-quality genotypes were set to missing data. Genotypes were merged with the simulated pedigrees and the pedigree file (.fam) was augmented to include the extra LPWGS samples. IBD-segments were inferred with IBIS , considering a minimum IBD1 segment length of 7 cM (default) and 2 cM (as might be recommended for forensic samples ). The true relationship degree given the pedigree structure (Fig. S1) was extracted . The actual (simulated sample pairs, ped-sim) and inferred IBD-segments (and their lengths) were also extracted (all pairs of samples, IBIS). The amount of genome sharing was taken as the total cM shared, giving IBD2 segments double weight: ∑𝑖1∈𝐼𝐵⁢𝐷1𝑖1+2⁢∑𝑖2∈𝐼𝐵⁢𝐷2𝑖2, where i is the length of the relevant (inferred or actual) IBD segment in cM.",False
+P06,G-T1FSIG-B-070,G400,self_contained,"The real-time RT-RPA assay was performed using the TwistAmp® exo kit (TwistDx, Maidenhead, UK), with some modifications (Fig. S1 and Table S1). The reaction mixture contained 17.35 µL of rehydration buffer containing half of an enzyme pellet, 0.42 µM each of forward and reverse primers, 0.12 µM exo probe, 20 U of SuperScript IV (Thermo Fisher Scientific), 1 U of RNase H (New England Biolabs, Ipswich, MA), 2 µL of the RNA template, and 14 mM magnesium acetate (MgOAc), in a total volume of 25 µL. The master mix without the RNA template and MgOAc was prepared and added to the wells of a MicroAmp™ Optical 96-Well Reaction Plate (#N8010560; Thermo Fisher Scientific) placed on ice. Next, the RNA template followed by MgOAc was added to the master mix. The reaction plate was capped with MicroAmp™ Optical 8-Cap Strips (#4323032; Thermo Fisher Scientific). The reaction components were then mixed by inverting the plate five times and briefly spinning it down. The reaction was conducted at 42 °C for 20 min using a QuantStudio™ 5 Real-Time PCR System (Thermo Fisher Scientific) with the following settings: 20 cycles of 42 °C for 30 s (Data Collection Off) and 42 °C for 30 s (Data Collection On). After four cycles, the reaction was paused using the instrument function, and the reaction plate was unloaded. The reaction components were then remixed by inverting the plate five times and spinning down briefly. The plate was reloaded onto the instrument, and the remaining reaction was resumed using the instrument function. The process from pausing to resuming was conducted within 30 s. Fluorescence was measured in the FAM channel. ΔRn was automatically calculated using QuantStudio™ Design & Analysis Software version 1.5.1 (Thermo Fisher Scientific), with the baseline arbitrarily set at 1–2 cycles (Fig. S2A and S2B). The quantification cycle (Cq) was determined from a threshold line arbitrarily set at ΔRn = 50000 (Fig. S2C). Finally, Cq value was defined as the threshold time (1 min = 1 cycle).
+The TwistAmp® exo kit contains exonuclease III, which enables fluorescence detection by cleaving the exo probe but degrades RT-RPA products.",False
+P06,G-T1FSIG-B-102,G400,source_dependent,"The genotype acceptance criteria were: 1) a minimum read threshold of 80 reads and 2) a heterozygote balance (Hb) ranging from 0.3 to 3. The Hb was calculated as number of reads for one nucleotide divided by number of reads for the other nucleotide in thecalled genotype in the order A, C, G, and T. Furthermore, samples withmore than 16 locus dropouts and samples with identical SNP sequenceswere excluded from the subsequent analyses.",False
+P06,G-T1FSIG-B-181,G400,self_contained,"three：SEfiler+, NGM or Yfiler PCR amplification kit
+
+The average peak height for all detected alleles increased 1.4-fold on average with the extended PCR conditions",False
+P06,G-T1FSIG-B-198,G400,self_contained,"Primer Mix B includes 231markers in total,including the 24 piSNPs and the 55 aiSNPs.Two SNPs overlap both categories for a total of78 targeted SNP markers.
+",False
+P06,G-T1FSIG-C-005,G400,self_contained,"100%accuracy. 
+",False
+P06,G-T1FSIG-C-017,G400,source_dependent,10000,False
+P06,G-T1FSIG-C-045,G400,source_dependent,"Whole transcriptome shotgun sequencing.
+The Infinium Omni5–4 SNP chip. ",False
+P06,G-T1FSIG-C-068,G400,source_dependent,"DNA barcoding of pollen.
+Destructive sampling .
+Future developments of the standard DNA barcoding method may involve whole genome sequencing, or shotgun sequencing (sequencing short sections of the genome at random), which requires a greater amount of starting material (∼1 μg of DNA). It is unlikely that these methods will be feasible for forensic pollen samples, or forensic samples in general, at least with the current technology",False
+P06,G-T1FSIG-C-080,G400,self_contained,"STRmix™
+degradation, locus specific amplification efficiency (LSAE), replicate efficiency, and template amount",False
+P06,G-T1V3-A1-009,G400,self_contained,Discrimination capacity (DC) was established as the ratio between the number of different haplotypes and the total number of haplotypes ,False
+P06,G-T1V3-A1-013,G400,source_dependent,One inwhich the number of contributors in the sample had a probabilityof at least 1% ,False
+P06,G-T1V3-A3-005,G400,source_dependent,18.750 mM.,False
+P06,G-T1V3-A3-025,G400,source_dependent,p > 0.5,False
+P06,G-T1V3-B-015,G400,self_contained,"The presence of a null alleles can be detected by inspection of the epg(the DNA profile with peak heights) since they give rise to a single
+(apparently homozygous) peak with the peak height of a heterozygous allele. For samples coming from victims, DNA degradation may lead to a poor quality epg in which peak heights are too variable to detect null alleles. This reinforces the need for a procedure that does not rely on inspection of peak heights.
+",False
+P06,G-T1V3-B-019,G400,self_contained,"Review and manual editing (when necessary) of the allele calls at the loci flagged by the UAS ultimately produced 108 finalized aSTR genotypes and 38 finalized Y-STR haplotypes. These profiles excluded D22S1045 and DYS392 due to the data quality issues/interpretation challenges previously described. In total, then, the ForenSeq data were compared to Fusion typing results for 22 aSTR markers, and to Yfiler Plus typing results for 18 Y-STR markers. Across the 3060 loci thus compared, the only instance of non-concordance involved the Fusion D12S391 off-ladder allele detailed previously.",False
+P06,G-T1V3-B-027,G400,self_contained,"While there is power in filtering on the size of the UMI family alone, other characteristics of the UMI family can increase the PPV of the system. Further, the use of random forests allows for a more nuanced approach, that may correctly classify, for example, a read from a UMI family when its size is small, yet its other properties (high purity, no near neighbor UMIs) otherwise predict that the call is correct. Further, not only are the results more accurate for the random forest approach (both AUCs are ∼0.9), the ROC curves are more similar both in shape and in the threshold employed, especially once the random forest prediction exceeds ∼0.65, suggesting more resilience to the effects of variable DNA inputs.",False
+P06,G-T1V3-B-032,G400,source_dependent,"Variations in genetic constitution (gender, ethnicity)，physiology (age, pregnancy. disease), intake (nutrition, drugs) orenvironment (climate) can result in changed mRNA levels.
+ The first approach is applied to multiplexes (both forbody fluid and organ tissue inference) that target multiple celltypes with at least two markers per cell type.Another approach builds around a multiplex system that analyses three origins (vaginal, oral and faecal) by two microbial species each.",False
+P06,G-T1V3-B-077,G400,self_contained,"To evaluate the stability of circRNAs and select suitable reference genes, the following three different algorithms were used: geNorm, BestKeeper and NormFinder. After ranking the top 10 circRNAs by each method, there were a total of four circRNAs after intersection, including hsa_circ_0004619, hsa_circ_0004372, hsa_circ_0003363 and hsa_circ_0003401 (Fig. S2 A, Table S6). These four circRNAs, along with three commonly used housekeeping genes (GAPDH, ACTB and 18 S rRNA), were considered as ICG reference gene candidates for RT-qPCR analysis across 30 blood samples. Fig. S2 B displays the Cq values of these candidate ICGs reference genes. Among them, GAPDH maintained minimal expression variability, and circRNAs were still at high expression levels after treatment with RNase R (Fig. S2 C). Comprehensive stability analysis results based on RT-qPCR Cq-value of abovementioned methods were ranked as shown in Table 2. Three statistical algorithms consistently ranked GAPDH and hsa_circ_0003363 as the most stable genes among the three housekeeping genes and four circRNAs, respectively, across all 30 samples. Therefore, we selected the combination of GAPDH and hsa_circ_0003363 as the most suitable ICGs reference genes for standardization in our subsequent studies on discriminating MZTs.",False
+P06,G-T1V3-B-079,G400,self_contained,"Y-SNP
+Groups of samples featuring both identical Y-STR haplotypes (on basis of the 17 Y-STR markers included in the Yfiler kit) and identical surnames were considered to derive from close paternal relatives. In all such cases, only one specimen per group was retained in the sample set.",False
+P06,G-T1V3-B-086,G400,self_contained,"Mitochondrial DNA and Y-STRs markers could be used to reduce the expected number of false positives.
+It does not avoid genotyping POIs that, with a high FPR, could be expensive in terms of time and resources. ",False
+P06,G-T1V3-B-101,G400,self_contained,"STRmix™ is a commercial software based on 
+Bayesian approach using Markov Chain Monte Carlo (MCMC). A log-normal distribution is assumed for the peak height and the drop-in is modeled using either a Gamma or Uniform distribution.
+",False
+P06,G-T1V3-B-104,G400,self_contained,"Human mitochondrial DNA (mtDNA) is an extra-nuclear genome that does not exhibit recombination and is inherited strictly through the maternal line. Because of its unique features, mtDNA provides genetic information for various useful applications such as medical research, population and evolutionary studies , and human identity testing . The targeted region of interest varies among disciplines. In forensic genetics, the control region, or specifically the hypervariable (HV) regions I and II, of the mitochondrial genome (mtGenome) is typed primarily due to its high concentration of polymorphisms",False
+P06,G-T1V3-B-111,G400,self_contained,"The method computes the conditionalprobability of observing some genetic marker data for a set of in-dividuals and some precise hypothesis about the relationship betweenthe individuals. Likelihoods for mutually exclusive hypotheses can becompared using a likelihood ratio (LR). Somekey parameters in this approach are population allele frequencies, ge-netic positions of the markers as well as population substructures. ",False
+P06,G-T1V3-B-159,G400,source_dependent,"Fingerprints deposited by the second finger of the non-dominant hand on copper (T1) and by the second finger of the dominant hand on plastic (T2p) were collected. No fingerprint was collected from the glass surface for DNA analysis. Since it was not feasible to use a single fingerprint deposit for both ESEM and DNA analyses, fingerprints were deposited simultaneously, but separately processed and the protocol was optimized by duplicating the deposition step on plastic, allowing one fingerprint to be analyzed by ESEM and one by DNA-based method.
+No swab was performed on the fingertip of the volunteer after contact with the copper bar.
+In total, six touch DNA samples deposited following the protocol depicted in Fig. 1 were collected, two from each volunteer.
+Ten additional volunteers, five women, and five men, different from the previously employed ones, were recruited only to study the TPPR of touch DNA. These volunteers placed the first finger of the dominant hand on the copper bar and immediately placed a deposit on a plastic sheet, yielding additional 20 touch DNA samples. Fingertips were deposited 1 hour after washing the hands, by pressing the palm down the fingertips of the hands for 15 seconds, exerting pressure but without rubbing, according to the deposition procedure followed by the previous volunteers.
+Within 5 minutes from deposition, the sampling was carried out with flocked nylon swabs 4N6FLOQSwabs™ Crime Scene (Copan Italia S.p.A., Italy). The swab was lightly moistened in RNase-/DNase-free water to rehydrate the cells on the surface and facilitate the recovery of cellular material. Negative background controls from the used surfaces, i.e., areas of the copper bar and the plastic sheet that had not been touched, were swabbed and analyzed for background DNA.
+Buccal swabs from the ten volunteers were collected with a sterile dry cotton swab (Copan Italia S.p.A., Italy) as reference samples.
+After DNA collection, the swabs were stored at −20 °C until further processing.",False
+P06,G-T1V3-B-185,G400,self_contained,"An individual has either a homozygous genotype (two identical alleles) or a heterozygous genotype (two different alleles). For an ideal PCR-process, the peak heights belonging to a heterozygous genotype are expected to be equally large, while the peak height of a homozygous genotype is expected to be twice as large as the alleles from a heterozygous genotype. In reality, these peak heights are stochastic and will vary between PCR-processes.",False
+P06,G-T1V3-B-187,G400,self_contained,"Discordant genotypes can be observed due to mutations between the STR locus andbinding sites of different primer sets including a deletion of 4 bpbetween the binding sites of the forward primers of both kits ，a 3 bp deletion close to the reverse primer binding site or an additional 3 bp""stutter"" appears in the amplicons generated with the Powerplex ES Kit.",False
+P06,G-T1V3-B-200,G400,source_dependent,"The most significant migration waves in the recent history towards present-day Serbia occurred from the regions of Old- Herzegovina and Kosovo and Metohija that lie in the south-west/south. High haplotype diversity and discrimination capacity were observed in all three datasets, with the highest number of unique haplotypes (381) and discrimination capacity (0.97) detected in the samples originating from the present-day Serbia.
+Based on NevGen prediction tool, all samples in the Old Herzegovina and present-day Serbia dataset, which were derived for SNP P37.2, were assigned to subclade I2a1b3-L621. In dataset from geographical region of Kosovo and Metohija, only 4 samples were assigned to different subclades (I2a1a M26 and I2a1 S21825 >L1294), while 130 were determined as I2a1b3-L621. This haplogroup was also found among skeletal remains of Hungarian conquerors of the Carpathian Basin from the 9th century [38]. Furthermore, downstream lineage of haplogroup I2a1b3-L621, defined by SNP CTS10228, was determined in another skeletal remain of Hungarian conqueror . SNP analysis showed that CTS10228 lineage is 2200 ± 300 years old and that the expansion of this group may have happened in Southeast Poland. Giving the fact that the Slavic expansion toward Balkan Peninsula was around the mid-6th century, haplogroup I2a1b3-L621 cannot exclusively be linked to the Slavs. Based on our results (unpublished data), ""Balkan cluster"" is represented by a single SNP, PH908 with calculated TMRCA approximately 1850–1700 years ago. The highest frequency of this haplogroup is shown in samples originating from Serbia, Croatia and Bosnia and Herzegovina .populations. This haplogroup was found among other Slavic populations in relatively low frequency: Czechs, Slovaks, Poles, Ukrainians, Russians, but so far this lineage is not found in the countries which are encompassing territories west of the Balkans. Further studies, aiming to analyze SNPs for the lineages bellow PH908, will shed light into the more recent historical events and possibly distinguish specific Y chromosome lineages within Balkan cluster of haplogroup I2a1-P37.2.",False
+P06,G-T1V3-C-022,G400,source_dependent,"Logistic regression .
+For the alcohol model developed at the present study, the percentages of correct classifications were lower (63.29% for non-drinkers, 27.85% for moderate drinkers and 65.82% for heavy drinkers), with the intermediate group being the most challenging to be classified (0.28 sensitivity).
+",False
+P06,G-T1V3-C-050,G400,source_dependent," > 60%bases with > Q20, > 60% of effective reads, > 2000x of the depth ofcoverage (DoC), and > 70% of the inter-locus balance.
+",False
+P06,G-T1V3-C-079,G400,source_dependent," IGG could potentially be used for some serious criminal cases in which no match was identified in the national DNA database, or for the identification of human remains.We show general support for the technology, although interviewees were also able to articulate a range of social and ethical concerns.",False
+P06,G-T1V3-C-089,G400,source_dependent,"The Chow-Liu method
+
+The method is now to include edges between the nodes (loci) in thelist, starting from the top of the list and moving downwards. When all pos-sible edges are added, the edges can be directed.
+",False
+P06,G-T1V3-C-101,G400,source_dependent,"ROC analysis
+LR values were underestimated if linkage was ignored for unrelated individual pairs and were overestimated if linkage was ignored for related individuals whether in 2nd-degree kinship analysis or 3rd-degree kinship analysis. In 2nd-degree kinship analysis",False
+P06,G-T1V3-C-104,G400,source_dependent,"Depending on the additional information attached to the bracketed STR repeat data, the bracketed sequence approach can be intuitive to report and explain results.",False
+P06,G-T1V3-C-129,G400,source_dependent,"GlobalFiler™
+tutter filters obtained in the developmental validation study (based on a higher population data set) were used in this study for the rest of experiments, due to the high similarity with the stutter filters obtained in the present study",False
+P06,G-T1V3-C-175,G400,source_dependent,"Familias and FamLink
+
+Familias do not consider the effects of linkage because they assumeindependence between loci. Although FamLink can consider linkage, itis specialized for linked markers and does not currently include muta-tion.",False
+P06,G-T1V3-C-194,G400,source_dependent,"PLiRT-PCR
+
+PSA probesdetected PSA in neat and liquid semen diluted down to 1:10"".Whereas, SP10 probes only enabled detection of sperm cells in neat,1:102, and 1:102 sperm cell lysates. Similar results were ob-served when the proximity probes were tested with semen elute pro-ducts from cotton swabs spiked with neat seminal fluid",False
+P06,G-T1V3-C-197,G400,self_contained,"Non-primate mammal samples (dog, cat, and horse) were amplifiedwith a template DNA input amount of 10 ng and sequenced in triplicate.Non-primate mammal samples (dog, cat, and horse) were amplifiedwith a template DNA input amount of 10 ng and sequenced in triplicate.The averaged CR for the cat, dog, and horse sampleswas 0.37% (+ 0.40%), 0.09% (+ 0.11%), and 0.08% (+ 0.14%), respectively.",False
+P06,GK001,GK100,,"Simple sequences have repeat units with essentially consistent length and base composition.
+Compound sequences contain two or more distinct motifs at the same locus, with repeat units of largely uniform length.
+Complex sequences exhibit allelic variation within the same locus involving both sequence polymorphisms and length polymorphisms of the motifs.",False
+P06,GK002,GK100,,"1. Repeat number or average allele size. For example, the repeat number of DYS391 ranges from 6 to 13, while that of DYS390 ranges from 18 to 27.
+
+2. Repeat complexity, which is generally classified into simple and complex repeat sequences. In simple repeat sequences, the repeat units are identical in sequence without intervening bases; for instance, the core repeat sequence of DYS460 is (TAGA)ₙ. In complex repeat sequences, the repeat units are not identical in sequence, or there is at least one intervening base between identical repeat units. As an example, the core repeat sequence of DYS449 is (TTCT)ₙN₂₂(TTCT)₃N₁₂(TTCT)ₘ. Kayser et al. [18] also proposed a quantitative method for repeat complexity to facilitate subsequent statistical analyses.
+
+3. The length in base pairs of the repeated motif, which typically varies from 3 to 6 bp.",False
+P06,GK004,GK100,,"1. Mispair initiation: Within the STR repeat region, DNA polymerase may transiently dissociate from the template during primer extension, resulting in local single‑strand slippage of either the template strand or the newly synthesized strand.
+
+2. Mispair extension: Upon re‑association of DNA polymerase, extension proceeds using the slipped single strand as the template, ultimately yielding an amplicon with a repeat number ±1 relative to the target allele. Slippage during genomic replication tends to add one repeat unit, whereas slippage during PCR preferentially removes one repeat unit.",False
+P06,GK014,GK100,,"1. Mean read length: >10 kb for Nanopore sequencing and >15 kb for single-molecule real‑time (SMRT) sequencing.
+
+2. Read length distribution: N50 value (the threshold length above which 50% of the data resides, reflecting the proportion of long fragments) ≥20 kb.
+
+3. Mean quality score (Q-score): the fraction of reads with Q20 or higher is generally ≥80%.
+
+4. Yield: sufficient to achieve the required sequencing depth for the target region.
+
+5. Raw error rate: calculated as base identity against the reference genome; identity ≥85% for Nanopore sequencing and ≥99% for HiFi data from single-molecule real‑time sequencing.",False
+P06,GK015,GK100,,"Short tandem repeats (STRs) are tandem repeat sequences with a core repeat motif of 2–6 bp and a copy number ranging from 5 to 60. They account for approximately 3%–5% of the human genome and serve as the primary genetic markers for forensic DNA profiling. STR polymorphism comprises length polymorphism arising from variation in the copy number of the core repeat motif, as well as sequence polymorphism generated by base substitutions, insertions, deletions, or rearrangements of repeat motifs.",False
+P06,GK018,GK100,,Point heteroplasmy is characterized by the occurrence of two or more distinct bases at the same nucleotide position.,False
+P06,GK019,GK100,,"Nuclear mitochondrial pseudogenes, also known as nuclear mitochondrial insertions (NUMTs), are sequences formed by the integration of mitochondrial DNA fragments into the nuclear genome. Freed from evolutionary constraint, such sequences generally accumulate more mutations than functional mtDNA, so NUMT sequences frequently differ from their ancestral mtDNA counterparts.",False
+P06,GK021,GK100,,"Unlike authentic mitochondrial DNA, such variants may arise from failure to fully exclude NUMT fragments, experimental error, artifacts introduced during library preparation, unreliable base calling in poly-C regions, and the effects of point heteroplasmy.",False
+P06,GK028,GK100,,"Females possess two X chromosomes, whereas males carry one X chromosome. A father transmits his only X chromosome to his biological daughter.",False
+P06,GK029,GK100,,"DNA sequence polymorphism describes allelic variants of identical length that differ in internal nucleotide sequence. Its predominant form is the single nucleotide polymorphism (SNP). An SNP locus is defined when two or more distinct bases exist at a specific genomic position, and the minor allele has a population frequency of no less than 1%.",False
+P06,GK032,GK100,,Sum the raw frequencies of all alleles assigned to this category at the same locus within the same reference population,False
+P06,GK033,GK100,,"Y‑STR typing results are not unique. Males within the same paternal lineage share an identical Y‑STR haplotype; therefore, its forensic utility lies in exclusion rather than individualization.",False
+P06,GK035,GK100,,"1. SNPs conform to Hardy–Weinberg equilibrium and linkage equilibrium.
+
+2. SNPs should be located on different chromosomes, or the physical distance between any two SNPs on the same chromosome should be greater than 10 Mb.
+
+3. The allele frequencies of biallelic SNPs should range from 0.4 to 0.6, and the minor allele frequencies of multiallelic SNPs should all be greater than 0.01.
+
+4. These SNPs have not been reported to be associated with any diseases.
+
+5. The observed heterozygosity (Ho) of SNPs is greater than 0.4.",False
+P06,GK040,GK100,,"Under ordinary circumstances, trace contact DNA cannot be assigned to a specific human body fluid or tissue source, so inferences about case-related activities cannot be drawn directly from fluid type. Relying solely on high likelihood ratios at the sub-source level to infer case-related activities associated with the DNA profile may lead to wrongful convictions. With continuous improvements in the sensitivity of DNA detection technologies and advances in interpretative models such as probabilistic genotyping, examinations involving trace contact DNA have increased substantially. Examiners must assess DNA results in the context of case circumstances, evaluate the transfer mechanism and persistence time of biological stains, and provide activity-level reporting (ALR, also termed EGALP, Evaluation Given Activity Level Propositions) to support judicial adjudication.
+ 
+Forensic DNA activity-level reporting (DNA‑ALR) refers to an evidence evaluation framework focused on the transfer and event dynamics of DNA material when the source of the DNA is undisputed. The internationally accepted current paradigm uses probabilistic assessment based on Bayesian Networks (BN). This approach quantifies the ratio of the probabilities of observing the DNA findings under competing prosecution and defence propositions, namely the likelihood ratio (LR), to indicate the direction and strength of support that the DNA results provide for a given activity-level proposition.",False
+P06,GK057,GK100,,"Pairwise kinship inferences obtained separately carry statistical uncertainty. Furthermore, such analyses do not adequately account for genetic relationships among other individuals; direct assembly of these pairwise results may yield configurations that violate Mendel’s laws of inheritance.",False
+P06,GK067,GK100,,"An unknown DNA profile is extracted and searched against a DNA database. Individual A in the database shows high genetic similarity to the crime-scene DNA but is not an exact match. This individual may be regarded as a potential biological relative of the contributor of the crime-scene DNA, providing biological leads for identifying the true offender.",False
+P06,GK072,GK100,,"DNA methylation is significantly correlated with and influenced by age, lifestyle factors including smoking and alcohol consumption, ionizing radiation, and the presence of certain diseases, which compromises the applicability and accuracy of age prediction.",False
+P06,GK073,GK100,,"Methylation profiles differ substantially across bodily fluids and tissues. Sequencing results may vary between different detection platforms within a single laboratory, and batch effects can also arise from the selection of different target loci.",False
+P06,GK078,GK100,,"Maintenance methylation occurs primarily during cell division. Its core function is to ensure that daughter cells faithfully inherit the DNA methylation pattern of parental cells, thereby sustaining stable gene expression status. This process is mainly mediated by DNA methyltransferase 1 (DNMT1). In contrast, de novo methylation describes the process of introducing methylation marks onto previously unmethylated DNA sequences. It is catalyzed principally by DNA methyltransferase 3A (DNMT3A) and DNA methyltransferase 3B (DNMT3B).",False
+P06,GK083,GK100,,"Proteins (especially aromatic amino acids) absorb light at 280 nm. Phenol extraction is a common nucleic acid purification procedure, and phenol contamination can substantially skew quantitative estimates. Phenol exhibits an absorbance maximum at 270 nm with an A260/280 ratio of 1.2. Nucleic acid preparations free of phenol contamination have an A260/280 ratio of approximately 2.121, and phenol contamination can lead to substantial overestimation of DNA concentration.",False
+P06,GK085,GK100,,"It offers higher sensitivity and improved accuracy, with enhanced internal comparability but reduced external quantitation performance.",False
+P06,GK086,GK100,,Release and purify DNA,False
+P06,GK087,GK100,,"Bones and teeth represent the most corrosion-resistant and least degradable biological evidentiary materials. They are relatively insusceptible to environmental, physical and chemical factors, possess excellent structural stability, and can well preserve tissue morphology and genetic information. Therefore, they hold irreplaceable evidentiary value in cases involving highly decomposed, burned, or skeletonized remains.",False
+P06,GK095,GK100,,The presence of uncontrolled population structure may lead to false-positive or false-negative results.,False
+P06,GK100,GK100,,"1. Following cell lysis, the negative charge of DNA is reduced under high‑salt conditions, allowing DNA to bind to the silica membrane.
+
+2. Centrifugation removes impurities such as proteins by passing them through the membrane.
+
+3. Wash buffer is used to further eliminate residual contaminants.
+
+4. A low‑salt buffer or water changes the chemical environment, facilitating the elution of DNA from the membrane.",False
+P06,doc-0a99b52bba712376:A,MCQ,,D,
+P06,doc-0c9f2323a399df47:A,MCQ,,D,
+P06,doc-0f14dcd11c4b3b8f:A,MCQ,,C,
+P06,doc-1a7fddd05565956c:A,MCQ,,A,
+P06,doc-2bbe72141bc6f14c:A,MCQ,,A,
+P06,doc-347b07a57487312f:B,MCQ,,C,
+P06,doc-34bfe2435a0a58eb:B,MCQ,,A,
+P06,doc-41ddd9d55574e59f:A,MCQ,,B,
+P06,doc-4ac39c3a7cfeeba3:B,MCQ,,D,
+P06,doc-54630924e632ae32:B,MCQ,,A,
+P06,doc-54e3ede9f0d0653b:A,MCQ,,B,
+P06,doc-5ad2c17573832842:A,MCQ,,C,
+P06,doc-5baa257f052d017d:B,MCQ,,C,
+P06,doc-627155a3cd8b201d:A,MCQ,,C,
+P06,doc-6b1bb74a3e4324e8:B,MCQ,,D,
+P06,doc-6c93ad1a8c086451:A,MCQ,,D,
+P06,doc-6d5fa222927cc674:A,MCQ,,B,
+P06,doc-6e269058e03328cd:A,MCQ,,A,
+P06,doc-6e30dbe3c37624e4:A,MCQ,,D,
+P06,doc-72d8212043659dc9:A,MCQ,,A,
+P06,doc-74ed28656b386dd2:A,MCQ,,C,
+P06,doc-7be3088b6d13bd58:B,MCQ,,D,
+P06,doc-84b2c12a2bc1551f:A,MCQ,,B,
+P06,doc-8a34eee830ba78ab:A,MCQ,,D,
+P06,doc-90e1763a6de021dd:A,MCQ,,A,
+P06,doc-90ee139d66e152c6:A,MCQ,,B,
+P06,doc-92d38ac93bd240d2:B,MCQ,,D,
+P06,doc-93ed6698059bb0c1:B,MCQ,,C,
+P06,doc-94395285488f10d6:A,MCQ,,A,
+P06,doc-962ccf7c20726b13:A,MCQ,,C,
+P06,doc-9655c43ea422fca0:B,MCQ,,A,
+P06,doc-9969a381134b7464:B,MCQ,,B,
+P06,doc-a1e3a86a53e9565b:A,MCQ,,D,
+P06,doc-ab61b815c560dd97:B,MCQ,,C,
+P06,doc-ad9081d457731f1e:B,MCQ,,B,
+P06,doc-ae501ab9e8076313:B,MCQ,,C,
+P06,doc-b477b64bd1c66426:A,MCQ,,A,
+P06,doc-b5c3725368841518:A,MCQ,,C,
+P06,doc-ba7881d2f8123e82:A,MCQ,,A,
+P06,doc-c176d4dcaab31e66:B,MCQ,,D,
+P06,doc-d15b09bafa4b9674:A,MCQ,,C,
+P06,doc-d570f35d90c54311:B,MCQ,,A,
+P06,doc-d7746825b9716b8e:B,MCQ,,B,
+P06,doc-de880b67202307d8:B,MCQ,,B,
+P06,doc-dfbb8969712397db:B,MCQ,,C,
+P06,doc-e033c3cb01e10804:A,MCQ,,B,
+P06,doc-e39dbb091aad6ffe:A,MCQ,,B,
+P06,doc-f25abe1606467205:A,MCQ,,A,
+P06,doc-f92428c19560c69e:B,MCQ,,B,
+P06,doc-fa434a51b4a549b5:B,MCQ,,B,

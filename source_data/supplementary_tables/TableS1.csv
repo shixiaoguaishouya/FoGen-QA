@@ -1,0 +1,8 @@
+table,metric,n,disabled,enabled,difference,ci_low,ci_high,script
+S1,Multiple-choice accuracy,7410,0.484,0.549,+0.064,0.053,0.075,analysis/stats/stats.R
+S1,GK100 FCR,100,0.811,0.923,+0.113,0.054,0.172,analysis/stats/stats.R
+S1,G400 FCR,400,0.194,0.228,+0.034,0.007,0.063,analysis/stats/stats.R
+S1,Self-contained FCR,200,0.260,0.301,+0.042,-0.006,0.089,analysis/stats/stats.R
+S1,Source-dependent FCR,200,0.129,0.155,+0.027,-0.006,0.062,analysis/stats/stats.R
+S1,G400 initial refusal rate,400,0.380,0.005,,,,analysis/stats/stats.R
+S1,G400 substantive error rate,400,0.398,0.635,,,,analysis/stats/stats.R

@@ -1,0 +1,8 @@
+table,term,n,chi_square,df,p,script
+S4b,Knowledge type,9936,8.3,3,0.040,analysis/stats/facts_glmer.R
+S4b,Numerical fact,9936,34.9,1,3.6e-09,analysis/stats/facts_glmer.R
+S4b,Specificity,9936,51.9,2,5.3e-12,analysis/stats/facts_glmer.R
+S4b,Exposure,9936,6.6,4,0.16,analysis/stats/facts_glmer.R
+S4b,Consequence,9936,7.2,2,0.028,analysis/stats/facts_glmer.R
+S4b,Year,9936,3.6,3,0.30,analysis/stats/facts_glmer.R
+S4b,Model,9936,993.1,3,5.6e-215,analysis/stats/facts_glmer.R

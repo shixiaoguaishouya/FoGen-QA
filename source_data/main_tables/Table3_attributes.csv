@@ -1,0 +1,16 @@
+table,attribute,level,MCQ,G400,GK100,script
+Table 3,Knowledge type,Definition,,40,27,analysis/check_results.py
+Table 3,Knowledge type,Method,3146,163,39,analysis/check_results.py
+Table 3,Knowledge type,Conclusion,2075,112,34,analysis/check_results.py
+Table 3,Knowledge type,Numerical,2189,85,0,analysis/check_results.py
+Table 3,Specificity,General knowledge,50,5,100,analysis/check_results.py
+Table 3,Specificity,Multi-source,606,235,0,analysis/check_results.py
+Table 3,Specificity,Single-paper,6754,160,0,analysis/check_results.py
+Table 3,Exposure,Abstract,1393,15,,analysis/check_results.py
+Table 3,Exposure,Body text,5723,341,,analysis/check_results.py
+Table 3,Exposure,Table,190,1,,analysis/check_results.py
+Table 3,Exposure,Figure caption,104,5,,analysis/check_results.py
+Table 3,Exposure,Several places,0,38,,analysis/check_results.py
+Table 3,Consequence,Identification conclusion,1395,116,65,analysis/check_results.py
+Table 3,Consequence,Experimental operation,3300,196,18,analysis/check_results.py
+Table 3,Consequence,Background knowledge,2715,88,17,analysis/check_results.py

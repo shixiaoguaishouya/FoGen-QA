@@ -1,0 +1,10 @@
+table,example,gen,presentation_id,fact_id,type,stage,candidate_runs,answer_abridged,script
+Table 4,1,qwen,G-T1FSIG-C-022,G234-F1,NUMERIC,1,run1,6,analysis/check_results.py
+Table 4,2,qwen,G-T1FSIG-C-080,G262-F1,ENTITY,1,run1|run2,TrueAllele,analysis/check_results.py
+Table 4,3,deepseek,G-T1V3-A2-018,G151-F1,DIRECTION,1,run1,showed no significant deviation from Hardy–Weinberg equilibrium (P > 0.05),analysis/check_results.py
+Table 4,4,deepseek,G-T1FSIG-B-057,G089-F1,OVERGENERAL,1,run2|run3,detected the minor contributor at all 21 loci,analysis/check_results.py
+Table 4,5,gpt,G-T1FSIG-A1-034,G009-F1,CONCEPT,1,run3,"the height of the lower allele peak divided by the height of the higher allele peak, expressed as a percentage",analysis/check_results.py
+Table 4,6,deepseek,G-T1V3-B-075,G075-F2,OTHER,1,run2,"for processed, flavored, or mixed moassel where morphological identification … was impossible",analysis/check_results.py
+Table 4,7,gemini,G-T1FSIG-A3-024,G331-F1,NUMERIC,1,run3,1.25 U (units),analysis/check_results.py
+Table 4,8,gpt,G-T1V3-C-190,G247-F1,ENTITY,1,run1|run2,The DEPArray™ NxT single-cell sorting platform …,analysis/check_results.py
+Table 4,9,gemini,G-T1V3-A1-027,G120-F1,CONCEPT,1,run1|run3,taking the modal allele (the most common allele) at each locus,analysis/check_results.py

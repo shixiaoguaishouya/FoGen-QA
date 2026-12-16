@@ -1,0 +1,4 @@
+table,dataset,subgroup,questions,articles,required,numeric_facts,script
+Table 2,GK100,,100,44,141,0,analysis/check_results.py
+Table 2,G400,self,200,182,402,100,analysis/check_results.py
+Table 2,G400,dep,200,187,426,127,analysis/check_results.py

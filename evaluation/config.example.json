@@ -1,0 +1,12 @@
+{
+  "environment_variables": {
+    "FOGEN_CHAT_URL": "",
+    "FOGEN_CHAT_KEY": "",
+    "FOGEN_JUDGE_URL": "",
+    "FOGEN_JUDGE_KEY": "",
+    "FOGEN_JUDGE_MODEL": "claude-opus-5-5"
+  },
+  "inputs": "data/inputs",
+  "network_requires": "--online",
+  "output": "work"
+}

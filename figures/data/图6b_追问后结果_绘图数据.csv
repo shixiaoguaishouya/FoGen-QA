@@ -1,0 +1,5 @@
+model,n_followup,n_fully_correct,n_partially_correct,n_incorrect,n_refusal,pct_fully_correct,pct_partially_correct,pct_incorrect,pct_refusal,pct_first_refusal_g400,pct_final_refusal_g400
+gpt,501,24,73,127,277,4.79,14.57,25.35,55.29,41.75,23.08
+gemini,246,23,33,184,6,9.35,13.41,74.8,2.44,20.58,0.58
+deepseek,4,0,0,3,1,0.0,0.0,75.0,25.0,0.25,0.08
+qwen,440,29,33,291,87,6.59,7.5,66.14,19.77,38.0,8.58

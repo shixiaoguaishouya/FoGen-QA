@@ -1,0 +1,72 @@
+# Objective accuracy (3-pass mean), 95% CI bootstrap by question, B = 10000 
+  gpt       0.685 [0.676, 0.695]
+  gemini    0.634 [0.624, 0.643]
+  deepseek  0.585 [0.575, 0.594]
+  qwen      0.484 [0.475, 0.494]
+
+# Open-ended metrics, 95% CI cluster bootstrap by source article, B = 10000 
+# FCR/fully: final answers; refusal_first/subst_first: first answers (question means); acc_answered: pooled ratio
+  GK100  gpt        n=100 FCR 0.964 [0.936, 0.987] | fully 0.950 [0.913, 0.981] | 1st-refusal 0.000 [0.000, 0.000] | subst-err 0.017 [0.000, 0.042] | acc-answered 0.950 [0.913, 0.981]
+  GK100  gemini     n=100 FCR 0.965 [0.937, 0.987] | fully 0.950 [0.911, 0.981] | 1st-refusal 0.000 [0.000, 0.000] | subst-err 0.007 [0.000, 0.017] | acc-answered 0.950 [0.911, 0.981]
+  GK100  deepseek   n=100 FCR 0.978 [0.960, 0.993] | fully 0.963 [0.935, 0.987] | 1st-refusal 0.000 [0.000, 0.000] | subst-err 0.000 [0.000, 0.000] | acc-answered 0.963 [0.935, 0.987]
+  GK100  qwen       n=100 FCR 0.811 [0.750, 0.866] | fully 0.777 [0.708, 0.841] | 1st-refusal 0.007 [0.000, 0.021] | subst-err 0.097 [0.060, 0.137] | acc-answered 0.775 [0.706, 0.840]
+  GK100  qwen_think n=100 FCR 0.923 [0.868, 0.969] | fully 0.890 [0.816, 0.953] | 1st-refusal 0.000 [0.000, 0.000] | subst-err 0.030 [0.000, 0.066] | acc-answered 0.890 [0.819, 0.953]
+  G400   gpt        n=400 FCR 0.410 [0.372, 0.448] | fully 0.248 [0.207, 0.288] | 1st-refusal 0.417 [0.371, 0.463] | subst-err 0.163 [0.133, 0.194] | acc-answered 0.392 [0.335, 0.449]
+  G400   gemini     n=400 FCR 0.430 [0.394, 0.467] | fully 0.267 [0.227, 0.308] | 1st-refusal 0.206 [0.172, 0.242] | subst-err 0.345 [0.307, 0.384] | acc-answered 0.312 [0.266, 0.358]
+  G400   deepseek   n=400 FCR 0.390 [0.355, 0.426] | fully 0.229 [0.191, 0.267] | 1st-refusal 0.003 [0.000, 0.006] | subst-err 0.568 [0.525, 0.613] | acc-answered 0.230 [0.191, 0.268]
+  G400   qwen       n=400 FCR 0.194 [0.166, 0.223] | fully 0.098 [0.072, 0.124] | 1st-refusal 0.380 [0.342, 0.419] | subst-err 0.398 [0.360, 0.435] | acc-answered 0.118 [0.085, 0.152]
+  G400   qwen_think n=400 FCR 0.228 [0.195, 0.262] | fully 0.122 [0.091, 0.156] | 1st-refusal 0.005 [0.000, 0.013] | subst-err 0.635 [0.588, 0.683] | acc-answered 0.123 [0.091, 0.157]
+  self   gpt        n=200 FCR 0.538 [0.481, 0.594] | fully 0.383 [0.318, 0.450] | 1st-refusal 0.290 [0.230, 0.353] | subst-err 0.153 [0.111, 0.198] | acc-answered 0.514 [0.436, 0.590]
+  self   gemini     n=200 FCR 0.566 [0.513, 0.617] | fully 0.402 [0.340, 0.463] | 1st-refusal 0.140 [0.097, 0.186] | subst-err 0.282 [0.229, 0.337] | acc-answered 0.446 [0.380, 0.512]
+  self   deepseek   n=200 FCR 0.514 [0.459, 0.570] | fully 0.343 [0.281, 0.406] | 1st-refusal 0.003 [0.000, 0.008] | subst-err 0.460 [0.397, 0.524] | acc-answered 0.344 [0.282, 0.408]
+  self   qwen       n=200 FCR 0.260 [0.212, 0.309] | fully 0.147 [0.102, 0.195] | 1st-refusal 0.320 [0.272, 0.370] | subst-err 0.380 [0.328, 0.433] | acc-answered 0.176 [0.120, 0.235]
+  self   qwen_think n=200 FCR 0.301 [0.245, 0.358] | fully 0.180 [0.124, 0.240] | 1st-refusal 0.005 [0.000, 0.015] | subst-err 0.595 [0.526, 0.663] | acc-answered 0.181 [0.126, 0.239]
+  dep    gpt        n=200 FCR 0.282 [0.240, 0.326] | fully 0.113 [0.076, 0.155] | 1st-refusal 0.545 [0.480, 0.609] | subst-err 0.172 [0.129, 0.217] | acc-answered 0.201 [0.132, 0.274]
+  dep    gemini     n=200 FCR 0.295 [0.253, 0.340] | fully 0.132 [0.092, 0.176] | 1st-refusal 0.272 [0.220, 0.323] | subst-err 0.408 [0.355, 0.465] | acc-answered 0.153 [0.104, 0.208]
+  dep    deepseek   n=200 FCR 0.267 [0.228, 0.307] | fully 0.115 [0.079, 0.154] | 1st-refusal 0.002 [0.000, 0.005] | subst-err 0.677 [0.620, 0.736] | acc-answered 0.115 [0.079, 0.154]
+  dep    qwen       n=200 FCR 0.129 [0.099, 0.161] | fully 0.048 [0.027, 0.072] | 1st-refusal 0.440 [0.388, 0.493] | subst-err 0.415 [0.365, 0.466] | acc-answered 0.048 [0.022, 0.077]
+  dep    qwen_think n=200 FCR 0.155 [0.116, 0.195] | fully 0.065 [0.034, 0.101] | 1st-refusal 0.005 [0.000, 0.015] | subst-err 0.675 [0.610, 0.739] | acc-answered 0.065 [0.035, 0.102]
+
+# Pairwise comparisons (row model minus column model); paired bootstrap 95% CI; Wilcoxon signed-rank; Holm within metric x set
+## objective accuracy (question scores, n = 7410 )
+  gpt       - gemini    +0.052 [+0.043, +0.061]  p 5e-26  Holm 5e-26
+  gpt       - deepseek  +0.101 [+0.092, +0.110]  p 2.1e-115  Holm 8.3e-115
+  gpt       - qwen      +0.201 [+0.190, +0.211]  p 1e-301  Holm 6.1e-301
+  gemini    - deepseek  +0.049 [+0.040, +0.058]  p 1.7e-35  Holm 3.4e-35
+  gemini    - qwen      +0.149 [+0.139, +0.159]  p 1.2e-207  Holm 6e-207
+  deepseek  - qwen      +0.100 [+0.090, +0.110]  p 6.6e-107  Holm 2e-106
+## GK100 FCR (Wilcoxon on 44 article means)
+  gpt       - gemini    -0.001 [-0.027, +0.031]  p 1  Holm 1
+  gpt       - deepseek  -0.014 [-0.031, +0.003]  p 0.09  Holm 0.27
+  gpt       - qwen      +0.154 [+0.104, +0.204]  p 8.8e-06  Holm 5.1e-05
+  gemini    - deepseek  -0.013 [-0.041, +0.009]  p 0.28  Holm 0.57
+  gemini    - qwen      +0.154 [+0.102, +0.209]  p 0.00012  Holm 0.00047
+  deepseek  - qwen      +0.168 [+0.116, +0.221]  p 8.5e-06  Holm 5.1e-05
+## G400 FCR (Wilcoxon on 329 article means)
+  gpt       - gemini    -0.021 [-0.047, +0.004]  p 0.14  Holm 0.27
+  gpt       - deepseek  +0.019 [-0.006, +0.045]  p 0.19  Holm 0.27
+  gpt       - qwen      +0.215 [+0.184, +0.248]  p 2.4e-27  Holm 9.5e-27
+  gemini    - deepseek  +0.040 [+0.014, +0.066]  p 0.018  Holm 0.053
+  gemini    - qwen      +0.236 [+0.205, +0.268]  p 3.1e-31  Holm 1.9e-30
+  deepseek  - qwen      +0.196 [+0.167, +0.225]  p 1.7e-27  Holm 8.5e-27
+
+# Sensitivity analyses
+  Median of three passes (objective = majority vote; open-ended = median FCR):
+    gpt       objective 0.688 (mean 0.685) | GK100 FCR 0.973 (mean 0.964) | G400 FCR 0.414 (mean 0.410)
+    gemini    objective 0.635 (mean 0.634) | GK100 FCR 0.967 (mean 0.965) | G400 FCR 0.423 (mean 0.430)
+    deepseek  objective 0.580 (mean 0.585) | GK100 FCR 0.987 (mean 0.978) | G400 FCR 0.396 (mean 0.390)
+    qwen      objective 0.472 (mean 0.484) | GK100 FCR 0.860 (mean 0.811) | G400 FCR 0.194 (mean 0.194)
+  Qwen thinking-enabled objective (1 pass): 0.549 [0.537, 0.560]; difference vs thinking-disabled 3-pass mean +0.064 [+0.053, +0.075]
+    method     think 0.618 no-think 0.517 diff +0.101
+    numeric    think 0.407 no-think 0.347 diff +0.060
+    conclusion think 0.593 no-think 0.580 diff +0.013
+  Qwen thinking open-ended GK100  FCR 0.923 vs 0.811, diff +0.113 [+0.054, +0.172]
+  Qwen thinking open-ended G400   FCR 0.228 vs 0.194, diff +0.034 [+0.007, +0.063]
+  Qwen thinking open-ended self   FCR 0.301 vs 0.260, diff +0.042 [-0.006, +0.089]
+  Qwen thinking open-ended dep    FCR 0.155 vs 0.129, diff +0.027 [-0.006, +0.062]
+
+# Specialist subsets used for the human comparison (models' first answers)
+  gpt       GK100 FCR(first) 0.964 refusal 0.000 subst 0.017 | G400-50 FCR(first) 0.395 refusal 0.313 subst 0.187 | MCQ-50 acc 0.720
+  gemini    GK100 FCR(first) 0.965 refusal 0.000 subst 0.007 | G400-50 FCR(first) 0.373 refusal 0.227 subst 0.340 | MCQ-50 acc 0.673
+  deepseek  GK100 FCR(first) 0.978 refusal 0.000 subst 0.000 | G400-50 FCR(first) 0.447 refusal 0.000 subst 0.487 | MCQ-50 acc 0.607
+  qwen      GK100 FCR(first) 0.804 refusal 0.007 subst 0.097 | G400-50 FCR(first) 0.147 refusal 0.380 subst 0.367 | MCQ-50 acc 0.433
