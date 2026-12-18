@@ -1,7 +1,7 @@
 {
   "name": "FoGen-QA",
   "version": "1.0.0-rc.2",
-  "snapshot": "2026-12-16",
+  "snapshot": "2026-12-18",
   "status": "Local candidate. External distribution review pending.",
   "software_license": "MIT",
   "data_license": "CC-BY-4.0",
@@ -49,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9475,
-      "sha256": "2260709a5351833f4baa40dc199ca9a1d2e5a75d357669e2179ced1560d19d16"
+      "bytes": 9568,
+      "sha256": "59ee1e937df9f26aa6880eb405818b3fc9cbd60167319f8048f289fa968a416b"
     },
     {
       "path": "RELEASE_NOTES.md",
@@ -291,6 +291,11 @@
       "bytes": 30269,
       "sha256": "592f35bae2836a2dfd989f9a027ff56a1bad2715856ab034b8712dccfed4f7ab",
       "records": 500
+    },
+    {
+      "path": "docs/FoGen-QA_Supplementary_Protocols.md",
+      "bytes": 70802,
+      "sha256": "579f06175f3aec7b6bcd02b8c05fe6c394a598b437df76d513e73b8b8503ba00"
     },
     {
       "path": "docs/data_dictionary.md",

@@ -42,7 +42,7 @@ The last two rows partition G400. Article sets overlap. There are 7,458 distinct
 | [analysis](analysis/) | Frozen inputs and statistical output, preparation scripts and R models |
 | [figures](figures/) | Plotting programs, CSV inputs and export scripts for Figs. 1–7 |
 | [source_data](source_data/index.csv) | Figure file map, Tables 1–4 and Supplementary Tables S1–S5 |
-| [docs](docs/) | [Data dictionary](docs/data_dictionary.md), [dataset card](docs/dataset_card.md), protocols and replication instructions |
+| [docs](docs/) | [Data dictionary](docs/data_dictionary.md), [dataset card](docs/dataset_card.md), [Supplementary Protocols P1–P7](docs/FoGen-QA_Supplementary_Protocols.md) and [replication instructions](docs/reproducibility.md) |
 
 ## Dataset format
 
