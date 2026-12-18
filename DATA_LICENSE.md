@@ -14,7 +14,7 @@ The grant covers the contributors’ rights in the original benchmark questions 
 | Human responses and expert contributions | No rights held by individual participants or raters are granted on their behalf. Access, privacy, consent and any required permissions remain separate from the license on the compilation. |
 | External software, fonts and model weights | The respective terms of their owners apply. |
 
-The authors confirm permission for public sharing of anonymized human responses and scores. Consent to share does not transfer copyright or grant a separate license to reuse individual contributions. The authors are reviewing distribution rights for third-party text and model outputs.
+The authors confirm permission for public sharing of anonymized human responses and scores. Consent to share does not transfer copyright or grant a separate license to reuse individual contributions.
 
 ## Attribution
 

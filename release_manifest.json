@@ -1,12 +1,12 @@
 {
   "name": "FoGen-QA",
-  "version": "1.0.0-rc.2",
+  "version": "1.0.0",
   "snapshot": "2026-12-18",
-  "status": "Local candidate. External distribution review pending.",
+  "status": "release",
   "software_license": "MIT",
   "data_license": "CC-BY-4.0",
   "rights_scope": "DATA_LICENSE.md",
-  "planned_repository": "https://github.com/shixiaoguaishouya/FoGen-QA",
+  "repository": "https://github.com/shixiaoguaishouya/FoGen-QA",
   "selection": {
     "MCQ": 7410,
     "GK100": 100,
@@ -34,13 +34,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 3321,
-      "sha256": "d0e0564d3fffed79716a4d65d9f954a911c5481304f2ca93d640f899358cb1d8"
+      "bytes": 3293,
+      "sha256": "4137620040221c6193b56dc2e50d943118b10c8e6766c6281f39a924bf23132e"
     },
     {
       "path": "DATA_LICENSE.md",
-      "bytes": 2391,
-      "sha256": "becd264ff6b1365870bc58858f4359218bb3fa529ede0a901a4157b0a6855a5e"
+      "bytes": 2305,
+      "sha256": "4e2727aa72094a98285e35c32ed6b633388b39bd80dc472a899401a9c8c59fa3"
     },
     {
       "path": "LICENSE",
@@ -49,13 +49,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9568,
-      "sha256": "59ee1e937df9f26aa6880eb405818b3fc9cbd60167319f8048f289fa968a416b"
+      "bytes": 9945,
+      "sha256": "9a72adf5cc9893dc14637e6d8cbcc7e5630fc7b2e72ed390944fb02148d98b68"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 1361,
-      "sha256": "4b11ba728c49a32cc2f4ed159a648b5260a156db1caf145375da3d80ae39444f"
+      "bytes": 1505,
+      "sha256": "c49c0f7c0ef40251b3599f818efaf1248b9fdcde8eb5cf4de5b17ad428576231"
     },
     {
       "path": "analysis/README.md",
@@ -299,13 +299,13 @@
     },
     {
       "path": "docs/data_dictionary.md",
-      "bytes": 98079,
-      "sha256": "e21c875c4a3fba96ed61e3b023313e6b1860db08b282610c69f532eef9a1ea5b"
+      "bytes": 98069,
+      "sha256": "792a4ad1282d50af4c9e09847449df42121a7eddc1eaa8f51f4180da021ff722"
     },
     {
       "path": "docs/dataset_card.md",
-      "bytes": 2450,
-      "sha256": "e6d960a79b4542b436c110b65bfa2106f470ac72f10e174fc3b8387efdda66d5"
+      "bytes": 2501,
+      "sha256": "b8e920643712a5dc9e3d5e1496e7ae520ba8f2cd19f79e5bf169f30d682cc84a"
     },
     {
       "path": "docs/evaluation_protocol.md",
@@ -717,8 +717,8 @@
     },
     {
       "path": "results/human/README.md",
-      "bytes": 920,
-      "sha256": "6475fb72986e0f104b3641ada6978807e103f88ed844cc309117696dc17d5e9b"
+      "bytes": 973,
+      "sha256": "87da5c908cee8eb3464c2fb7fbe4a1c5c342321226e7dbc5b7712bcec5079efd"
     },
     {
       "path": "results/human/fact_scores.csv",

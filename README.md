@@ -1,8 +1,8 @@
 # FoGen-QA
 
-**Local candidate for v1.0.0** · 1.0.0-rc.2 · Distribution review in progress.
+FoGen-QA is a literature-grounded benchmark for evaluating large language models in forensic genetics. It contains 7,910 questions drawn from 7,458 scientific articles.
 
-The authors plan to review `shixiaoguaishouya/FoGen-QA` privately before deciding when to make the repository public.
+**[v1.0.0](RELEASE_NOTES.md)** · [Dataset card](docs/dataset_card.md) · [Supplementary Protocols P1–P7](docs/FoGen-QA_Supplementary_Protocols.md) · [Reproducibility guide](docs/reproducibility.md)
 
 ## Authors and affiliations
 
@@ -30,7 +30,9 @@ FoGen-QA examines how reliably language models answer forensic genetics question
 | ↳ Self-contained | 200 | 182 | 402 | 100 |
 | ↳ Source-dependent | 200 | 187 | 426 | 127 |
 
-The last two rows partition G400. Article sets overlap. There are 7,458 distinct source DOIs. All G400 prompts included the source DOI. Self-contained items remain interpretable without it. Attributes cover knowledge type, specificity, exposure, publication year and consequence of error. Exposure is a location in a paper. It does not establish training exposure.
+The last two rows partition G400. Source articles can appear in more than one set. All G400 prompts included the source DOI. For Self-contained items, the stem identifies the subject of the question without the DOI. For Source-dependent items, readers need the DOI to identify that subject.
+
+Attributes cover knowledge type, specificity, exposure, publication year and consequence of error. Exposure indicates where the evidence appears in a paper. It does not establish whether a model encountered the evidence during training.
 
 ## Repository structure
 
@@ -53,7 +55,7 @@ qid,key
 doc-0007efa0444d9b73:B,B
 ```
 
-Join `qid` to `data/inputs/mcq.jsonl` to read the stem and the ordered A–D options. The open presentation `G-T1V3-C-133` maps to base question `T1V3-C-133` and facts `G001-F1` and `G001-F2`. Use the map, since presentation and base identifiers may differ. The 7,910 identifiers and all scores are retained. The selection script returns all 7,410 MCQs and 500 open prompts with their scoring rubrics. The seven explicitly unknown human answers use an empty text field and `idk=True`.
+Join `qid` to `data/inputs/mcq.jsonl` to read the stem and the ordered A–D options. The open presentation `G-T1V3-C-133` maps to base question `T1V3-C-133` and facts `G001-F1` and `G001-F2`. Use the map, since presentation and base identifiers may differ. The 7,910 identifiers and all scores are retained. The [selection script](evaluation/select_items.py) lists the IDs of all 7,410 MCQs and 500 open questions. The [scoring files](data/scoring/) contain the keys and rubrics. The seven explicitly unknown human answers use an empty text field and `idk=True`.
 
 ## Evaluated models
 
@@ -116,11 +118,11 @@ python evaluation/scoring/score_objective.py
 
 ## Data and code availability
 
-The local candidate contains complete benchmark prompts, response texts, answer keys, scoring criteria, item attributes and source locators. It includes the anonymous responses and scores of all six participants, independent expert rating pairs, model results, analysis inputs and figure and table source data. Model response fields contain AI-generated text that may be incorrect. The study used automated judging and error coding. The records document the evaluation and do not constitute forensic advice.
+This repository contains the full [benchmark](data/), [evaluation code](evaluation/), [analysis scripts](analysis/) and [source data for figures and tables](source_data/index.csv). The [results](results/) include model responses and scores, anonymized responses and scores from all six participants, and paired ratings for expert validation. The study used automated judging and error coding. Model responses may contain factual errors.
 
 The authors confirm consent to share anonymized human responses and scores publicly. The [dataset card](docs/dataset_card.md) describes the human reference and the scope of this consent.
 
-Full articles, stand-alone evidence passages, upstream construction code, identity mappings, private logs, credentials and weights are excluded. The [manifest](release_manifest.json) gives file checksums. See the [release notes](RELEASE_NOTES.md) for the scope of this version. No public deposit has been made.
+The repository provides DOIs and evidence locations. It excludes full articles, stand-alone evidence passages, upstream construction code, identity mappings, private logs, credentials and model weights. The [release manifest](release_manifest.json) lists file sizes and SHA-256 checksums.
 
 ## License
 
@@ -128,11 +130,13 @@ The project software is licensed under the [MIT License](LICENSE). The original 
 
 ## Citation
 
+Please cite the accompanying manuscript using the entry below. For dataset citations, see [CITATION.cff](CITATION.cff).
+
 ```bibtex
 @unpublished{ChengFoGenQA,
   author = {Cheng, Ao and Qu, Shengqiu and Wu, Qiushuo and Lv, Meili and Wei, Shanshan and Xu, Jingchun and Zhang, Yuting and Yang, Qiuyun and Chen, Xiameng and Xiao, Shiwei and Song, Chao and Liang, Weibo},
   title = {{FoGen-QA}: a literature-grounded benchmark for evaluating large language models in forensic genetics},
-  note = {Manuscript. arXiv: [pending], DOI: [pending], publication details: [pending]}
+  note = {Manuscript}
 }
 ```
 

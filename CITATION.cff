@@ -1,9 +1,11 @@
 cff-version: 1.2.0
-message: Cite the FoGen-QA dataset and accompanying manuscript. Ao Cheng and Shengqiu Qu share first authorship. Publication
-  identifiers are pending. See DATA_LICENSE.md for the scope of the data license.
+message: >-
+  Please cite the FoGen-QA dataset and accompanying manuscript.
+  Ao Cheng and Shengqiu Qu share first authorship.
+  See DATA_LICENSE.md for the scope of the data license.
 type: dataset
 title: 'FoGen-QA: a literature-grounded benchmark for evaluating large language models in forensic genetics'
-version: 1.0.0-rc.2
+version: 1.0.0
 authors:
 - family-names: Cheng
   given-names: Ao
