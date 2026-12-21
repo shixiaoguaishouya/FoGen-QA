@@ -6,7 +6,7 @@
   "software_license": "MIT",
   "data_license": "CC-BY-4.0",
   "rights_scope": "DATA_LICENSE.md",
-  "repository": "https://github.com/shixiaoguaishouya/FoGen-QA",
+  "repository": "https://github.com/Liangweibo-Lab-SCU/FoGen-QA",
   "selection": {
     "MCQ": 7410,
     "GK100": 100,
@@ -34,8 +34,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 3293,
-      "sha256": "4137620040221c6193b56dc2e50d943118b10c8e6766c6281f39a924bf23132e"
+      "bytes": 3294,
+      "sha256": "b842469f6b5b47b60d45483e0f2f0e0b162910f2409d7159ce5651c502b3761c"
     },
     {
       "path": "DATA_LICENSE.md",
