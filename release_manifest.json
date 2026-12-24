@@ -7,6 +7,7 @@
   "data_license": "CC-BY-4.0",
   "rights_scope": "DATA_LICENSE.md",
   "repository": "https://github.com/Liangweibo-Lab-SCU/FoGen-QA",
+  "paper": "https://arxiv.org/abs/2612.33913",
   "selection": {
     "MCQ": 7410,
     "GK100": 100,
@@ -34,8 +35,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 3294,
-      "sha256": "b842469f6b5b47b60d45483e0f2f0e0b162910f2409d7159ce5651c502b3761c"
+      "bytes": 4156,
+      "sha256": "bd051a71fa302df016681d8cd5f977dfdc5efb3081c6bfb6530c4f25d21faa7f"
     },
     {
       "path": "DATA_LICENSE.md",
@@ -49,13 +50,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9945,
-      "sha256": "9a72adf5cc9893dc14637e6d8cbcc7e5630fc7b2e72ed390944fb02148d98b68"
+      "bytes": 10150,
+      "sha256": "645644c663c44928cf374df5f97648de68b4046052b4f0107c73e2f94b213468"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 1505,
-      "sha256": "c49c0f7c0ef40251b3599f818efaf1248b9fdcde8eb5cf4de5b17ad428576231"
+      "bytes": 1585,
+      "sha256": "c427745eb16b42927f78852a6f99806c1c15d9279fbc3b9e7dca235ab370b3cc"
     },
     {
       "path": "analysis/README.md",

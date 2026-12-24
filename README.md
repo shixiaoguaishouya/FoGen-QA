@@ -2,7 +2,7 @@
 
 FoGen-QA is a literature-grounded benchmark for evaluating large language models in forensic genetics. It contains 7,910 questions drawn from 7,458 scientific articles.
 
-**[v1.0.0](RELEASE_NOTES.md)** · [Dataset card](docs/dataset_card.md) · [Supplementary Protocols P1–P7](docs/FoGen-QA_Supplementary_Protocols.md) · [Reproducibility guide](docs/reproducibility.md)
+**[arXiv:2612.33913](https://arxiv.org/abs/2612.33913)** · [v1.0.0](RELEASE_NOTES.md) · [Dataset card](docs/dataset_card.md) · [Supplementary Protocols P1–P7](docs/FoGen-QA_Supplementary_Protocols.md) · [Reproducibility guide](docs/reproducibility.md)
 
 ## Authors and affiliations
 
@@ -130,13 +130,17 @@ The project software is licensed under the [MIT License](LICENSE). The original 
 
 ## Citation
 
-Please cite the accompanying manuscript using the entry below. For dataset citations, see [CITATION.cff](CITATION.cff).
+Please cite the [FoGen-QA preprint](https://arxiv.org/abs/2612.33913) using the BibTeX entry below. For the dataset citation, see [CITATION.cff](CITATION.cff).
 
 ```bibtex
-@unpublished{ChengFoGenQA,
+@misc{ChengFoGenQA,
   author = {Cheng, Ao and Qu, Shengqiu and Wu, Qiushuo and Lv, Meili and Wei, Shanshan and Xu, Jingchun and Zhang, Yuting and Yang, Qiuyun and Chen, Xiameng and Xiao, Shiwei and Song, Chao and Liang, Weibo},
   title = {{FoGen-QA}: a literature-grounded benchmark for evaluating large language models in forensic genetics},
-  note = {Manuscript}
+  year = {2026},
+  eprint = {2612.33913},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CL},
+  url = {https://arxiv.org/abs/2612.33913}
 }
 ```
 

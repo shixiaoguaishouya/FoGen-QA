@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: >-
-  Please cite the FoGen-QA dataset and accompanying manuscript.
+  Please cite the FoGen-QA dataset and the accompanying preprint (arXiv:2612.33913).
   Ao Cheng and Shengqiu Qu share first authorship.
   See DATA_LICENSE.md for the scope of the data license.
 type: dataset
@@ -70,3 +70,37 @@ contact:
   email: liangweibo@scu.edu.cn
 repository-code: https://github.com/Liangweibo-Lab-SCU/FoGen-QA
 license: CC-BY-4.0
+references:
+- type: article
+  status: preprint
+  title: 'FoGen-QA: a literature-grounded benchmark for evaluating large language models in forensic genetics'
+  authors:
+  - family-names: Cheng
+    given-names: Ao
+  - family-names: Qu
+    given-names: Shengqiu
+  - family-names: Wu
+    given-names: Qiushuo
+  - family-names: Lv
+    given-names: Meili
+  - family-names: Wei
+    given-names: Shanshan
+  - family-names: Xu
+    given-names: Jingchun
+  - family-names: Zhang
+    given-names: Yuting
+  - family-names: Yang
+    given-names: Qiuyun
+  - family-names: Chen
+    given-names: Xiameng
+  - family-names: Xiao
+    given-names: Shiwei
+  - family-names: Song
+    given-names: Chao
+  - family-names: Liang
+    given-names: Weibo
+  year: 2026
+  identifiers:
+  - type: other
+    value: 'arXiv:2612.33913'
+  url: https://arxiv.org/abs/2612.33913

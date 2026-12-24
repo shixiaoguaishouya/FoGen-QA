@@ -1,6 +1,6 @@
 # FoGen-QA v1.0.0 release notes
 
-FoGen-QA v1.0.0 includes the benchmark, evaluation protocols, recorded responses and code for reproducing the reported analyses.
+FoGen-QA v1.0.0 includes the benchmark, evaluation protocols, recorded responses and code for reproducing the analyses reported in the [FoGen-QA preprint (arXiv:2612.33913)](https://arxiv.org/abs/2612.33913).
 
 - The [benchmark](data/) contains 7,410 multiple-choice questions, 100 general knowledge questions and 400 literature-specific questions. The open questions have scoring rules for 969 required facts.
 - The [Supplementary Protocols P1–P7](docs/FoGen-QA_Supplementary_Protocols.md) cover question construction, annotation, model evaluation, error classification and human participation. English translations follow the Chinese instructions and examples.
